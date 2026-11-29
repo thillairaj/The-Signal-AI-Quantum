@@ -4,8 +4,26 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 01:45:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:06:14 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Claude Code turns real US data into a Civilization-style map in seven hours</title>
+      <link>https://signal.luzovi.com/brief/2026-11-29/01/</link>
+      <guid isPermaLink="false">brief-2026-11-29-01</guid>
+      <pubDate>Sun, 29 Nov 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Andrej Karpathy asked Claude Code to turn real US data into a Civilization-style strategy map, and the agent built the working project, called usaciv, in about seven hours and roughly 45,000 lines of code. The build pulls together 31 public data sources, from the Census to NOAA and FEMA, onto a single 25-kilometre hex grid, with city views for 524 metro areas and an explorer for more than 3,100 counties. Karpathy notes the agent skipped a few states and territories, and that checking 45,000 lines of generated code takes longer than generating it. Why it matters for tech: It shows how far a single long agent run can now go on a well-specified task, and where the bottleneck moves: from writing code to checking it.</description>
+      <content:encoded><![CDATA[<p>Andrej Karpathy asked Claude Code to turn real US data into a Civilization-style strategy map, and the agent built the working project, called usaciv, in about seven hours and roughly 45,000 lines of code. The build pulls together 31 public data sources, from the Census to NOAA and FEMA, onto a single 25-kilometre hex grid, with city views for 524 metro areas and an explorer for more than 3,100 counties. Karpathy notes the agent skipped a few states and territories, and that checking 45,000 lines of generated code takes longer than generating it.</p><p><strong>Why it matters for tech:</strong> It shows how far a single long agent run can now go on a well-specified task, and where the bottleneck moves: from writing code to checking it.</p><p>Source: </p><ul><li><a href="https://thenewstack.io/karpathy-claude-code-map/">The New Stack</a></li><li><a href="https://karpathy.ai/usaciv">usaciv project page</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Samsung tests a tool that reframes photos after they are taken</title>
+      <link>https://signal.luzovi.com/brief/2026-11-29/02/</link>
+      <guid isPermaLink="false">brief-2026-11-29-02</guid>
+      <pubDate>Sun, 29 Nov 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Code found in a beta build of Samsung's One UI 9.5 points to a Photo Assist feature called Recompose that would let users change the angle of a photo after taking it. The tool would reframe the shot in 3D and use AI to fill in the parts of the scene that were never captured. Samsung has not announced the feature, and code found in a beta build does not guarantee it will ship. Why it matters for tech: It shows phone makers turning generative AI into editing tools that rebuild parts of a photo, not just enhance what is already there.</description>
+      <content:encoded><![CDATA[<p>Code found in a beta build of Samsung's One UI 9.5 points to a Photo Assist feature called Recompose that would let users change the angle of a photo after taking it. The tool would reframe the shot in 3D and use AI to fill in the parts of the scene that were never captured. Samsung has not announced the feature, and code found in a beta build does not guarantee it will ship.</p><p><strong>Why it matters for tech:</strong> It shows phone makers turning generative AI into editing tools that rebuild parts of a photo, not just enhance what is already there.</p><p>Source: </p><ul><li><a href="https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera">The Verge</a></li><li><a href="https://www.androidauthority.com/samsung-one-ui-9-5-recompose-photo-assist-apk-teardown-3739691/">Android Authority</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Hugging Face gets video generation running on AWS Trainium3 at API matching speed</title>
       <link>https://signal.luzovi.com/brief/2026-11-28/01/</link>

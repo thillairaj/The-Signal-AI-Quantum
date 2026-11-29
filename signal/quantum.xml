@@ -4,8 +4,26 @@
     <title>Signal Brief · Quantum</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 01:45:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:06:14 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/quantum.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BlueQubit says its AI-written simulator runs faster than NVIDIA's library</title>
+      <link>https://signal.luzovi.com/brief/2026-11-29/03/</link>
+      <guid isPermaLink="false">brief-2026-11-29-03</guid>
+      <pubDate>Sun, 29 Nov 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>BlueQubit has released bluesv, an exact state-vector simulator written entirely by Claude Code working from design documents, with no human writing the code. The library matches NVIDIA's cuStateVec API, so Qiskit, Cirq and PennyLane code can use it without changes, and BlueQubit says it ran more than 1.4 times faster than cuStateVec on the largest, deepest circuits it tested on an NVIDIA A100. The simulator now runs behind the BlueQubit SDK and cloud platform, and the company plans to release it as open source. Why it matters for tech: It is a concrete case of an AI agent producing infrastructure software that measures faster than the hand-tuned vendor library it replaces, with correctness checked against a deterministic reference.</description>
+      <content:encoded><![CDATA[<p>BlueQubit has released bluesv, an exact state-vector simulator written entirely by Claude Code working from design documents, with no human writing the code. The library matches NVIDIA's cuStateVec API, so Qiskit, Cirq and PennyLane code can use it without changes, and BlueQubit says it ran more than 1.4 times faster than cuStateVec on the largest, deepest circuits it tested on an NVIDIA A100. The simulator now runs behind the BlueQubit SDK and cloud platform, and the company plans to release it as open source.</p><p><strong>Why it matters for tech:</strong> It is a concrete case of an AI agent producing infrastructure software that measures faster than the hand-tuned vendor library it replaces, with correctness checked against a deterministic reference.</p><p>Source: </p><ul><li><a href="https://www.bluequbit.io/blog/bluesv-state-vector-simulator">BlueQubit</a></li><li><a href="https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/">Quantum Computing Report</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Researchers outline a fault-tolerant quantum processor controlled by 20 wires or fewer</title>
+      <link>https://signal.luzovi.com/brief/2026-11-29/04/</link>
+      <guid isPermaLink="false">brief-2026-11-29-04</guid>
+      <pubDate>Sun, 29 Nov 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Researchers from the Simons Institute, Stanford, Google Quantum AI, Caltech and Oratomic have published a blueprint for a fault-tolerant quantum processor modelled on a classical CPU, in which quantum data flows through fixed, clocked tiles driven by at most 20 external wires. The design removes per-qubit control lines and moves error decoding onto the chip, so the external interface stays fixed as the processor grows. A variant that adds classical broadcast wires cuts the time overhead per logical gate to polylogarithmic scaling. Why it matters for tech: Wiring is one of the practical limits on building larger quantum chips, so a design that holds the control interface fixed while the chip scales addresses a real engineering bottleneck.</description>
+      <content:encoded><![CDATA[<p>Researchers from the Simons Institute, Stanford, Google Quantum AI, Caltech and Oratomic have published a blueprint for a fault-tolerant quantum processor modelled on a classical CPU, in which quantum data flows through fixed, clocked tiles driven by at most 20 external wires. The design removes per-qubit control lines and moves error decoding onto the chip, so the external interface stays fixed as the processor grows. A variant that adds classical broadcast wires cuts the time overhead per logical gate to polylogarithmic scaling.</p><p><strong>Why it matters for tech:</strong> Wiring is one of the practical limits on building larger quantum chips, so a design that holds the control interface fixed while the chip scales addresses a real engineering bottleneck.</p><p>Source: </p><ul><li><a href="https://quantumcomputingreport.com/researchers-propose-fault-tolerant-quantum-processor-architecture-controlled-by-20-or-fewer-external-wires/">Quantum Computing Report</a></li><li><a href="https://arxiv.org/pdf/2611.23919">arXiv paper</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Bank of England tells big financial firms to move faster on quantum safe encryption</title>
       <link>https://signal.luzovi.com/brief/2026-11-28/02/</link>

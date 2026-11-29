@@ -4,8 +4,17 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 01:45:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:06:14 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CloudBolt traces GPU spending to the Kubernetes pod that caused it</title>
+      <link>https://signal.luzovi.com/brief/2026-11-29/05/</link>
+      <guid isPermaLink="false">brief-2026-11-29-05</guid>
+      <pubDate>Sun, 29 Nov 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>At KubeCon + CloudNativeCon North America 2026 in Atlanta, CloudBolt presented GPU cost tracking that attributes cloud spending to individual Kubernetes pods and workloads, instead of showing only a total bill. The breakdown covers cost by pod, team and namespace, so teams can allocate spending, charge it back and find idle GPU capacity. The company presents GPU and AI cost visibility as a growing FinOps problem. Why it matters for tech: GPU bills are hard to manage when the total hides which workload spent the money, so tracing cost to the pod gives teams something they can act on.</description>
+      <content:encoded><![CDATA[<p>At KubeCon + CloudNativeCon North America 2026 in Atlanta, CloudBolt presented GPU cost tracking that attributes cloud spending to individual Kubernetes pods and workloads, instead of showing only a total bill. The breakdown covers cost by pod, team and namespace, so teams can allocate spending, charge it back and find idle GPU capacity. The company presents GPU and AI cost visibility as a growing FinOps problem.</p><p><strong>Why it matters for tech:</strong> GPU bills are hard to manage when the total hides which workload spent the money, so tracing cost to the pod gives teams something they can act on.</p><p>Source: </p><ul><li><a href="https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/">The New Stack</a></li><li><a href="https://www.cloudbolt.io/blog/kubecon-2026-ai-kubernetes-optimization/">CloudBolt</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Microsoft drops the WSUS server role from Windows Server 2028</title>
       <link>https://signal.luzovi.com/brief/2026-11-28/05/</link>
