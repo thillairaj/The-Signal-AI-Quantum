@@ -1,1 +1,65 @@
-{"delay_hours": 2, "items": [{"category": "Cybersecurity", "company": "Construction Industry Council", "financial": false, "headline": "Hong Kong construction app breach may expose details of about 500,000 registered workers", "id": "live-2026-11-28-05", "published": "2026-11-28T16:00:00+05:30", "sources": [{"label": "RTHK", "url": "https://news.rthk.hk/rthk/en/component/k2/1879607-20261128.htm"}, {"label": "South China Morning Post", "url": "https://www.scmp.com/news/hong-kong/society/article/3376132/hong-kong-construction-sector-hit-cyberattack-affecting-85-registered-workers?module=top_story&pgtype=homepage"}], "what": "Hong Kong's Construction Industry Council, the statutory body for the construction sector, has found unauthorised access to personal data on the server behind its CIC mobile app. The council detected suspicious activity on Friday, November 27, and a preliminary investigation points to about 500,000 registered workers, roughly 85 percent of the city's 587,000 registered workers. The data that may have been exposed includes names, dates of birth, gender, telephone numbers and identity document numbers, while no financial data was affected. The council has suspended the app, brought in an independent forensic specialist, and reported the incident to the police and the privacy regulator.", "why": "Identity document numbers, combined with names, birth dates and phone numbers, are durable identifiers that victims cannot easily change and that are useful for fraud. The scale covers most of an entire workforce in one sector, and it comes in a week that has already seen several other Hong Kong data breaches."}, {"category": "Cybersecurity", "company": "Department for Work and Pensions", "financial": false, "headline": "UK pensions department confirms cyberattack forced benefits services offline", "id": "live-2026-11-29-01", "published": "2026-11-29T00:00:00+05:30", "sources": [{"label": "GOV.UK", "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"}, {"label": "Reuters", "url": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/"}], "what": "The UK Department for Work and Pensions has confirmed that a cyberattack prompted it to take some of its online services offline. The department detected suspicious activity on Thursday night and shut down the state pension, universal credit and personal independence payment portals as a precaution. It said specialists are investigating an attempt to gain unauthorised access to its systems, working with the National Cyber Security Centre and the Government Cyber Co-ordination Centre. Officials said there is no evidence that personal details were compromised, and regular benefit and pension payments are continuing as normal. Several services were still offline on Saturday.", "why": "The department handles about 2.5 million benefit and pension payments a day, so taking its online services down blocks new claims and account updates for millions of people. Confirmation that the outage was caused by a deliberate attack, rather than a technical fault, makes this one of the most serious cyber incidents to hit a UK government service this year."}], "next_update": "2026-11-29T10:00:00+05:30", "updated": "2026-11-29T10:01:54+05:30"}
+{
+  "updated": "2026-11-29T12:03:07+05:30",
+  "next_update": "2026-11-29T14:00:00+05:30",
+  "delay_hours": 2,
+  "items": [
+    {
+      "category": "Cybersecurity",
+      "company": "Construction Industry Council",
+      "financial": false,
+      "headline": "Hong Kong construction app breach may expose details of about 500,000 registered workers",
+      "id": "live-2026-11-28-05",
+      "published": "2026-11-28T16:00:00+05:30",
+      "sources": [
+        {
+          "label": "RTHK",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1879607-20261128.htm"
+        },
+        {
+          "label": "South China Morning Post",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3376132/hong-kong-construction-sector-hit-cyberattack-affecting-85-registered-workers?module=top_story&pgtype=homepage"
+        }
+      ],
+      "what": "Hong Kong's Construction Industry Council, the statutory body for the construction sector, has found unauthorised access to personal data on the server behind its CIC mobile app. The council detected suspicious activity on Friday, November 27, and a preliminary investigation points to about 500,000 registered workers, roughly 85 percent of the city's 587,000 registered workers. The data that may have been exposed includes names, dates of birth, gender, telephone numbers and identity document numbers, while no financial data was affected. The council has suspended the app, brought in an independent forensic specialist, and reported the incident to the police and the privacy regulator.",
+      "why": "Identity document numbers, combined with names, birth dates and phone numbers, are durable identifiers that victims cannot easily change and that are useful for fraud. The scale covers most of an entire workforce in one sector, and it comes in a week that has already seen several other Hong Kong data breaches."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "Department for Work and Pensions",
+      "financial": false,
+      "headline": "UK pensions department confirms cyberattack forced benefits services offline",
+      "id": "live-2026-11-29-01",
+      "published": "2026-11-29T00:00:00+05:30",
+      "sources": [
+        {
+          "label": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/uk-pensions-department-says-it-was-targeted-cyberattack-2026-11-28/"
+        }
+      ],
+      "what": "The UK Department for Work and Pensions has confirmed that a cyberattack prompted it to take some of its online services offline. The department detected suspicious activity on Thursday night and shut down the state pension, universal credit and personal independence payment portals as a precaution. It said specialists are investigating an attempt to gain unauthorised access to its systems, working with the National Cyber Security Centre and the Government Cyber Co-ordination Centre. Officials said there is no evidence that personal details were compromised, and regular benefit and pension payments are continuing as normal. Several services were still offline on Saturday.",
+      "why": "The department handles about 2.5 million benefit and pension payments a day, so taking its online services down blocks new claims and account updates for millions of people. Confirmation that the outage was caused by a deliberate attack, rather than a technical fault, makes this one of the most serious cyber incidents to hit a UK government service this year."
+    },
+    {
+      "approved": true,
+      "category": "Industry",
+      "company": "SpaceX",
+      "financial": false,
+      "headline": "Report says Iran used Starlink in attacks on US forces",
+      "held_reason": "About armed conflict; needs Thillai's approval before publication.",
+      "id": "live-2026-11-29-02",
+      "published": "2026-11-29T06:00:00+05:30",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/"
+        }
+      ],
+      "what": "The Washington Post has reported, citing sources, that Iran used SpaceX Starlink satellite internet services in attacks on US forces after the United States and Israel launched strikes against Iran. The report says SpaceX chief executive Elon Musk was angered to learn of two unauthorised uses of the service that his team linked to Iranian efforts against US forces, and that the US military flew one-way drones on Starshield, the militarised version of Starlink, under a cheaper plan meant for ground operations.",
+      "why": "The report raises questions about how a commercial satellite network is controlled in wartime, and about the civilians and dissidents in Iran who rely on Starlink during government internet blackouts if the service is restricted."
+    }
+  ]
+}
