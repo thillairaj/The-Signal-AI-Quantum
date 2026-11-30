@@ -1,0 +1,33 @@
+<p><em>Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</em></p>
+
+<p>On November 23, 2026, Google DeepMind and Google Quantum AI announced that teams of Gemini 4 agents had redesigned five quantum algorithms and made each one cheaper, with every result proved correct in the Lean theorem prover. The headline number is an 11.8 times cheaper simulation of a fusion reaction. The more striking number may be 290, the factor by which the agents cut the cost of arcsin, a small arithmetic routine quantum programs use to load numbers into quantum states. Nothing was run on a quantum computer: the circuits are too large. They were proved instead, and the proof is the story.</p>
+
+<h3>Two clocks, one timeline</h3>
+
+<p>Quantum computing has two clocks running at once. One is hardware: more qubits, lower error rates, longer coherence. The other is algorithms: the programs that would actually run on a fault-tolerant machine. The paper behind this announcement, arXiv:2611.09822, opens with exactly that point: the timeline for useful quantum computing depends on improved quantum algorithms as much as on better hardware. A fusion simulation needing 4,338 error-corrected qubits instead of 5,650 is a different prospect, and both are still far beyond the first fault-tolerant machines.</p>
+
+<p>Three are scientific simulations: a fusion reaction, a light-sensitive molecule, and the drug-metabolism enzyme cytochrome P450. Two are building blocks: a Grover search implementation and arcsin.</p>
+
+<h3>How the agents worked</h3>
+
+<p>The workflow is the part other labs can copy. Human researchers wrote each problem as a formal specification in Lean: what the program must compute, how accurate it must be, and how its cost is counted. Cost is measured as Q.T: peak logical qubits multiplied by the number of T gates, the expensive operations in error-corrected computing. The specification is frozen. Agents then propose programs and proofs, iterating on error messages from the Lean kernel until the proof checks.</p>
+
+<p>Separate teams worked on each problem, sharing results through a wiki and debating ideas in virtual conferences every four hours. An external verifier re-checked every proof against the frozen specification, closing the obvious exploit: an agent quietly weakening the theorem it was asked to prove. A result only counted once it carried two machine-checked proofs, one of correctness and one of cost. The Lean library, specifications and verified solutions are open source on GitHub, so outside teams can audit the claims.</p>
+
+<h3>What the numbers actually say</h3>
+
+<p>The fusion problem fell 11.8 times in combined cost, from 5.42 x 10^15 to 4.59 x 10^14 Q.T units, with memory down from 5,650 to 4,338 logical qubits. Photochemistry became about 8 times cheaper, cytochrome P450 improved 2.5 times with memory down from 481 to 333 qubits, Grover gained 2.57 times, and arcsin improved 290 times, from more than 108 million cost units to about 370,000.</p>
+
+<p>Read those numbers with the right weights. The 290 times figure is the most quoted and the least informative about applications: arcsin is a subroutine, and a faster subroutine does not by itself make a useful simulation runnable. The fusion and chemistry numbers matter more, because they move the resource estimates for real science problems. Even so, DeepMind states plainly that the full simulations would still demand far more resources than the first error-corrected quantum computers are likely to offer. The fusion gain came from a physics insight the search found: Fourier-transforming electrons onto a real-space grid and using the Pauli exclusion principle to cancel terms the baseline had paid for in full.</p>
+
+<h3>The same week, the hardware side moved too</h3>
+
+<p>Four days earlier, on November 19, Google Quantum AI published a paper in Science demonstrating that contextuality, the quantum property that measurement outcomes depend on which other measurements are made alongside them, survives at scale on its Willow processor. In a coordination game where no pre-agreed classical strategy can win more than 88.89 percent of rounds, Willow won 98.30 percent across 900,000 rounds. The team also ran a hidden linear function problem on grids of up to 105 qubits, where a shallow quantum circuit beats any classical circuit of bounded fan-in.</p>
+
+<p>Put the two together and the shape of the field is clearer. Hardware is learning to hold a strange quantum property steady across more than a hundred qubits, and software is learning to spend fewer of those qubits on the problems that matter. Neither advance makes a useful quantum computer arrive tomorrow, but together they show progress now coming from two directions at once.</p>
+
+<h3>What to watch</h3>
+
+<p>Three things decide whether this announcement ages well. First, peer review: the paper is a preprint, first posted November 6, 2026, and the baselines were set by the Google team itself, so independent groups need to confirm the comparisons. Second, reuse: the open-sourced Lean library is the real product here, and its value shows up when a lab outside Google uses it to improve an algorithm Google did not choose. Third, the pattern: spec, multi-agent search, verifier gate, shared wiki. That loop is not specific to quantum computing: anywhere a result can be stated as a theorem with a cost bound, the same machinery applies.</p>
+
+<p>The quantum race is usually told as a race to build a bigger machine. This week it was also a race to write a cheaper program, and the program was written by agents whose work was checked by a prover. Every verified improvement lowers the bar the hardware has to clear, and every hardware gain makes the next verified algorithm worth more.</p>

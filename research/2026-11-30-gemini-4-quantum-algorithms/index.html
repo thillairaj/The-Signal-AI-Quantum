@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" class="sgp sgp-article">
+<head>
+<meta charset="UTF-8">
+<script src="../../assets/signal-theme.js?v=20261126t"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Did Gemini 4 Agents Just Redesign Quantum Algorithms? · The Signal</title>
+<meta name="description" content="AI teams proved cheaper quantum circuits in Lean, without touching a chip.">
+<link rel="canonical" href="https://signal.luzovi.com/research/2026-11-30-gemini-4-quantum-algorithms/">
+<link rel="alternate" type="application/rss+xml" title="The Signal: Articles" href="https://signal.luzovi.com/articles.xml">
+<link rel="stylesheet" href="../../assets/signal-follow.css?v=20261126g">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal">
+<meta property="og:title" content="Why Did Gemini 4 Agents Just Redesign Quantum Algorithms?">
+<meta property="og:description" content="AI teams proved cheaper quantum circuits in Lean, without touching a chip.">
+<meta property="og:url" content="https://signal.luzovi.com/research/2026-11-30-gemini-4-quantum-algorithms/">
+<meta property="og:image" content="https://signal.luzovi.com/research/cards/edition-20.png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.ap-weekly{max-width:1060px;margin:18px auto 0;padding:0 20px;font:600 13px var(--font-body)}
+.ap-weekly a{color:var(--muted);text-decoration:none}
+.ap-weekly a:hover{color:var(--ink)}
+.ap-wrap{max-width:1060px;margin:0 auto;padding:28px 20px 8px}
+.ap-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.ap-brand{font-family:var(--font-display);font-weight:800;font-size:26px;color:var(--ink);text-decoration:none}
+.ap-brand em{color:#B8860B;font-style:italic}
+.ap-back{font:600 13px var(--font-body);color:var(--muted);text-decoration:none}
+.ap-back:hover{color:var(--ink)}
+.ap-foot{max-width:1060px;margin:34px auto 0;padding:18px 20px 30px;border-top:1px solid var(--border);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ap-foot a{color:var(--muted)}
+</style>
+<link rel="stylesheet" href="../../assets/signal-shell.css?v=20261126k">
+<link rel="stylesheet" href="../../assets/signal-pages.css">
+<link rel="stylesheet" href="../../assets/signal-brand.css?v=20261125">
+<meta name="sg-stage" content="2">
+<link rel="stylesheet" href="../../assets/signal-themes.css?v=20261126t">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#3F7D20">
+
+<meta name="signal-build" content="2026-11-07.footer1">
+<link rel="stylesheet" href="../../assets/signal-footer.css?v=2026-11-07.footer1">
+</head>
+<body>
+<div class="ap-wrap">
+  <h1 class="research-title">Why Did Gemini 4 Agents Just Redesign <span class="sg-t sg-t-quantum">Quantum Algorithms</span>?</h1>
+  <p class="research-sub">AI teams proved cheaper quantum circuits in Lean, without touching a chip.</p>
+  <p class="research-date">30 Nov 2026 · By The Signal</p>
+  <div class="research-share" id="artShare"></div>
+  <div class="research-layout">
+    <div class="research-main">
+      <div class="research-body"><p>On November 23, 2026, Google DeepMind and Google Quantum AI announced that teams of Gemini 4 agents had redesigned five quantum algorithms and made each one cheaper, with every result proved correct in the Lean theorem prover. The headline number is an 11.8 times cheaper simulation of a fusion reaction. The more striking number may be 290, the factor by which the agents cut the cost of arcsin, a small arithmetic routine quantum programs use to load numbers into quantum states. Nothing was run on a quantum computer: the circuits are too large. They were proved instead, and the proof is the story.</p>
+
+<h3>Two clocks, one timeline</h3>
+
+<p>Quantum computing has two clocks running at once. One is hardware: more qubits, lower error rates, longer coherence. The other is algorithms: the programs that would actually run on a fault-tolerant machine. The paper behind this announcement, arXiv:2611.09822, opens with exactly that point: the timeline for useful quantum computing depends on improved quantum algorithms as much as on better hardware. A fusion simulation needing 4,338 error-corrected qubits instead of 5,650 is a different prospect, and both are still far beyond the first fault-tolerant machines.</p>
+
+<p>Three are scientific simulations: a fusion reaction, a light-sensitive molecule, and the drug-metabolism enzyme cytochrome P450. Two are building blocks: a Grover search implementation and arcsin.</p>
+
+<h3>How the agents worked</h3>
+
+<p>The workflow is the part other labs can copy. Human researchers wrote each problem as a formal specification in Lean: what the program must compute, how accurate it must be, and how its cost is counted. Cost is measured as Q.T: peak logical qubits multiplied by the number of T gates, the expensive operations in error-corrected computing. The specification is frozen. Agents then propose programs and proofs, iterating on error messages from the Lean kernel until the proof checks.</p>
+
+<p>Separate teams worked on each problem, sharing results through a wiki and debating ideas in virtual conferences every four hours. An external verifier re-checked every proof against the frozen specification, closing the obvious exploit: an agent quietly weakening the theorem it was asked to prove. A result only counted once it carried two machine-checked proofs, one of correctness and one of cost. The Lean library, specifications and verified solutions are open source on GitHub, so outside teams can audit the claims.</p>
+
+<h3>What the numbers actually say</h3>
+
+<p>The fusion problem fell 11.8 times in combined cost, from 5.42 x 10^15 to 4.59 x 10^14 Q.T units, with memory down from 5,650 to 4,338 logical qubits. Photochemistry became about 8 times cheaper, cytochrome P450 improved 2.5 times with memory down from 481 to 333 qubits, Grover gained 2.57 times, and arcsin improved 290 times, from more than 108 million cost units to about 370,000.</p>
+
+<p>Read those numbers with the right weights. The 290 times figure is the most quoted and the least informative about applications: arcsin is a subroutine, and a faster subroutine does not by itself make a useful simulation runnable. The fusion and chemistry numbers matter more, because they move the resource estimates for real science problems. Even so, DeepMind states plainly that the full simulations would still demand far more resources than the first error-corrected quantum computers are likely to offer. The fusion gain came from a physics insight the search found: Fourier-transforming electrons onto a real-space grid and using the Pauli exclusion principle to cancel terms the baseline had paid for in full.</p>
+
+<h3>The same week, the hardware side moved too</h3>
+
+<p>Four days earlier, on November 19, Google Quantum AI published a paper in Science demonstrating that contextuality, the quantum property that measurement outcomes depend on which other measurements are made alongside them, survives at scale on its Willow processor. In a coordination game where no pre-agreed classical strategy can win more than 88.89 percent of rounds, Willow won 98.30 percent across 900,000 rounds. The team also ran a hidden linear function problem on grids of up to 105 qubits, where a shallow quantum circuit beats any classical circuit of bounded fan-in.</p>
+
+<p>Put the two together and the shape of the field is clearer. Hardware is learning to hold a strange quantum property steady across more than a hundred qubits, and software is learning to spend fewer of those qubits on the problems that matter. Neither advance makes a useful quantum computer arrive tomorrow, but together they show progress now coming from two directions at once.</p>
+
+<h3>What to watch</h3>
+
+<p>Three things decide whether this announcement ages well. First, peer review: the paper is a preprint, first posted November 6, 2026, and the baselines were set by the Google team itself, so independent groups need to confirm the comparisons. Second, reuse: the open-sourced Lean library is the real product here, and its value shows up when a lab outside Google uses it to improve an algorithm Google did not choose. Third, the pattern: spec, multi-agent search, verifier gate, shared wiki. That loop is not specific to quantum computing: anywhere a result can be stated as a theorem with a cost bound, the same machinery applies.</p>
+
+<p>The quantum race is usually told as a race to build a bigger machine. This week it was also a race to write a cheaper program, and the program was written by agents whose work was checked by a prover. Every verified improvement lowers the bar the hardware has to clear, and every hardware gain makes the next verified algorithm worth more.</p>
+</div>
+      <p class="sgp-note">Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</p><h3 class="research-sources-h">Sources</h3><ul class="research-sources"><li><a href="https://arxiv.org/abs/2611.09822" target="_blank" rel="noopener">Shirobokov et al.: Discovering formally verified quantum programs with AI (arXiv:2611.09822, Nov 6, 2026)</a></li><li><a href="https://blog.google/innovation-and-ai/models-and-research/quantum-computing/putting-one-of-quantum-mechanics-deepest-features-to-test-at-scale/" target="_blank" rel="noopener">Google Quantum AI: Testing quantum contextuality at scale on Google processors (Science, Nov 19, 2026)</a></li><li><a href="https://thequantuminformation.com/p/ai-agents-lean-verified-quantum-circuits" target="_blank" rel="noopener">The Quantum Information: AI Agents Found Cheaper Quantum Circuits, Proved in Lean (Nov 2026)</a></li><li><a href="https://www.zeniteq.com/editorial/deep-dives/deepmind-quantum-algorithms-gemini-agents-cut-costs-11-8x-ihcl5l" target="_blank" rel="noopener">Zeniteq: DeepMind quantum algorithms: Gemini agents cut costs 11.8x (Nov 2026)</a></li></ul>
+    </div>
+    <aside class="research-rail">
+      <img src="../../research/cards/edition-20.webp" alt="Why Did Gemini 4 Agents Just Redesign Quantum Algorithms? cover" style="width:100%;border-radius:12px">
+    </aside>
+  </div>
+</div>
+
+<section class="sg-fsec" id="follow-feeds" aria-labelledby="fsArticle">
+  <div class="sg-fsec-hd"><span class="sg-fsec-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.8" fill="currentColor" stroke="none"/></svg></span><h2 id="fsArticle">Follow in a news reader</h2></div>
+  <p class="sg-fsec-how">Tap to copy, then paste it into your reader app. For example: Feedly or Inoreader (web, iPhone, Android), NetNewsWire (iPhone), Feeder (Android), or any news-reader app.</p>
+  <div class="sg-frow1">
+    <button type="button" class="sg-fchip" data-url="https://signal.luzovi.com/articles.xml" aria-label="Copy the All articles feed link"><span class="sg-fdot" style="--dot:var(--sg-ink)"></span><span class="sg-fname"><span class="l">All articles</span><span class="s">All articles</span></span><span class="sg-fcp"><svg class="cy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span></button>
+  </div>
+</section>
+<footer class="ap-foot">
+  <span>The Signal · Research Notes</span>
+  
+</footer>
+<script src="../../assets/signal-share.js?v=20261127b"></script>
+<script>
+(function () {
+  var A = { id: "2026-11-30-gemini-4-quantum-algorithms", title: "Why Did Gemini 4 Agents Just Redesign Quantum Algorithms?", subtitle: "AI teams proved cheaper quantum circuits in Lean, without touching a chip." };
+  var url = SignalShare.BASE + "/research/" + A.id + "/";
+  var caption = SignalShare.articleCaption(A.title, A.subtitle, url);
+  window.__articleCaption = caption;
+  window.__articleUrl = url;
+  var spec = { title: A.title, line: A.subtitle, link: url, caption: caption,
+    tags: "#TheSignal " + SignalShare.topicHashtag(A.title + " " + A.subtitle),
+    image: SignalShare.cardImage({ type: "Article \u00b7 Research Notes", tech: "quantum", heading: A.title, body: A.subtitle, source: "Research Notes" }, A.id + ".png") };
+  window.__articleSpec = spec;
+  document.getElementById("artShare").appendChild(SignalShare.shareButton(spec));
+})();
+</script>
+<script src="../../assets/signal-follow.js?v=20261126g"></script>
+<script src="../../assets/signal-shell.js?v=20261126k" defer></script>
+<footer class="signal-footer">
+  <div class="sf-follow"><span class="sf-label">Follow along</span><span class="sf-links"><a class="sf-link" href="https://www.linkedin.com/company/luzovi/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Luzovi</a><a class="sf-link" href="https://www.linkedin.com/in/thillairaj" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Thillai Raj</a><a class="sf-link" href="https://www.linkedin.com/showcase/qu-bits/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>QuBits · Quantum &amp; AI</a><a class="sf-link" href="https://www.linkedin.com/showcase/agentic-ai-architect/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Agentic AI Architect</a></span></div>
+  <p class="sf-copy">© 2026 The Signal</p>
+  <p class="sf-tag">Learn it. Then share it.</p>
+</footer>
+<script src="../../assets/version-check.js?v=2026-11-07.footer1"></script>
+</body>
+</html>
