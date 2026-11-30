@@ -5084,6 +5084,173 @@
      "why": "The installers came from the official site and were signed with the developer's certificate, so users had no reason to distrust them, and the malware's persistence means removing the tool does not remove the infection."
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "id": "brief-2026-11-30-01",
+     "category": "AI",
+     "company": "The New Stack",
+     "headline": "More data can make AI agents less reliable, not more",
+     "summary": "The New Stack argues that loading AI agents with ever more information often degrades their answers, because the relevant evidence gets buried among outdated, contradictory or distracting material. It cites Stanford's Lost in the Middle study, which found accuracy fell by about 20 points when the key evidence sat in the middle of a long context, and notes that similar but wrong content causes the most damage. The piece concludes that careful retrieval and context engineering matter more than bigger context windows.",
+     "why": "It reframes a common agent design mistake as a retrieval problem, which changes how teams should build and test agent tools.",
+     "source_date": "2026-11-29",
+     "sources": [
+      {
+       "label": "The New Stack",
+       "url": "https://thenewstack.io/ai-agent-data-reliability/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-11-30-02",
+     "category": "Quantum",
+     "company": "USTC",
+     "headline": "Chinese team builds a 123-qubit processor from atoms held in light",
+     "summary": "Researchers at the University of Science and Technology of China have demonstrated a programmable quantum processor that stores qubits in the positions of individual rubidium atoms trapped in an optical lattice, publishing the work in Physical Review Letters. The design uses spin-dependent double wells to address atoms individually, reaching 99.11% fidelity on single-qubit operations and a 94.8% entangling gate. The team built a two-dimensional cluster state across 123 connected orbit qubits and ran measurement-based logic gates on it.",
+     "why": "It offers a different route to scaling neutral-atom processors, using position rather than internal states to encode qubits.",
+     "source_date": "2026-11-29",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubi/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-11-30-03",
+     "category": "Quantum",
+     "company": "Tsinghua University",
+     "headline": "Two teams stretch qubit life without measuring errors",
+     "summary": "Two independent teams have shown a form of autonomous quantum error correction that restores a protected qubit without repeatedly measuring error syndromes, in papers published in Nature Physics. One team, based at Tsinghua University and other institutions, stored information in microwave photons in a superconducting cavity and kept the logical qubit alive about 4% longer than the best uncorrected physical qubit. A second team at the International Quantum Academy reached about 2 milliseconds of logical qubit life, roughly 18% longer than the best physical qubit in its device, and used the method to improve a sensing measurement.",
+     "why": "Removing repeated measurements and real-time feedback from error correction could make protecting quantum information simpler to scale.",
+     "source_date": "2026-11-29",
+     "sources": [
+      {
+       "label": "Phys.org",
+       "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html"
+      },
+      {
+       "label": "Nature Physics (Sun et al.)",
+       "url": "https://doi.org/10.1038/s41567-026-03528-5"
+      },
+      {
+       "label": "Nature Physics (Ni et al.)",
+       "url": "https://doi.org/10.1038/s41567-026-03493-z"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-11-30-04",
+     "category": "Quantum",
+     "company": "Qedma",
+     "headline": "Quantum hardware tracks magnet dynamics where supercomputers stall",
+     "summary": "Researchers from Qedma, IBM, RIKEN and BlueQubit have run driven magnet dynamics on up to 74 qubits and traced oscillations that leading classical simulations could not follow. The experiment ran mainly on IBM's 156-qubit Heron r3 processor with Qedma's QESEM error-mitigation software, and was cross-checked on Quantinuum trapped-ion machines. Classical tensor-network runs lost convergence after about 12 cycles, and runs on RIKEN's Fugaku supercomputer diverged by cycle 7, while the quantum hardware tracked the pattern for up to 30 cycles.",
+     "why": "It is a concrete case where error-mitigated quantum hardware kept going after the best classical methods stopped converging.",
+     "source_date": "2026-11-29",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-c/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-11-30-05",
+     "category": "Quantum",
+     "company": "University of Waterloo",
+     "headline": "Waterloo ships quantum light sources for Canada's encryption satellite",
+     "summary": "The University of Waterloo's Institute for Quantum Computing has delivered two ground-based quantum light sources to the Canadian Space Agency for the QEYSSat mission, which aims to demonstrate quantum-secured links between Earth and a satellite. One source sends single photons for standard quantum key distribution, while the other produces entangled photon pairs for entanglement-based protocols and long-distance Bell tests. The hardware follows 15 years of research involving about 50 researchers, and the satellite is scheduled to launch no earlier than 2027.",
+     "why": "It moves space-based quantum encryption from design to delivered hardware, testing whether keys can be exchanged beyond the reach of fibre.",
+     "source_date": "2026-11-29",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/university-of-waterloo-delivers-quantum-photon-sources-to-canadian-space-agency-for-qeyssat-mission/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-11-30-06",
+     "category": "Cloud & DevOps",
+     "company": "AWS",
+     "headline": "AWS tool traces AI spending to the person or role behind it",
+     "summary": "AWS's FinOps Agent, now in public preview, traces changes in AI inference spending back to the specific user or role responsible and sends the findings to the owning team through Jira. The New Stack notes the problem it addresses: since April, Bedrock inference can be charged to an IAM user or role, but shared roles hide who actually ran up the bill. The FinOps Foundation's State of FinOps 2026 survey found 98% of its 1,192 respondents now manage AI spending, up from 31% two years earlier.",
+     "why": "As AI bills grow, knowing which agent or person spent the money is becoming a basic control, not a reporting nicety.",
+     "source_date": "2026-11-29",
+     "sources": [
+      {
+       "label": "The New Stack",
+       "url": "https://thenewstack.io/attribute-aws-ai-spend/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-11-30-07",
+     "category": "Cybersecurity",
+     "company": "New Balance Japan",
+     "headline": "Vendor breach exposes 3.74 million New Balance Japan records",
+     "summary": "New Balance Japan has disclosed that a breach at its analytics vendor PLAID exposed up to about 3.74 million customer records from its online store. The records hold customer numbers, gender, dates of birth and the name of the last product bought, plus about 120,000 hashed email addresses, while names, phone numbers, card details and passwords were not included. PLAID said the attack on its KARTE platform began on November 13 and affected 570 client companies in Japan, and the service is to stay down until a rebuild completes around mid-January 2027.",
+     "why": "It shows how one vendor compromise can expose customer data across hundreds of companies at once.",
+     "source_date": "2026-11-29",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-11-30-08",
+     "category": "Cybersecurity",
+     "company": "Microsoft",
+     "headline": "Microsoft turns threat reports into defences with a four-agent system",
+     "summary": "Microsoft has shown how its Perception system defends against ARTEX, an open-source framework for autonomous AI penetration testing that went from a GitHub project to a working attack tool within weeks. Given a single threat article, four agents break down the intelligence, check whether the organisation is exposed, write detection rules and rank the fixes, running the same playbook against Microsoft's own reporting and Wiz research. Microsoft says Perception is now generally available to Defender customers.",
+     "why": "Attackers now move at machine speed, so turning a threat report into exposure checks and fixes in one action matters more than reading it.",
+     "source_date": "2026-11-29",
+     "sources": [
+      {
+       "label": "Microsoft Security Blog",
+       "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-11-30-09",
+     "category": "Cybersecurity",
+     "company": "Cryptography Incident Review Group",
+     "headline": "Twenty-one cryptographers form a group to judge AI code-breaking claims",
+     "summary": "Twenty-one cryptographers have formed the Cryptography Incident Review Group to review advances in code-breaking and advise on how any break should be disclosed, who should be told, and how systems should prepare. The group, whose members include Stanford's Dan Boneh, Johns Hopkins' Matthew Green and MIT's Vinod Vaikuntanathan, appeared after two weeks of unverified online claims that AI labs may have broken widely used encryption. It has named no break and lists a forthcoming statement with no date, and no lab has published a cryptanalysis result.",
+     "why": "It gives the field a standing way to check dramatic claims about encryption before rumour hardens into panic.",
+     "source_date": "2026-11-29",
+     "sources": [
+      {
+       "label": "CoinDesk",
+       "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption"
+      },
+      {
+       "label": "Cryptography Incident Review Group",
+       "url": "https://cirg.org/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-11-30-10",
+     "category": "Industry",
+     "company": "BlueQubit",
+     "headline": "BlueQubit funds eight teams to chase quantum advantage with AI",
+     "summary": "BlueQubit has picked eight research teams for its $150,000 Quantum Flywheel grant programme, which pairs AI methods with quantum computing and is backed by IBM, AWS and NVIDIA. More than 160 proposals came in from 29 countries, and each winning team receives $10,000 to $40,000 in AI tokens and cloud compute credits over three months. Four teams work on AI for quantum advantage, three on AI-driven quantum error correction, and one will benchmark published quantum advantage claims against classical simulation.",
+     "why": "Small grants that pair AI tools with real quantum hardware are how the field tests which advantage claims hold up.",
+     "source_date": "2026-11-29",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/bluequbit-selects-eight-research-teams-for-150000-quantum-flywheel-grant-program/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

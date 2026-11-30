@@ -4,8 +4,17 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 02:06:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 01:36:13 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>More data can make AI agents less reliable, not more</title>
+      <link>https://signal.luzovi.com/brief/2026-11-30/01/</link>
+      <guid isPermaLink="false">brief-2026-11-30-01</guid>
+      <pubDate>Mon, 30 Nov 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>The New Stack argues that loading AI agents with ever more information often degrades their answers, because the relevant evidence gets buried among outdated, contradictory or distracting material. It cites Stanford's Lost in the Middle study, which found accuracy fell by about 20 points when the key evidence sat in the middle of a long context, and notes that similar but wrong content causes the most damage. The piece concludes that careful retrieval and context engineering matter more than bigger context windows. Why it matters for tech: It reframes a common agent design mistake as a retrieval problem, which changes how teams should build and test agent tools.</description>
+      <content:encoded><![CDATA[<p>The New Stack argues that loading AI agents with ever more information often degrades their answers, because the relevant evidence gets buried among outdated, contradictory or distracting material. It cites Stanford's Lost in the Middle study, which found accuracy fell by about 20 points when the key evidence sat in the middle of a long context, and notes that similar but wrong content causes the most damage. The piece concludes that careful retrieval and context engineering matter more than bigger context windows.</p><p><strong>Why it matters for tech:</strong> It reframes a common agent design mistake as a retrieval problem, which changes how teams should build and test agent tools.</p><p>Source: </p><ul><li><a href="https://thenewstack.io/ai-agent-data-reliability/">The New Stack</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Claude Code turns real US data into a Civilization-style map in seven hours</title>
       <link>https://signal.luzovi.com/brief/2026-11-29/01/</link>
