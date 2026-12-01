@@ -2,26 +2,6 @@
   "delay_hours": 2,
   "items": [
     {
-      "category": "AI",
-      "company": "Anthropic",
-      "financial": false,
-      "headline": "Anthropic delays its next AI model by six weeks to strengthen safety checks",
-      "id": "live-2026-11-30-01",
-      "published": "2026-11-30T18:00:00+05:30",
-      "sources": [
-        {
-          "label": "Dario Amodei essay",
-          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
-        }
-      ],
-      "what": "Anthropic will delay pre-training of its next frontier model from November to January, pause the general release of new frontier models, and wait 14 days before using a newly trained frontier model to help build its successor. Chief executive Dario Amodei set out the moves in an essay published on Monday, which also proposes five principles for frontier AI legislation, including mandatory testing and a waiting period before AI models are used to improve themselves.",
-      "why": "A leading AI lab is slowing its own frontier work in public and asking lawmakers to set the same pace for the industry, which makes safety, not speed, the terms of the next model race."
-    },
-    {
       "category": "Cybersecurity",
       "company": "Turnitin",
       "financial": false,
@@ -40,26 +20,6 @@
       ],
       "what": "Turnitin confirmed on Monday that attackers had unauthorized access to systems behind four of its academic integrity products, Similarity, SimCheck, iThenticate and Feedback Studio, between 1 October and 23 November. Names and email addresses for a subset of users may have been exposed. The company said it has no indication that student submissions, including papers, were accessed, and that ExamSoft, Gradescope, LiftUpp and ProctorExam were not affected. Turnitin serves about 16,000 institutions and 71 million students.",
       "why": "A platform used by schools and universities around the world had intruders inside its systems for almost eight weeks, and the exposure of account names and emails affects the institutions that rely on it every day."
-    },
-    {
-      "category": "Industry",
-      "company": "NVIDIA",
-      "financial": false,
-      "headline": "NVIDIA tightens export controls and adds chip location tracking",
-      "id": "live-2026-11-30-02",
-      "published": "2026-11-30T18:00:00+05:30",
-      "sources": [
-        {
-          "label": "NVIDIA Newsroom",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
-        },
-        {
-          "label": "Wall Street Journal",
-          "url": "https://www.wsj.com/business/nvidia-expands-national-security-export-controls-compliance-programs-36d546e7"
-        }
-      ],
-      "what": "NVIDIA expanded its export control compliance programme on Monday, requiring non-US cloud providers that rent out AI computing to verify the location and identity of its chips with its Fleet Intelligence tool for US Commerce Department audits. The company is also applying new US remote access rules worldwide, creating a chief compliance officer role, and adding senior national security roles, ahead of chief executive Jensen Huang testifying before Congress this week on export controls.",
-      "why": "The maker of the chips that power most frontier AI is putting its own tracking and compliance in place as Washington tightens the rules on where advanced AI hardware can go, which sets the terms for the industry ahead of the hearings."
     },
     {
       "category": "Industry",
@@ -142,6 +102,6 @@
       "why": "A government linked surveillance tool passed Apple's app review and stayed available for six months, which shows how store checks can miss software built to look harmless until it is switched on. The case also shows why keeping phones updated matters, since the WhatsApp access relied on a flaw Apple had already fixed."
     }
   ],
-  "next_update": "2026-12-01T20:00:00+05:30",
-  "updated": "2026-12-01T19:58:41+05:30"
+  "next_update": "2026-12-01T22:00:00+05:30",
+  "updated": "2026-12-01T21:58:33+05:30"
 }
