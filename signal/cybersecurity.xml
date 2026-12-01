@@ -4,8 +4,35 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 01:36:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:37:13 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A TLS flaw in Erlang/OTP let a server skip its own identity check</title>
+      <link>https://signal.luzovi.com/brief/2026-12-01/05/</link>
+      <guid isPermaLink="false">brief-2026-12-01-05</guid>
+      <pubDate>Tue, 01 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>A critical flaw tracked as CVE-2026-124286, rated 9.1 out of 10, affects the Erlang/OTP TLS client: when configured for full server authentication, it could complete a TLS 1.2 handshake even when a malicious server sent no certificate and an unsigned key exchange message. An attacker positioned between client and server could therefore impersonate a legitimate server and read or modify the traffic. The flaw is fixed in OTP 29.0.3, 28.5.0.9 and 27.3.4.14, and TLS 1.3 connections are not affected. Why it matters for tech: Any Erlang service acting as a TLS client needs the patch or a TLS 1.3-only setting, since the flaw defeats the authentication the client was configured to demand.</description>
+      <content:encoded><![CDATA[<p>A critical flaw tracked as CVE-2026-124286, rated 9.1 out of 10, affects the Erlang/OTP TLS client: when configured for full server authentication, it could complete a TLS 1.2 handshake even when a malicious server sent no certificate and an unsigned key exchange message. An attacker positioned between client and server could therefore impersonate a legitimate server and read or modify the traffic. The flaw is fixed in OTP 29.0.3, 28.5.0.9 and 27.3.4.14, and TLS 1.3 connections are not affected.</p><p><strong>Why it matters for tech:</strong> Any Erlang service acting as a TLS client needs the patch or a TLS 1.3-only setting, since the flaw defeats the authentication the client was configured to demand.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>CISA flags two actively exploited flaws for urgent patching</title>
+      <link>https://signal.luzovi.com/brief/2026-12-01/06/</link>
+      <guid isPermaLink="false">brief-2026-12-01-06</guid>
+      <pubDate>Tue, 01 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>CISA added two vulnerabilities to its Known Exploited Vulnerabilities catalogue on evidence of active exploitation: CVE-2026-61500, a weak random number generator in Rejetto HTTP File Server, and CVE-2026-125160, an information disclosure flaw in TYPO3 CMS. Under Binding Operational Directive 26-04, US federal civilian agencies must prioritise fixing catalogue vulnerabilities on publicly exposed assets. CISA encourages all organisations to treat catalogue entries as priorities in their own patching. Why it matters for tech: A KEV listing is CISA's signal that attackers are already using a flaw, which moves it to the top of patching queues.</description>
+      <content:encoded><![CDATA[<p>CISA added two vulnerabilities to its Known Exploited Vulnerabilities catalogue on evidence of active exploitation: CVE-2026-61500, a weak random number generator in Rejetto HTTP File Server, and CVE-2026-125160, an information disclosure flaw in TYPO3 CMS. Under Binding Operational Directive 26-04, US federal civilian agencies must prioritise fixing catalogue vulnerabilities on publicly exposed assets. CISA encourages all organisations to treat catalogue entries as priorities in their own patching.</p><p><strong>Why it matters for tech:</strong> A KEV listing is CISA's signal that attackers are already using a flaw, which moves it to the top of patching queues.</p><p>Source: </p><ul><li><a href="https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog">CISA</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>easyDNS breach exposes customer AWS keys and email password hashes</title>
+      <link>https://signal.luzovi.com/brief/2026-12-01/07/</link>
+      <guid isPermaLink="false">brief-2026-12-01-07</guid>
+      <pubDate>Tue, 01 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Canadian registrar easyDNS said attackers entered its AWS account on 26 November and stole customer data, including AWS keys customers had stored for its easyRoute53 integration. About 100,000 active users were notified, and the exposed data may include names, addresses, phone numbers, limited billing details and password hashes for 28,941 easyMail mailboxes, stored as unsalted SHA-256 hashes that are easier to crack. easyDNS is forcing control-panel password resets, has told customers to rotate stored AWS keys immediately, and has taken the easyRoute53 integration offline while it investigates. Why it matters for tech: Stolen cloud keys stay usable until revoked, so the breach reaches into customers' own AWS accounts, not just the registrar's.</description>
+      <content:encoded><![CDATA[<p>Canadian registrar easyDNS said attackers entered its AWS account on 26 November and stole customer data, including AWS keys customers had stored for its easyRoute53 integration. About 100,000 active users were notified, and the exposed data may include names, addresses, phone numbers, limited billing details and password hashes for 28,941 easyMail mailboxes, stored as unsalted SHA-256 hashes that are easier to crack. easyDNS is forcing control-panel password resets, has told customers to rotate stored AWS keys immediately, and has taken the easyRoute53 integration offline while it investigates.</p><p><strong>Why it matters for tech:</strong> Stolen cloud keys stay usable until revoked, so the breach reaches into customers' own AWS accounts, not just the registrar's.</p><p>Source: </p><ul><li><a href="https://easydns.com/blog/2026/11/27/easydns-data-breach/">easyDNS</a></li><li><a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Vendor breach exposes 3.74 million New Balance Japan records</title>
       <link>https://signal.luzovi.com/brief/2026-11-30/07/</link>

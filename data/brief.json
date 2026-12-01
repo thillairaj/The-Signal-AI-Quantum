@@ -5251,6 +5251,219 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "id": "brief-2026-12-01-01",
+     "category": "AI",
+     "company": "Anthropic",
+     "headline": "Anthropic pauses its next model training for six weeks to work on safety",
+     "summary": "Anthropic chief executive Dario Amodei said the company will delay pretraining its next model from November to January, calling the move proactive rather than a response to any specific security incident. The pause is meant to fix newly identified security concerns, replace third-party dependencies with internally developed code, and set up restricted computing clusters that make model weights harder to steal. Dozens of technical staff are moving from pretraining to alignment, security, monitoring and safeguards work, and Amodei is adding a voluntary 14-day waiting period after training before a new model is used for research aimed at improving future models.",
+     "why": "It puts a frontier lab's safety schedule ahead of its training schedule, a trade-off other labs will now be measured against.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "Ars Technica",
+       "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-01-02",
+     "category": "AI",
+     "company": "Apple",
+     "headline": "Apple licenses news content so Siri AI can answer with cited reporting",
+     "summary": "Apple announced commercial partnerships with several news publishers, including the Associated Press, BBC, CNN, The Atlantic, The Washington Post and The Telegraph, to expand what Siri AI can draw on when answering questions. Siri AI responses can include past and real-time reporting licensed from these publishers, cite details from current and past reporting, and link to the sources used. Apple gave no financial terms for the deals and said more publishers will follow.",
+     "why": "Licensed, cited news gives an AI assistant a checkable answer instead of an unattributed one.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+      },
+      {
+       "label": "Apple Newsroom",
+       "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-01-03",
+     "category": "Quantum",
+     "company": "Thales Alenia Space",
+     "headline": "Europe moves its quantum satellite network from paper to test hardware",
+     "summary": "Thales Alenia Space signed two contract amendments with the European Space Agency as prime contractor for the TeQuantS project, which is developing quantum communication technology between space and Earth. The next phase sets up a quantum laboratory at the French space agency CNES to test entangled photon sources, satellite-to-ground time synchronisation and photon detection equipment. The tests will feed the QINSAT satellite mission, which aims to demonstrate entangled photon transmission between space and Earth.",
+     "why": "Satellite links are how quantum networks cross distances fibre cannot, so tested hardware is the step that turns the concept into a network.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/"
+      },
+      {
+       "label": "Thales Alenia Space",
+       "url": "https://www.thalesaleniaspace.com/en/news/thales-alenia-space-takes-new-step-towards-europes-future-quantum-satellite-internet-tequants"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-01-04",
+     "category": "Cloud & DevOps",
+     "company": "Google",
+     "headline": "Google Cloud closes November with new TPUs and agent tooling for GKE",
+     "summary": "Google Cloud's November infrastructure roundup adds TPU 8tx and TPU 8i Max to its eighth-generation TPU line, with the 8i Max doubling compute, on-chip memory and memory bandwidth per rack. Cloud Pathways, the distributed machine learning runtime behind Gemini, is now generally available on GKE, alongside generally available dynamic slicing for TPU workloads. Agent Substrate, which suspends and resumes agent sessions on warm worker pools, reached version 1.0 and was accepted into the CNCF Sandbox with gVisor and OpenRL.",
+     "why": "The additions give teams more ways to run large agent workloads on Google's own silicon and Kubernetes.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "Google Cloud Blog",
+       "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-01-05",
+     "category": "Cybersecurity",
+     "company": "Erlang/OTP",
+     "headline": "A TLS flaw in Erlang/OTP let a server skip its own identity check",
+     "summary": "A critical flaw tracked as CVE-2026-124286, rated 9.1 out of 10, affects the Erlang/OTP TLS client: when configured for full server authentication, it could complete a TLS 1.2 handshake even when a malicious server sent no certificate and an unsigned key exchange message. An attacker positioned between client and server could therefore impersonate a legitimate server and read or modify the traffic. The flaw is fixed in OTP 29.0.3, 28.5.0.9 and 27.3.4.14, and TLS 1.3 connections are not affected.",
+     "why": "Any Erlang service acting as a TLS client needs the patch or a TLS 1.3-only setting, since the flaw defeats the authentication the client was configured to demand.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-01-06",
+     "category": "Cybersecurity",
+     "company": "CISA",
+     "headline": "CISA flags two actively exploited flaws for urgent patching",
+     "summary": "CISA added two vulnerabilities to its Known Exploited Vulnerabilities catalogue on evidence of active exploitation: CVE-2026-61500, a weak random number generator in Rejetto HTTP File Server, and CVE-2026-125160, an information disclosure flaw in TYPO3 CMS. Under Binding Operational Directive 26-04, US federal civilian agencies must prioritise fixing catalogue vulnerabilities on publicly exposed assets. CISA encourages all organisations to treat catalogue entries as priorities in their own patching.",
+     "why": "A KEV listing is CISA's signal that attackers are already using a flaw, which moves it to the top of patching queues.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-01-07",
+     "category": "Cybersecurity",
+     "company": "easyDNS",
+     "headline": "easyDNS breach exposes customer AWS keys and email password hashes",
+     "summary": "Canadian registrar easyDNS said attackers entered its AWS account on 26 November and stole customer data, including AWS keys customers had stored for its easyRoute53 integration. About 100,000 active users were notified, and the exposed data may include names, addresses, phone numbers, limited billing details and password hashes for 28,941 easyMail mailboxes, stored as unsalted SHA-256 hashes that are easier to crack. easyDNS is forcing control-panel password resets, has told customers to rotate stored AWS keys immediately, and has taken the easyRoute53 integration offline while it investigates.",
+     "why": "Stolen cloud keys stay usable until revoked, so the breach reaches into customers' own AWS accounts, not just the registrar's.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "easyDNS",
+       "url": "https://easydns.com/blog/2026/11/27/easydns-data-breach/"
+      },
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-01-08",
+     "category": "Industry",
+     "company": "Amazon",
+     "headline": "Amazon takes on Microsoft and Google with AI-built office apps",
+     "summary": "Amazon Web Services announced Quick Docs, Quick Sheets and Quick Slides, a suite of office apps inside AWS Quick, its AI-native workspace for businesses. The apps are built around agents that can keep files updated and leave or respond to comments inside documents, with a visible cursor showing what each agent is working on. Quick Docs reaches preview in December, with Quick Sheets and Quick Slides previews following in January 2027, and the apps import and export Microsoft Word, Excel and PowerPoint files.",
+     "why": "It challenges the office suite duopoly with apps built around AI agents rather than added to existing ones.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+      },
+      {
+       "label": "Ars Technica",
+       "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-01-09",
+     "category": "Industry",
+     "company": "Riverlane",
+     "headline": "Riverlane raises $140 million to scale quantum error correction",
+     "summary": "Riverlane raised $140 million in Series D funding at a valuation above $1.2 billion, led by Planet First Partners with participation from NVIDIA, AMD Ventures and Rigetti Computing. The quantum error correction company will use the money to develop its Deltaflow hardware and Deltakit software, expand in the US and Asia-Pacific, and grow its team. Riverlane says its error correction system works across all major qubit types and lets the same physical qubits run up to 10,000 times more error-free operations.",
+     "why": "Error correction is the layer every quantum hardware approach needs, so funding it is a bet on the whole field rather than one qubit type.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-01-10",
+     "category": "Industry",
+     "company": "OpenAI",
+     "headline": "OpenAI countersues Apple, accusing it of stealing trade secrets",
+     "summary": "OpenAI filed a countersuit in California answering Apple's lawsuit from July, in which Apple alleged former engineers who joined OpenAI stole its trade secrets to advance OpenAI's first AI hardware device. OpenAI now claims Apple obtained confidential engineering and manufacturing information through a former OpenAI employee, pressured shared suppliers not to assign resources to OpenAI projects, and used employment restrictions to stop staff leaving. The trial in Apple's lawsuit against OpenAI is still scheduled to start on 19 July 2027.",
+     "why": "OpenAI and Apple are now suing each other over staff and suppliers, which puts hiring and hardware plans on both sides under court scrutiny.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
+      },
+      {
+       "label": "Ars Technica",
+       "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-01-11",
+     "category": "Policy",
+     "company": "Meta",
+     "headline": "Meta agrees to two-click illegal content reporting across the EU",
+     "summary": "The European Commission accepted binding commitments from Meta under the Digital Services Act, closing its case on how Facebook and Instagram users report illegal content and challenge moderation decisions. Users in the EU will reach reporting tools in two clicks instead of 11 to 20, choose from common categories such as fraud or illegal goods without giving a legal explanation, and attach up to three files when appealing a decision. Meta has four months to put the changes in place, and the Commission said it will monitor compliance; the case follows preliminary findings issued in October 2025.",
+     "why": "Binding commitments with a four-month deadline turn a long-running dispute about reporting tools into a fixed compliance timetable.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "European Commission",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2616"
+      },
+      {
+       "label": "Reuters",
+       "url": "https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-01-12",
+     "category": "Policy",
+     "company": "European Commission",
+     "headline": "Europe gets a ten-point blueprint for industrial AI",
+     "summary": "Special Envoy for Industrial AI Jim Hagemann Snabe presented a blueprint titled Europe's industrial AI opportunity to Commission President Ursula von der Leyen on 30 November. The document sets out ten initiatives across six priority sectors, health, transport, agri-food, defence and space, advanced manufacturing and robotics, and proposes raising the EU share of global AI computing capacity from under 5 percent to at least 15 percent by 2030. The Commission is taking feedback on the proposals until 22 January 2027 and will take stock of progress in March 2027; the recommendations are advisory and do not commit the Commission to an official position.",
+     "why": "The document gives the Commission a concrete set of proposals to judge, with dates attached for feedback and review.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "European Commission",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617"
+      },
+      {
+       "label": "European Commission",
+       "url": "https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

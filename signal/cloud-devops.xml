@@ -4,8 +4,17 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 01:36:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 01:37:13 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Cloud closes November with new TPUs and agent tooling for GKE</title>
+      <link>https://signal.luzovi.com/brief/2026-12-01/04/</link>
+      <guid isPermaLink="false">brief-2026-12-01-04</guid>
+      <pubDate>Tue, 01 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Google Cloud's November infrastructure roundup adds TPU 8tx and TPU 8i Max to its eighth-generation TPU line, with the 8i Max doubling compute, on-chip memory and memory bandwidth per rack. Cloud Pathways, the distributed machine learning runtime behind Gemini, is now generally available on GKE, alongside generally available dynamic slicing for TPU workloads. Agent Substrate, which suspends and resumes agent sessions on warm worker pools, reached version 1.0 and was accepted into the CNCF Sandbox with gVisor and OpenRL. Why it matters for tech: The additions give teams more ways to run large agent workloads on Google's own silicon and Kubernetes.</description>
+      <content:encoded><![CDATA[<p>Google Cloud's November infrastructure roundup adds TPU 8tx and TPU 8i Max to its eighth-generation TPU line, with the 8i Max doubling compute, on-chip memory and memory bandwidth per rack. Cloud Pathways, the distributed machine learning runtime behind Gemini, is now generally available on GKE, alongside generally available dynamic slicing for TPU workloads. Agent Substrate, which suspends and resumes agent sessions on warm worker pools, reached version 1.0 and was accepted into the CNCF Sandbox with gVisor and OpenRL.</p><p><strong>Why it matters for tech:</strong> The additions give teams more ways to run large agent workloads on Google's own silicon and Kubernetes.</p><p>Source: </p><ul><li><a href="https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/">Google Cloud Blog</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>AWS tool traces AI spending to the person or role behind it</title>
       <link>https://signal.luzovi.com/brief/2026-11-30/06/</link>
