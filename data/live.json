@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-02T23:58:58+05:30",
-  "next_update": "2026-12-03T00:00:00+05:30",
+  "updated": "2026-12-03T02:00:21+05:30",
+  "next_update": "2026-12-03T04:00:00+05:30",
   "delay_hours": 2,
   "items": [
+    {
+      "id": "live-2026-12-03-01",
+      "published": "2026-12-03T00:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Foxconn",
+      "headline": "Foxconn confirms breach after ransomware group claims theft and demands 15 million dollars",
+      "what": "Foxconn has confirmed that some of its servers were compromised, after the ransomware group WhiteArmor claimed it stole company data and demanded a 15 million dollar ransom in Bitcoin. WhiteArmor posted its claim on 29 November, saying it had taken 30,120 files including recruitment and employee records, supplier information, factory access records and bidding data, and threatening to publish the material on 19 December. The group says the records include national identification numbers, phone numbers and home addresses. Foxconn said its security team secured the affected servers and patched the faults, found no encryption of its systems, and that operations continue normally with no material effect on its finances or business. The company did not confirm the type or volume of data the group claims to hold.",
+      "why": "Foxconn is the world's largest contract electronics manufacturer, assembling devices for Apple and other technology companies and building AI servers, so a confirmed breach at the company matters even though Foxconn says operations are unaffected. The 19 December publication deadline is the next point at which the scale of the theft can be judged, since Foxconn has not confirmed what the group actually took.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+        }
+      ]
+    },
     {
       "id": "live-2026-12-02-05",
       "published": "2026-12-02T20:00:00+05:30",
