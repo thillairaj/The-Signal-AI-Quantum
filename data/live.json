@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T22:01:11+05:30",
-  "next_update": "2026-12-02T22:00:00+05:30",
+  "updated": "2026-12-02T23:58:58+05:30",
+  "next_update": "2026-12-03T00:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -102,46 +102,6 @@
       ],
       "what": "From 2 December, the EU AI Act bans AI systems built to generate or manipulate intimate images, video or audio of a real person without that person's consent, and material showing child sexual abuse. Providers of generative AI systems already on the market before 2 August 2026 must also now mark synthetic audio, image, video and text output in a machine readable format so it can be detected as AI made. The changes arrive through Regulation (EU) 2026/1744, the Digital Omnibus on AI, which also moves the high risk system rules to December 2027.",
       "why": "This is the first time the Act bans a specific kind of AI generated content outright, and the marking duty now covers older systems as well as new ones, so every major AI provider selling in the EU must make its synthetic output detectable as machine made. Breaches of the transparency duties can draw fines of up to 15 million euro or 3 percent of worldwide turnover."
-    },
-    {
-      "id": "live-2026-12-01-10",
-      "published": "2026-12-01T22:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Microsoft",
-      "headline": "Microsoft details AI assisted intrusion that reached subscriber records in minutes",
-      "what": "Microsoft Threat Intelligence reported on 1 December that an intrusion at an unnamed internet service provider used an AI native penetration testing platform called CyberStrikeAI. The operation queried subscriber records about seven minutes after the first recovered command and placed PHP shells on three peer servers within 13 minutes, then built an internal relay when direct outbound connections failed. Microsoft linked the compromised hosts to infrastructure serving a CyberStrikeAI console and assessed that AI capabilities assisted parts of the operation, while finding no evidence that it ran without a human operator. Microsoft also described seven other intrusions with similar fast and iterative patterns, without linking them to a known AI console.",
-      "why": "It is the first detailed account from a major vendor of an AI assisted attack framework used in a live intrusion, and it shows how quickly such tooling can move from initial access to customer data and across servers, which sets the speed defenders must match.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Microsoft Security Blog",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
-        },
-        {
-          "label": "The Hacker News",
-          "url": "http://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-01-09",
-      "published": "2026-12-01T22:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Google and Anthropic",
-      "headline": "Google and Anthropic AI models independently found an 18 year old firmware flaw that can bypass Secure Boot",
-      "what": "AI models at Google and Anthropic independently found CVE-2026-97631, an 18 year old flaw in the network boot code of EDK II, the open source firmware that most hardware makers use to build UEFI. An attacker who can reach a machine while it is network booting can overflow a fixed buffer with oversized error messages and, if the firmware build is known, run code before the operating system loads. Google's team proved the flaw in the lab, booting an unsigned operating system with Secure Boot still switched on. The code fix was merged on 15 October, but vendor firmware updates are still arriving model by model, and Anthropic estimates the fix will take six to 12 months or more to reach deployed machines.",
-      "why": "The flaw is rated 9.5 out of 10, it sat unnoticed for 18 years in code that runs before any operating system security, and it shows both how AI can find old flaws and how slowly firmware fixes reach real servers.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
-        },
-        {
-          "label": "TianoCore advisory GHSA-99cj-7hg9-mp4m",
-          "url": "https://github.com/tianocore/edk2/security/advisories/GHSA-99cj-7hg9-mp4m"
-        }
-      ]
     }
   ]
 }
