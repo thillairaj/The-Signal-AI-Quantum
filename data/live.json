@@ -2,26 +2,26 @@
   "delay_hours": 2,
   "items": [
     {
-      "category": "Cybersecurity",
-      "company": "Apple",
+      "category": "Policy",
+      "company": "European Union",
       "financial": false,
-      "headline": "Government linked spyware sat on Apple's App Store for six months",
-      "id": "live-2026-12-01-05",
-      "published": "2026-12-01T08:00:00+05:30",
+      "headline": "EU AI Act bans AI made intimate images without consent and requires marking of AI content",
+      "id": "live-2026-12-02-01",
+      "published": "2026-12-02T04:00:00+05:30",
       "sources": [
         {
-          "label": "Neowin",
-          "url": "https://www.neowin.net/news/government-linked-malware-found-available-on-the-apple-app-store-for-six-months/"
+          "label": "EUR-Lex, Regulation (EU) 2026/1744",
+          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
         },
         {
-          "label": "Cybersecurity News",
-          "url": "https://cybersecuritynews.com/spyware-hid-in-apples-app-store/amp/"
+          "label": "Matheson",
+          "url": "https://www.matheson.com/insights/the-eu-ai-act-new-prohibited-practices-and-transparency-deadline/"
         }
       ],
-      "what": "Researchers at the Italian digital rights group Osservatorio Nessuno found that an iPhone app called MySupport, listed as a tool to check signal and call quality, hid spyware called UltraMob that could record nearby sound, track location and read contacts, photos and videos. A later version could also read WhatsApp chats on some iPhones running older software, using a flaw Apple fixed in August. The app was on the App Store from April until late September, reached fewer than 5,000 users by one estimate, and only switched its surveillance features on for people given an activation code. Apple removed it after the researchers reported it. The spyware is traced to Robco, an Italian surveillance company that appears to sell to government clients.",
-      "why": "A government linked surveillance tool passed Apple's app review and stayed available for six months, which shows how store checks can miss software built to look harmless until it is switched on. The case also shows why keeping phones updated matters, since the WhatsApp access relied on a flaw Apple had already fixed."
+      "what": "From 2 December, the EU AI Act bans AI systems built to generate or manipulate intimate images, video or audio of a real person without that person's consent, and material showing child sexual abuse. Providers of generative AI systems already on the market before 2 August 2026 must also now mark synthetic audio, image, video and text output in a machine readable format so it can be detected as AI made. The changes arrive through Regulation (EU) 2026/1744, the Digital Omnibus on AI, which also moves the high risk system rules to December 2027.",
+      "why": "This is the first time the Act bans a specific kind of AI generated content outright, and the marking duty now covers older systems as well as new ones, so every major AI provider selling in the EU must make its synthetic output detectable as machine made. Breaches of the transparency duties can draw fines of up to 15 million euro or 3 percent of worldwide turnover."
     }
   ],
-  "next_update": "2026-12-02T08:00:00+05:30",
-  "updated": "2026-12-02T06:00:29+05:30"
+  "next_update": "2026-12-02T10:00:00+05:30",
+  "updated": "2026-12-02T08:04:04+05:30"
 }
