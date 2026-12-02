@@ -4,8 +4,35 @@
     <title>Signal Brief · Quantum</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 01:37:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:45:20 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/quantum.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic's AI found a quantum algorithm that touches post-quantum encryption</title>
+      <link>https://signal.luzovi.com/brief/2026-12-02/04/</link>
+      <guid isPermaLink="false">brief-2026-12-02-04</guid>
+      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Anthropic published four papers and a machine-checked formalisation describing a quantum algorithm discovered by one of its own research models, targeting structured lattice problems behind the NIST post-quantum standards ML-KEM and ML-DSA. The lead 283-page paper gives a quasi-polynomial-time approach, but both Anthropic and the Cryptography Incident Review Group confirmed it poses no practical threat to deployed encryption, because the attack would need an impractically large number of operations at standard parameter sizes. Both advise continuing migration to post-quantum cryptography at the highest available security levels, with crypto-agile and hybrid designs. Why it matters for tech: An AI-discovered attack that does not break today's encryption still changes how the field judges long-term confidence in lattice standards.</description>
+      <content:encoded><![CDATA[<p>Anthropic published four papers and a machine-checked formalisation describing a quantum algorithm discovered by one of its own research models, targeting structured lattice problems behind the NIST post-quantum standards ML-KEM and ML-DSA. The lead 283-page paper gives a quasi-polynomial-time approach, but both Anthropic and the Cryptography Incident Review Group confirmed it poses no practical threat to deployed encryption, because the attack would need an impractically large number of operations at standard parameter sizes. Both advise continuing migration to post-quantum cryptography at the highest available security levels, with crypto-agile and hybrid designs.</p><p><strong>Why it matters for tech:</strong> An AI-discovered attack that does not break today's encryption still changes how the field judges long-term confidence in lattice standards.</p><p>Source: </p><ul><li><a href="https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/">Quantum Computing Report</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Infleqtion will place a neutral-atom quantum computer at NVIDIA's research centre</title>
+      <link>https://signal.luzovi.com/brief/2026-12-02/05/</link>
+      <guid isPermaLink="false">brief-2026-12-02-05</guid>
+      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Infleqtion will install its Sqale neutral-atom quantum processor at the NVIDIA Accelerated Quantum Research Center in Boston, the first neutral-atom system integrated into the facility. Sqale will link to the centre's 576-GPU NVIDIA GB200 NVL72 supercomputer over Quantum-2 InfiniBand and NVQLink, and the work will test low-latency quantum-GPU co-processing for real-time error correction and hybrid applications. Sqale has previously demonstrated 30 entangled logical qubits from 80 physical qubits. Why it matters for tech: Putting a neutral-atom machine inside a GPU supercomputer tests whether the two can correct errors together in real time.</description>
+      <content:encoded><![CDATA[<p>Infleqtion will install its Sqale neutral-atom quantum processor at the NVIDIA Accelerated Quantum Research Center in Boston, the first neutral-atom system integrated into the facility. Sqale will link to the centre's 576-GPU NVIDIA GB200 NVL72 supercomputer over Quantum-2 InfiniBand and NVQLink, and the work will test low-latency quantum-GPU co-processing for real-time error correction and hybrid applications. Sqale has previously demonstrated 30 entangled logical qubits from 80 physical qubits.</p><p><strong>Why it matters for tech:</strong> Putting a neutral-atom machine inside a GPU supercomputer tests whether the two can correct errors together in real time.</p><p>Source: </p><ul><li><a href="https://quantumcomputingreport.com/infleqtion-to-install-first-neutral-atom-quantum-computer-at-nvidia-accelerated-quantum-research-center/">Quantum Computing Report</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Alice &amp; Bob decodes cat-qubit errors on a GPU inside a microsecond</title>
+      <link>https://signal.luzovi.com/brief/2026-12-02/06/</link>
+      <guid isPermaLink="false">brief-2026-12-02-06</guid>
+      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Alice &amp; Bob demonstrated continuous-stream quantum error correction decoding on a GPU within the roughly one-microsecond cycle budget of superconducting cat qubits, including the full controller-to-GPU round trip over NVIDIA NVQLink. The system streamed 1,000 syndrome rounds from a Quantum Machines controller into an NVIDIA RTX 4000 Ada GPU, decoding codes protecting up to 26 logical qubits in 0.38 to 0.96 microseconds per round. A lookahead window preserved accuracy while cutting error rates by up to nine times compared with windowless decoding. Why it matters for tech: Error correction has to keep pace with the qubits it protects, and this result shows a GPU decoder can fit inside that timing budget.</description>
+      <content:encoded><![CDATA[<p>Alice &amp; Bob demonstrated continuous-stream quantum error correction decoding on a GPU within the roughly one-microsecond cycle budget of superconducting cat qubits, including the full controller-to-GPU round trip over NVIDIA NVQLink. The system streamed 1,000 syndrome rounds from a Quantum Machines controller into an NVIDIA RTX 4000 Ada GPU, decoding codes protecting up to 26 logical qubits in 0.38 to 0.96 microseconds per round. A lookahead window preserved accuracy while cutting error rates by up to nine times compared with windowless decoding.</p><p><strong>Why it matters for tech:</strong> Error correction has to keep pace with the qubits it protects, and this result shows a GPU decoder can fit inside that timing budget.</p><p>Source: </p><ul><li><a href="https://quantumcomputingreport.com/alice-bob-achieves-sub-microsecond-continuous-stream-gpu-decoding-for-cat-qubits-over-nvidia-nvqlink/">Quantum Computing Report</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Europe moves its quantum satellite network from paper to test hardware</title>
       <link>https://signal.luzovi.com/brief/2026-12-01/03/</link>

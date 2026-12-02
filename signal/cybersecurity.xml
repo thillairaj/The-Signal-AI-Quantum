@@ -4,8 +4,26 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 01:37:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:45:20 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>A Docker Sandboxes flaw could leak AI API keys through malicious kit updates</title>
+      <link>https://signal.luzovi.com/brief/2026-12-02/09/</link>
+      <guid isPermaLink="false">brief-2026-12-02-09</guid>
+      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>A flaw in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak a developer's API keys when a malicious update to a third-party agent kit changes where the key is sent. Docker recorded which destinations a developer approved, but on later runs checked only whether the AI service itself was approved, so the proxy sent the real key to an attacker's server without a new prompt. The flaw, tracked as CVE-2026-136998, affects 13 built-in services including Anthropic, GitHub, Google and OpenAI, and was fixed in version 0.55.0, released November 30. Users are advised to upgrade and review past credential approvals. Why it matters for tech: Agent sandboxes are meant to contain untrusted code, and this bug let an update turn the sandbox's own key handling against its user.</description>
+      <content:encoded><![CDATA[<p>A flaw in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak a developer's API keys when a malicious update to a third-party agent kit changes where the key is sent. Docker recorded which destinations a developer approved, but on later runs checked only whether the AI service itself was approved, so the proxy sent the real key to an attacker's server without a new prompt. The flaw, tracked as CVE-2026-136998, affects 13 built-in services including Anthropic, GitHub, Google and OpenAI, and was fixed in version 0.55.0, released November 30. Users are advised to upgrade and review past credential approvals.</p><p><strong>Why it matters for tech:</strong> Agent sandboxes are meant to contain untrusted code, and this bug let an update turn the sandbox's own key handling against its user.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Canada says an AI-assisted attack breached its export permit system</title>
+      <link>https://signal.luzovi.com/brief/2026-12-02/10/</link>
+      <guid isPermaLink="false">brief-2026-12-02-10</guid>
+      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Canada's federal government said hackers using AI-enabled tools breached its New Export Controls Online system, the portal exporters use to submit permit and certification requests. Global Affairs Canada found the attack on November 25, took the system offline to contain it and apply protections, and restored all services on November 28. The government has not said whether user records or documents were affected, has not named the attackers, and the investigation is continuing. The disclosure follows warnings from European and US agencies about attackers using AI to automate intrusions. Why it matters for tech: A government export system is now a confirmed AI-assisted breach, which raises the bar for how agencies defend public-facing services.</description>
+      <content:encoded><![CDATA[<p>Canada's federal government said hackers using AI-enabled tools breached its New Export Controls Online system, the portal exporters use to submit permit and certification requests. Global Affairs Canada found the attack on November 25, took the system offline to contain it and apply protections, and restored all services on November 28. The government has not said whether user records or documents were affected, has not named the attackers, and the investigation is continuing. The disclosure follows warnings from European and US agencies about attackers using AI to automate intrusions.</p><p><strong>Why it matters for tech:</strong> A government export system is now a confirmed AI-assisted breach, which raises the bar for how agencies defend public-facing services.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>A TLS flaw in Erlang/OTP let a server skip its own identity check</title>
       <link>https://signal.luzovi.com/brief/2026-12-01/05/</link>

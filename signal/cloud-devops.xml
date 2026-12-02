@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 01:37:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:45:20 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AWS launches Ergo, a 1.1-trillion-parameter open-weights model for coding agents</title>
+      <link>https://signal.luzovi.com/brief/2026-12-02/07/</link>
+      <guid isPermaLink="false">brief-2026-12-02-07</guid>
+      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>AWS launched Ergo at re:Invent, a 1.1-trillion-parameter mixture-of-experts model built for agentic coding and software engineering, with 55 billion parameters active per token, a 1-million-token context window and up to 128,000 output tokens. Its weights are on Hugging Face under Amazon's open-weights licence, free for commercial use, and it runs on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens, at over 400 tokens per second on Trainium3. AWS says Ergo leads open-weights models on its internal coding tasks, completing them 50 percent faster at 10 percent lower cost than Kimi K3.1 Pro, though Kimi still beats it on 8 of the 12 benchmarks AWS reports. Why it matters for tech: A cloud provider shipping its own frontier coding model changes who sets the price and the pace for agent work.</description>
+      <content:encoded><![CDATA[<p>AWS launched Ergo at re:Invent, a 1.1-trillion-parameter mixture-of-experts model built for agentic coding and software engineering, with 55 billion parameters active per token, a 1-million-token context window and up to 128,000 output tokens. Its weights are on Hugging Face under Amazon's open-weights licence, free for commercial use, and it runs on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens, at over 400 tokens per second on Trainium3. AWS says Ergo leads open-weights models on its internal coding tasks, completing them 50 percent faster at 10 percent lower cost than Kimi K3.1 Pro, though Kimi still beats it on 8 of the 12 benchmarks AWS reports.</p><p><strong>Why it matters for tech:</strong> A cloud provider shipping its own frontier coding model changes who sets the price and the pace for agent work.</p><p>Source: </p><ul><li><a href="https://thenewstack.io/aws-ergo-model/">The New Stack</a></li><li><a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/">AWS News Blog</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>AWS pitches a full stack for agents that can be trusted with bigger jobs</title>
+      <link>https://signal.luzovi.com/brief/2026-12-02/08/</link>
+      <guid isPermaLink="false">brief-2026-12-02-08</guid>
+      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>At re:Invent, AWS framed its agent announcements around three gaps: task quality and cost, control, and whole-system performance. AWS Greenlight, now in preview, turns company policies into deterministic rules enforced outside the agent, and new IAM for agents gives each agent its own identity. New Graviton5 instances handle the CPU work around model calls, the Trainium3SR system accelerates response generation, and Trainium4 UltraServers are expected in production in the second half of 2027. Cox Automotive, an early AgentCore user, has put 17 agentic solutions into production in under a year. Why it matters for tech: Agents that take hundreds of steps need rules, identity and cost controls, not just a faster model.</description>
+      <content:encoded><![CDATA[<p>At re:Invent, AWS framed its agent announcements around three gaps: task quality and cost, control, and whole-system performance. AWS Greenlight, now in preview, turns company policies into deterministic rules enforced outside the agent, and new IAM for agents gives each agent its own identity. New Graviton5 instances handle the CPU work around model calls, the Trainium3SR system accelerates response generation, and Trainium4 UltraServers are expected in production in the second half of 2027. Cox Automotive, an early AgentCore user, has put 17 agentic solutions into production in under a year.</p><p><strong>Why it matters for tech:</strong> Agents that take hundreds of steps need rules, identity and cost controls, not just a faster model.</p><p>Source: </p><ul><li><a href="https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/">AWS News Blog</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Google Cloud closes November with new TPUs and agent tooling for GKE</title>
       <link>https://signal.luzovi.com/brief/2026-12-01/04/</link>

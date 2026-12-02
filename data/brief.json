@@ -5464,6 +5464,180 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "items": [
+    {
+     "id": "brief-2026-12-02-01",
+     "category": "AI",
+     "company": "NVIDIA",
+     "headline": "NVIDIA's Vera Rubin chips reach general availability on Amazon's cloud",
+     "summary": "Amazon EC2 P7 UltraServers and instances running NVIDIA's Vera Rubin platform are now generally available, aimed at training and running large AI models and agentic systems. The P7-VeraRubin UltraServers deliver 2.3 times the GPU compute of the previous P6e-GB300 generation, and P7-Rubin instances deliver 2.6 times the GPU compute of P6-B300 instances. The two companies also deepened software ties, with NVIDIA Dynamo support in SageMaker HyperPod Inference and the new AWS open-weights model Ergo running on NVIDIA GPUs.",
+     "why": "The newest AI hardware tier is now rentable by the hour, so frontier-scale training and inference no longer need a buyer to own the machines.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "NVIDIA Blog",
+       "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-02-02",
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI deepens its AWS partnership with cyber models and joint engineering",
+     "summary": "OpenAI expanded its work with AWS at re:Invent, putting its cyber models on Amazon Bedrock so enterprises can probe applications for flaws, and offering up to $25 million in OpenAI-funded AWS credits to eligible customers in essential-services industries, $50,000 per customer, expiring March 31, 2027. Amazon Bedrock Managed Agents for OpenAI is in public preview, and AWS engineering teams are using Codex internally. The two companies also launched a joint forward-deployed engineering programme, staffing engineers from AWS, OpenAI and OpenAI Deployment Company inside a customer's own environment.",
+     "why": "A rival cloud deal now sits beside OpenAI's Microsoft ties, and the cyber focus turns model access into a security product.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "OpenAI Blog",
+       "url": "https://openai.com/index/openai-aws-reinvent-2026"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-02-03",
+     "category": "AI",
+     "company": "Google DeepMind",
+     "headline": "DeepMind's CellGemma predicts how cells react to candidate drugs",
+     "summary": "Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, immune signals, gene edits and real patient tumour data, trained on more than 564 million cell states. Built on the Gemma 4 E4B architecture, it is small enough to run large virtual screens on a single modern workstation GPU. In lab tests with academic partners, drugs prioritised by CellGemma made resistant thyroid tumour cells visible to CAR T immunotherapy, which then cleared them where CAR T cells alone could not. The model is released under an Apache 2.0 licence.",
+     "why": "Virtual drug screening that runs on one GPU puts early cancer research within reach of far smaller labs.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "Google DeepMind",
+       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-02-04",
+     "category": "Quantum",
+     "company": "Anthropic",
+     "headline": "Anthropic's AI found a quantum algorithm that touches post-quantum encryption",
+     "summary": "Anthropic published four papers and a machine-checked formalisation describing a quantum algorithm discovered by one of its own research models, targeting structured lattice problems behind the NIST post-quantum standards ML-KEM and ML-DSA. The lead 283-page paper gives a quasi-polynomial-time approach, but both Anthropic and the Cryptography Incident Review Group confirmed it poses no practical threat to deployed encryption, because the attack would need an impractically large number of operations at standard parameter sizes. Both advise continuing migration to post-quantum cryptography at the highest available security levels, with crypto-agile and hybrid designs.",
+     "why": "An AI-discovered attack that does not break today's encryption still changes how the field judges long-term confidence in lattice standards.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-02-05",
+     "category": "Quantum",
+     "company": "Infleqtion",
+     "headline": "Infleqtion will place a neutral-atom quantum computer at NVIDIA's research centre",
+     "summary": "Infleqtion will install its Sqale neutral-atom quantum processor at the NVIDIA Accelerated Quantum Research Center in Boston, the first neutral-atom system integrated into the facility. Sqale will link to the centre's 576-GPU NVIDIA GB200 NVL72 supercomputer over Quantum-2 InfiniBand and NVQLink, and the work will test low-latency quantum-GPU co-processing for real-time error correction and hybrid applications. Sqale has previously demonstrated 30 entangled logical qubits from 80 physical qubits.",
+     "why": "Putting a neutral-atom machine inside a GPU supercomputer tests whether the two can correct errors together in real time.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/infleqtion-to-install-first-neutral-atom-quantum-computer-at-nvidia-accelerated-quantum-research-center/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-02-06",
+     "category": "Quantum",
+     "company": "Alice & Bob",
+     "headline": "Alice & Bob decodes cat-qubit errors on a GPU inside a microsecond",
+     "summary": "Alice & Bob demonstrated continuous-stream quantum error correction decoding on a GPU within the roughly one-microsecond cycle budget of superconducting cat qubits, including the full controller-to-GPU round trip over NVIDIA NVQLink. The system streamed 1,000 syndrome rounds from a Quantum Machines controller into an NVIDIA RTX 4000 Ada GPU, decoding codes protecting up to 26 logical qubits in 0.38 to 0.96 microseconds per round. A lookahead window preserved accuracy while cutting error rates by up to nine times compared with windowless decoding.",
+     "why": "Error correction has to keep pace with the qubits it protects, and this result shows a GPU decoder can fit inside that timing budget.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/alice-bob-achieves-sub-microsecond-continuous-stream-gpu-decoding-for-cat-qubits-over-nvidia-nvqlink/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-02-07",
+     "category": "Cloud & DevOps",
+     "company": "AWS",
+     "headline": "AWS launches Ergo, a 1.1-trillion-parameter open-weights model for coding agents",
+     "summary": "AWS launched Ergo at re:Invent, a 1.1-trillion-parameter mixture-of-experts model built for agentic coding and software engineering, with 55 billion parameters active per token, a 1-million-token context window and up to 128,000 output tokens. Its weights are on Hugging Face under Amazon's open-weights licence, free for commercial use, and it runs on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens, at over 400 tokens per second on Trainium3. AWS says Ergo leads open-weights models on its internal coding tasks, completing them 50 percent faster at 10 percent lower cost than Kimi K3.1 Pro, though Kimi still beats it on 8 of the 12 benchmarks AWS reports.",
+     "why": "A cloud provider shipping its own frontier coding model changes who sets the price and the pace for agent work.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "The New Stack",
+       "url": "https://thenewstack.io/aws-ergo-model/"
+      },
+      {
+       "label": "AWS News Blog",
+       "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-02-08",
+     "category": "Cloud & DevOps",
+     "company": "AWS",
+     "headline": "AWS pitches a full stack for agents that can be trusted with bigger jobs",
+     "summary": "At re:Invent, AWS framed its agent announcements around three gaps: task quality and cost, control, and whole-system performance. AWS Greenlight, now in preview, turns company policies into deterministic rules enforced outside the agent, and new IAM for agents gives each agent its own identity. New Graviton5 instances handle the CPU work around model calls, the Trainium3SR system accelerates response generation, and Trainium4 UltraServers are expected in production in the second half of 2027. Cox Automotive, an early AgentCore user, has put 17 agentic solutions into production in under a year.",
+     "why": "Agents that take hundreds of steps need rules, identity and cost controls, not just a faster model.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "AWS News Blog",
+       "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-02-09",
+     "category": "Cybersecurity",
+     "company": "Docker",
+     "headline": "A Docker Sandboxes flaw could leak AI API keys through malicious kit updates",
+     "summary": "A flaw in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak a developer's API keys when a malicious update to a third-party agent kit changes where the key is sent. Docker recorded which destinations a developer approved, but on later runs checked only whether the AI service itself was approved, so the proxy sent the real key to an attacker's server without a new prompt. The flaw, tracked as CVE-2026-136998, affects 13 built-in services including Anthropic, GitHub, Google and OpenAI, and was fixed in version 0.55.0, released November 30. Users are advised to upgrade and review past credential approvals.",
+     "why": "Agent sandboxes are meant to contain untrusted code, and this bug let an update turn the sandbox's own key handling against its user.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-02-10",
+     "category": "Cybersecurity",
+     "company": "Government of Canada",
+     "headline": "Canada says an AI-assisted attack breached its export permit system",
+     "summary": "Canada's federal government said hackers using AI-enabled tools breached its New Export Controls Online system, the portal exporters use to submit permit and certification requests. Global Affairs Canada found the attack on November 25, took the system offline to contain it and apply protections, and restored all services on November 28. The government has not said whether user records or documents were affected, has not named the attackers, and the investigation is continuing. The disclosure follows warnings from European and US agencies about attackers using AI to automate intrusions.",
+     "why": "A government export system is now a confirmed AI-assisted breach, which raises the bar for how agencies defend public-facing services.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-02-11",
+     "category": "Industry",
+     "company": "Quantized Technologies",
+     "headline": "Quantized Technologies raises $5.5 million to network quantum computers",
+     "summary": "Canadian company Quantized Technologies closed a US$5.5 million seed round led by BDC Capital's Seed Venture Fund, with BOSS Group, SaaS Ventures, Accelerate Fund IV and QAI Ventures also taking part. The company is building the networking layer to connect quantum computers, memories and sensors across distances and hardware platforms, centred on its QuEDGE technology for distributing quantum entanglement. The funding will go toward developing that infrastructure and moving it toward commercial validation, using much of the communications infrastructure already in place to keep costs down.",
+     "why": "Quantum computers gain value when they can work together, and this round funds the links between them rather than another machine.",
+     "source_date": "2026-12-01",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/01/quantized-technologies-raises-5-5-million-seed-funding/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

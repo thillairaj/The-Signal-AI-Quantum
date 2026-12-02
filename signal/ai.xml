@@ -4,8 +4,35 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Tue, 01 Dec 2026 01:37:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:45:20 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>NVIDIA's Vera Rubin chips reach general availability on Amazon's cloud</title>
+      <link>https://signal.luzovi.com/brief/2026-12-02/01/</link>
+      <guid isPermaLink="false">brief-2026-12-02-01</guid>
+      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Amazon EC2 P7 UltraServers and instances running NVIDIA's Vera Rubin platform are now generally available, aimed at training and running large AI models and agentic systems. The P7-VeraRubin UltraServers deliver 2.3 times the GPU compute of the previous P6e-GB300 generation, and P7-Rubin instances deliver 2.6 times the GPU compute of P6-B300 instances. The two companies also deepened software ties, with NVIDIA Dynamo support in SageMaker HyperPod Inference and the new AWS open-weights model Ergo running on NVIDIA GPUs. Why it matters for tech: The newest AI hardware tier is now rentable by the hour, so frontier-scale training and inference no longer need a buyer to own the machines.</description>
+      <content:encoded><![CDATA[<p>Amazon EC2 P7 UltraServers and instances running NVIDIA's Vera Rubin platform are now generally available, aimed at training and running large AI models and agentic systems. The P7-VeraRubin UltraServers deliver 2.3 times the GPU compute of the previous P6e-GB300 generation, and P7-Rubin instances deliver 2.6 times the GPU compute of P6-B300 instances. The two companies also deepened software ties, with NVIDIA Dynamo support in SageMaker HyperPod Inference and the new AWS open-weights model Ergo running on NVIDIA GPUs.</p><p><strong>Why it matters for tech:</strong> The newest AI hardware tier is now rentable by the hour, so frontier-scale training and inference no longer need a buyer to own the machines.</p><p>Source: </p><ul><li><a href="https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/">NVIDIA Blog</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI deepens its AWS partnership with cyber models and joint engineering</title>
+      <link>https://signal.luzovi.com/brief/2026-12-02/02/</link>
+      <guid isPermaLink="false">brief-2026-12-02-02</guid>
+      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>OpenAI expanded its work with AWS at re:Invent, putting its cyber models on Amazon Bedrock so enterprises can probe applications for flaws, and offering up to $25 million in OpenAI-funded AWS credits to eligible customers in essential-services industries, $50,000 per customer, expiring March 31, 2027. Amazon Bedrock Managed Agents for OpenAI is in public preview, and AWS engineering teams are using Codex internally. The two companies also launched a joint forward-deployed engineering programme, staffing engineers from AWS, OpenAI and OpenAI Deployment Company inside a customer's own environment. Why it matters for tech: A rival cloud deal now sits beside OpenAI's Microsoft ties, and the cyber focus turns model access into a security product.</description>
+      <content:encoded><![CDATA[<p>OpenAI expanded its work with AWS at re:Invent, putting its cyber models on Amazon Bedrock so enterprises can probe applications for flaws, and offering up to $25 million in OpenAI-funded AWS credits to eligible customers in essential-services industries, $50,000 per customer, expiring March 31, 2027. Amazon Bedrock Managed Agents for OpenAI is in public preview, and AWS engineering teams are using Codex internally. The two companies also launched a joint forward-deployed engineering programme, staffing engineers from AWS, OpenAI and OpenAI Deployment Company inside a customer's own environment.</p><p><strong>Why it matters for tech:</strong> A rival cloud deal now sits beside OpenAI's Microsoft ties, and the cyber focus turns model access into a security product.</p><p>Source: </p><ul><li><a href="https://openai.com/index/openai-aws-reinvent-2026">OpenAI Blog</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>DeepMind's CellGemma predicts how cells react to candidate drugs</title>
+      <link>https://signal.luzovi.com/brief/2026-12-02/03/</link>
+      <guid isPermaLink="false">brief-2026-12-02-03</guid>
+      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, immune signals, gene edits and real patient tumour data, trained on more than 564 million cell states. Built on the Gemma 4 E4B architecture, it is small enough to run large virtual screens on a single modern workstation GPU. In lab tests with academic partners, drugs prioritised by CellGemma made resistant thyroid tumour cells visible to CAR T immunotherapy, which then cleared them where CAR T cells alone could not. The model is released under an Apache 2.0 licence. Why it matters for tech: Virtual drug screening that runs on one GPU puts early cancer research within reach of far smaller labs.</description>
+      <content:encoded><![CDATA[<p>Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, immune signals, gene edits and real patient tumour data, trained on more than 564 million cell states. Built on the Gemma 4 E4B architecture, it is small enough to run large virtual screens on a single modern workstation GPU. In lab tests with academic partners, drugs prioritised by CellGemma made resistant thyroid tumour cells visible to CAR T immunotherapy, which then cleared them where CAR T cells alone could not. The model is released under an Apache 2.0 licence.</p><p><strong>Why it matters for tech:</strong> Virtual drug screening that runs on one GPU puts early cancer research within reach of far smaller labs.</p><p>Source: </p><ul><li><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/">Google DeepMind</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Anthropic pauses its next model training for six weeks to work on safety</title>
       <link>https://signal.luzovi.com/brief/2026-12-01/01/</link>
