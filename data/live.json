@@ -3,86 +3,6 @@
   "items": [
     {
       "category": "Cybersecurity",
-      "company": "Turnitin",
-      "financial": false,
-      "headline": "Turnitin confirms intruders reached its systems and exposed some account names and emails",
-      "id": "live-2026-12-01-01",
-      "published": "2026-12-01T04:00:00+05:30",
-      "sources": [
-        {
-          "label": "Turnitin CEO letter",
-          "url": "https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-30-November-2026"
-        },
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
-        }
-      ],
-      "what": "Turnitin confirmed on Monday that attackers had unauthorized access to systems behind four of its academic integrity products, Similarity, SimCheck, iThenticate and Feedback Studio, between 1 October and 23 November. Names and email addresses for a subset of users may have been exposed. The company said it has no indication that student submissions, including papers, were accessed, and that ExamSoft, Gradescope, LiftUpp and ProctorExam were not affected. Turnitin serves about 16,000 institutions and 71 million students.",
-      "why": "A platform used by schools and universities around the world had intruders inside its systems for almost eight weeks, and the exposure of account names and emails affects the institutions that rely on it every day."
-    },
-    {
-      "category": "Industry",
-      "company": "OpenAI",
-      "financial": false,
-      "headline": "OpenAI countersues Apple, accusing it of stealing trade secrets and pressuring suppliers",
-      "id": "live-2026-12-01-02",
-      "published": "2026-12-01T04:00:00+05:30",
-      "sources": [
-        {
-          "label": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit"
-        },
-        {
-          "label": "Barron's",
-          "url": "https://www.barrons.com/articles/openai-apple-lawsuit-2afce1b9"
-        }
-      ],
-      "what": "OpenAI filed counterclaims against Apple in federal court in San Jose on Friday, accusing Apple of taking its trade secrets through a former employee who rejoined Apple and of pressuring suppliers shared by both companies to limit work for OpenAI. The filing answers Apple's lawsuit from July, which accused OpenAI of taking Apple trade secrets to build AI hardware. Apple denies the new claims, and no court has ruled on either side.",
-      "why": "The two companies are now suing each other over the same AI device work, which sets the legal terms for the race to build consumer AI hardware."
-    },
-    {
-      "category": "Cybersecurity",
-      "company": "Government of Canada",
-      "financial": false,
-      "headline": "Canada reports suspected AI assisted cyberattack on government networks",
-      "id": "live-2026-12-01-03",
-      "published": "2026-12-01T06:00:00+05:30",
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/"
-        },
-        {
-          "label": "Government of Canada statement (via CNW)",
-          "url": "https://www.cantechletter.com/newswires/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity/"
-        }
-      ],
-      "what": "The Canadian government said on Monday it detected unauthorised activity in its networks over the past several weeks that appears to be the work of malicious actors using AI enabled tools. As a precaution, some public facing websites and services may be taken offline temporarily while security patches are applied. The government has not named the attackers or said whether any information was taken. Foreign Affairs Minister Anita Anand said a breach found on 25 November in an online system used to issue export permits was shut down and restored on Saturday. The disclosure follows AI assisted attacks reported on the European Commission and on Britain's welfare and pensions department.",
-      "why": "A national government is warning that public services may go offline while it patches its networks after suspected AI assisted intrusions, and the same pattern has now been reported in Canada, Britain and the European Commission, which shows how AI tools are shortening the time between finding a weakness and exploiting it."
-    },
-    {
-      "category": "Quantum",
-      "company": "Anthropic",
-      "financial": false,
-      "headline": "Claude finds a theoretical quantum attack on post-quantum encryption standards",
-      "id": "live-2026-12-01-04",
-      "published": "2026-12-01T04:00:00+05:30",
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html"
-        },
-        {
-          "label": "CoinDesk",
-          "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences"
-        }
-      ],
-      "what": "Anthropic published four theoretical papers on 30 November showing a quantum algorithm found by its unreleased Claude models that, in theory, solves some of the maths behind the post-quantum standards ML-KEM and ML-DSA faster than any known method as key sizes grow. The company says the method is far slower than existing attacks at the key sizes used in practice, changes nothing for systems in use today, and could not be turned into a practical attack. An independent group of 21 cryptographers reviewed the work and reached the same conclusion, and both Anthropic and the group say the move to post-quantum encryption should continue.",
-      "why": "An AI model has produced a new result in quantum cryptography that changes the long term view of the standards meant to protect data from future quantum computers, while leaving current encryption untouched. It is the clearest example yet of AI research reshaping how the security of those standards is judged."
-    },
-    {
-      "category": "Cybersecurity",
       "company": "Apple",
       "financial": false,
       "headline": "Government linked spyware sat on Apple's App Store for six months",
@@ -102,6 +22,6 @@
       "why": "A government linked surveillance tool passed Apple's app review and stayed available for six months, which shows how store checks can miss software built to look harmless until it is switched on. The case also shows why keeping phones updated matters, since the WhatsApp access relied on a flaw Apple had already fixed."
     }
   ],
-  "next_update": "2026-12-02T04:00:00+05:30",
-  "updated": "2026-12-02T03:58:44+05:30"
+  "next_update": "2026-12-02T08:00:00+05:30",
+  "updated": "2026-12-02T06:00:29+05:30"
 }
