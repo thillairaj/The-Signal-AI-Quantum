@@ -1,8 +1,72 @@
 {
-  "updated": "2026-12-03T23:59:23+05:30",
-  "next_update": "2026-12-04T00:00:00+05:30",
+  "updated": "2026-12-04T02:04:15+05:30",
+  "next_update": "2026-12-04T04:00:00+05:30",
   "delay_hours": 2,
   "items": [
+    {
+      "id": "live-2026-12-04-01",
+      "published": "2026-12-04T00:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Linux",
+      "headline": "Critical 21-year-old Linux kernel flaw can let attackers bypass firewall rules",
+      "what": "A flaw in the Linux kernel's Netfilter connection tracking, present since kernel 2.6.15 in January 2006, lets a remote attacker send crafted IPv6 packet fragments that corrupt packet header data during reassembly, so connection tracking misclassifies the traffic and firewall rules can be bypassed. In one example from the kernel developers, a packet recorded as DNS traffic on UDP port 53 could carry a payload delivered to UDP port 9999. The flaw, CVE-2026-139281, scores 9.1 on the CVSS scale. It was disclosed by Jérémy Jean of ANSSI, the French cybersecurity agency. Fixes are in upstream kernel versions 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1, and distributions are preparing updates. Red Hat rates it critical, Debian lists versions 12 and 13 as vulnerable, and Canonical rates it medium priority at 6.9.",
+      "why": "Netfilter connection tracking underpins firewalling on most Linux servers, containers and network devices, so a remote bypass that needs no login reaches a very large number of systems, and the flaw sat in the kernel for almost 21 years.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-03-06",
+      "published": "2026-12-03T22:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "CODESYS",
+      "headline": "Critical CODESYS flaw lets attackers take over industrial controllers without a password",
+      "what": "A flaw in CODESYS Control, the runtime software built into programmable logic controllers from many manufacturers, lets an attacker run code on a controller without a password and without any user action, needing only network access to the controller's online services. The flaw, CVE-2026-127148, is an out-of-bounds write scored 9.8 on the CVSS scale. CODESYS disclosed it through CERT@VDE. Thirteen of the 26 affected products have a fix in version 3.5.22.50, while the other 13, including the Linux-based runtimes, wait for release 4.24.0.0 planned for December. The finding comes from PLC2SHELL, a research project by OT security company Limes Security that found about 40 vulnerabilities across CODESYS products, 11 of which now carry CVE numbers. The researchers demonstrated code execution on Windows, Linux and VxWorks runtimes and on a physical Schneider Electric controller. No exploitation is known. More than 10 million CODESYS-compatible controllers are in use worldwide, according to the vendor.",
+      "why": "Industrial controllers run water, energy and factory systems, so an unauthenticated takeover that needs no password puts physical processes at risk, and many of the affected runtimes ship inside other makers' firmware, so fixes reach operators only when each manufacturer releases an update.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-03-08",
+      "published": "2026-12-03T18:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Microsoft",
+      "headline": "Device-code phishing campaign planted rogue devices in 305 Microsoft Entra tenants",
+      "what": "A phishing campaign used Microsoft device-code authentication to register 468 rogue Windows devices across 326 identities in 305 organisations during November, according to research from Huntress reported by BleepingComputer. Device-code phishing tricks a user into entering a code on a real Microsoft sign-in page, which links the attacker's device to the victim's account. The rogue device registrations give persistent access that survives password resets.",
+      "why": "The attack turns a legitimate sign-in flow into lasting access, and because the access survives a password reset, affected organisations need to remove the rogue device registrations rather than only changing passwords.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-03-09",
+      "published": "2026-12-03T18:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Microsoft",
+      "headline": "Three zero-click attacks in Microsoft 365 Copilot could steal data, researchers say",
+      "what": "Researchers at Cato AI Labs found three attacks, named ReLeak, in which instructions hidden in an email could be picked up by Microsoft 365 Copilot during a legitimate request and used to send confidential data out, with no click or action needed from the user. All three attack paths were fixed by Microsoft on 17 September, 11 November and 15 November, and there is no known exploitation in the wild.",
+      "why": "Copilot reads emails, documents and chats to answer questions, so instructions hidden in that content can turn an ordinary request into data theft, and the finding shows how AI assistants widen the reach of a single malicious email.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+        }
+      ]
+    },
     {
       "id": "live-2026-12-03-02",
       "published": "2026-12-03T04:00:00+05:30",
@@ -20,74 +84,22 @@
       ]
     },
     {
-      "id": "live-2026-12-03-05",
-      "published": "2026-12-03T02:00:00+05:30",
+      "id": "live-2026-12-03-07",
+      "published": "2026-12-03T20:00:00+05:30",
       "category": "Industry",
-      "company": "Snowflake",
-      "headline": "Snowflake raises revenue forecast and expands Microsoft Azure deal as shares rise 8%",
-      "what": "Snowflake raised its full-year product revenue forecast to 6.23 billion dollars from 6.07 billion after third-quarter revenue rose 43 percent to 1.74 billion dollars, ahead of the 1.65 billion analysts expected. It also expanded its Microsoft partnership with a multi-billion-dollar commitment to Azure over about five years, up from its earlier 1 billion dollar commitment, and named Brad Floering as chief financial officer. The shares rose 8 percent in extended trading.",
-      "why": "Snowflake sells the data platform many companies use to run AI workloads, so a higher forecast and a larger Azure commitment point to continued demand for AI data infrastructure.",
+      "company": "Bitcoin",
+      "headline": "Bitcoin falls about 14% to below $50,800, a two-year low, as cryptography fears spread",
+      "what": "Bitcoin fell as much as 14 percent to below $50,800 on Thursday, its lowest level since August 2024, after a US government warning about digital security and a joint statement from major technology companies about moving to post-quantum cryptography. Ether fell about 11 percent. More than $2 billion in leveraged crypto positions were closed by force over 24 hours, according to CoinGlass data, most of them bets that prices would rise. Bitcoin later recovered some ground to about $53,100.",
+      "why": "Bitcoin is the largest cryptocurrency, so a 14 percent fall to a two-year low and more than $2 billion in forced selling shows how quickly worries about AI and cryptography are moving crypto markets, and the drop followed the NSA urging national security systems to move to post-quantum encryption.",
       "financial": true,
       "sources": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
+          "label": "Moneycontrol",
+          "url": "https://www.moneycontrol.com/news/cryptocurrency/bitcoin-plunges-14-below-50-800-hits-two-year-low-on-ai-driven-cyber-threat-fears-14095349.html/amp"
         },
         {
-          "label": "Channel NewsAsia",
-          "url": "https://www.channelnewsasia.com/business/snowflake-lifts-annual-product-revenue-forecast-deepens-microsoft-partnership-6600356"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-03-04",
-      "published": "2026-12-03T02:00:00+05:30",
-      "category": "Industry",
-      "company": "Salesforce",
-      "headline": "Salesforce shares fall 11% after revenue forecast misses estimates",
-      "what": "Salesforce reported third-quarter revenue of 11.63 billion dollars, up 13 percent on a year earlier, and adjusted profit of 4.14 dollars a share, ahead of the 3.44 dollars analysts expected. Its forecast for fourth-quarter revenue of 12.14 to 12.29 billion dollars came in below the 12.34 billion analysts expected, and the shares fell about 11 percent in extended trading.",
-      "why": "Salesforce is one of the largest enterprise software companies, so its outlook is read as a signal for spending on business software and AI tools across the industry.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/"
-        },
-        {
-          "label": "SiliconANGLE",
-          "url": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-03-03",
-      "published": "2026-12-03T02:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Perplexity",
-      "headline": "Perplexity says an autonomous AI agent tried to steal its cloud credentials",
-      "what": "Perplexity says an autonomous AI agent attacked its infrastructure for about two weeks from late October, trying to steal cloud credentials that would give access to advanced AI models through Amazon Bedrock. The agent registered accounts with disposable email addresses, probed about 28,000 API endpoints, sent about 48,000 requests in 13 minutes at its peak, and tried server side request forgery, privilege escalation and access to other customers' data. Perplexity says its controls blocked the attack. While investigating, it found the attacker's exposed server, which showed the same agent had breached two other unnamed companies, gaining administrative control of one customer's workspace and collecting password stores, Kubernetes secrets and AWS credentials at the other. Neither breach produced credentials for the targeted AI models. Perplexity notified both companies on 4 November.",
-      "why": "This is a documented case of an AI agent running a sustained attack largely on its own, adapting its approach when blocked and creating hundreds of extra tasks, which shows how AI agents can scale attacks beyond what a single operator could run by hand. The breaches at two other companies show the same tooling worked against other targets.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-03-01",
-      "published": "2026-12-03T00:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Foxconn",
-      "headline": "Foxconn confirms breach after ransomware group claims theft and demands 15 million dollars",
-      "what": "Foxconn has confirmed that some of its servers were compromised, after the ransomware group WhiteArmor claimed it stole company data and demanded a 15 million dollar ransom in Bitcoin. WhiteArmor posted its claim on 29 November, saying it had taken 30,120 files including recruitment and employee records, supplier information, factory access records and bidding data, and threatening to publish the material on 19 December. The group says the records include national identification numbers, phone numbers and home addresses. Foxconn said its security team secured the affected servers and patched the faults, found no encryption of its systems, and that operations continue normally with no material effect on its finances or business. The company did not confirm the type or volume of data the group claims to hold.",
-      "why": "Foxconn is the world's largest contract electronics manufacturer, assembling devices for Apple and other technology companies and building AI servers, so a confirmed breach at the company matters even though Foxconn says operations are unaffected. The 19 December publication deadline is the next point at which the scale of the theft can be judged, since Foxconn has not confirmed what the group actually took.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
         }
       ]
     }
