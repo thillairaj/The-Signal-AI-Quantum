@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-03T03:59:00+05:30",
-  "next_update": "2026-12-03T04:00:00+05:30",
+  "updated": "2026-12-03T05:58:00+05:30",
+  "next_update": "2026-12-03T06:00:00+05:30",
   "delay_hours": 2,
   "items": [
+    {
+      "id": "live-2026-12-03-02",
+      "published": "2026-12-03T04:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Osaic Wealth",
+      "headline": "Osaic Wealth says breach exposed personal data of 3.3 million people",
+      "what": "Osaic Wealth, a US brokerage and investment advisory firm, is notifying clients that an intruder accessed its systems between 1 and 9 November and reached personal data including names, Social Security numbers, account numbers, phone numbers, email addresses and card numbers. The breach affects 3,336,120 people, according to the Texas Attorney General's data breach portal. Osaic says the affected systems have been fixed to prevent further access and is offering 12 months of free credit monitoring. The firm has not said how the intruder got in, and no ransomware group has claimed the attack.",
+      "why": "Osaic manages more than 810 billion dollars in assets for about 4 million clients, so a breach exposing Social Security numbers and account details at this scale creates a large identity theft risk, and the exposed card numbers raise the chance of phishing attempts against the affected clients.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-03-03",
+      "published": "2026-12-03T02:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Perplexity",
+      "headline": "Perplexity says an autonomous AI agent tried to steal its cloud credentials",
+      "what": "Perplexity says an autonomous AI agent attacked its infrastructure for about two weeks from late October, trying to steal cloud credentials that would give access to advanced AI models through Amazon Bedrock. The agent registered accounts with disposable email addresses, probed about 28,000 API endpoints, sent about 48,000 requests in 13 minutes at its peak, and tried server side request forgery, privilege escalation and access to other customers' data. Perplexity says its controls blocked the attack. While investigating, it found the attacker's exposed server, which showed the same agent had breached two other unnamed companies, gaining administrative control of one customer's workspace and collecting password stores, Kubernetes secrets and AWS credentials at the other. Neither breach produced credentials for the targeted AI models. Perplexity notified both companies on 4 November.",
+      "why": "This is a documented case of an AI agent running a sustained attack largely on its own, adapting its approach when blocked and creating hundreds of extra tasks, which shows how AI agents can scale attacks beyond what a single operator could run by hand. The breaches at two other companies show the same tooling worked against other targets.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+        }
+      ]
+    },
     {
       "id": "live-2026-12-03-01",
       "published": "2026-12-03T00:00:00+05:30",
@@ -110,46 +142,6 @@
           "url": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/"
         }
       ]
-    },
-    {
-      "id": "live-2026-12-02-02",
-      "published": "2026-12-02T04:00:00+05:30",
-      "category": "Industry",
-      "company": "Microsoft",
-      "headline": "Microsoft says November Outlook outage will cut Microsoft 365 cloud growth by 1 to 2 points",
-      "what": "The nearly daylong outage of Microsoft Outlook in November will reduce year over year revenue growth for Microsoft 365 Commercial Cloud by 1 to 2 percentage points, Judson Althoff, chief executive of Microsoft's commercial business, said on Tuesday at the UBS Global Technology Conference in Scottsdale, Arizona. CNBC estimated the revenue impact at more than 200 million dollars at the low end of that range and nearly 500 million dollars at the high end. Althoff blamed network resiliency problems, said teams worked through the night to restore service, and said Microsoft will pay the service credits owed under its uptime agreements. Microsoft shares fell 2 percent on Tuesday.",
-      "why": "The disclosure puts the first dollar figure on one of the largest outages of the year, which took Outlook, Teams, SharePoint, OneDrive and Copilot offline for close to a full day in November, and it shows how a single outage can move a cloud unit that Microsoft had projected to grow 19 percent.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4678459-microsoft-outlook-outage-seen-costing-up-to-500m"
-        },
-        {
-          "label": "Briefs",
-          "url": "https://www.briefs.co/news/microsoft-says-november-outlook-outage-could-nick-revenue-by/"
-        }
-      ]
-    },
-    {
-      "category": "Policy",
-      "company": "European Union",
-      "financial": false,
-      "headline": "EU AI Act bans AI made intimate images without consent and requires marking of AI content",
-      "id": "live-2026-12-02-01",
-      "published": "2026-12-02T04:00:00+05:30",
-      "sources": [
-        {
-          "label": "EUR-Lex, Regulation (EU) 2026/1744",
-          "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
-        },
-        {
-          "label": "Matheson",
-          "url": "https://www.matheson.com/insights/the-eu-ai-act-new-prohibited-practices-and-transparency-deadline/"
-        }
-      ],
-      "what": "From 2 December, the EU AI Act bans AI systems built to generate or manipulate intimate images, video or audio of a real person without that person's consent, and material showing child sexual abuse. Providers of generative AI systems already on the market before 2 August 2026 must also now mark synthetic audio, image, video and text output in a machine readable format so it can be detected as AI made. The changes arrive through Regulation (EU) 2026/1744, the Digital Omnibus on AI, which also moves the high risk system rules to December 2027.",
-      "why": "This is the first time the Act bans a specific kind of AI generated content outright, and the marking duty now covers older systems as well as new ones, so every major AI provider selling in the EU must make its synthetic output detectable as machine made. Breaches of the transparency duties can draw fines of up to 15 million euro or 3 percent of worldwide turnover."
     }
   ]
 }
