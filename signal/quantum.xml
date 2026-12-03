@@ -4,8 +4,26 @@
     <title>Signal Brief · Quantum</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 01:45:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:33:07 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/quantum.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Quantinuum runs fault-tolerant quantum logic steered by live GPU decoding</title>
+      <link>https://signal.luzovi.com/brief/2026-12-03/03/</link>
+      <guid isPermaLink="false">brief-2026-12-03-03</guid>
+      <pubDate>Thu, 03 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Quantinuum has run a universal set of fault-tolerant logical gates on its 98-qubit Helios processor while an Nvidia Grace Hopper GPU decoded errors during the run. The experiment encoded eight logical qubits in 30 physical qubits using Bring's code, a high-rate error-correcting code, and the GPU made live decisions across 128 possible computational paths. Decoding cut the fitted error per logical layer by a factor of fifteen, though the work is a small-scale architecture test: the code corrects a single fault, and the final decoding of the most complex Toffoli test was done offline. Why it matters for tech: Live decoding fast enough to steer a running computation is a practical step toward error-corrected machines, and this test shows it working on a demanding code.</description>
+      <content:encoded><![CDATA[<p>Quantinuum has run a universal set of fault-tolerant logical gates on its 98-qubit Helios processor while an Nvidia Grace Hopper GPU decoded errors during the run. The experiment encoded eight logical qubits in 30 physical qubits using Bring's code, a high-rate error-correcting code, and the GPU made live decisions across 128 possible computational paths. Decoding cut the fitted error per logical layer by a factor of fifteen, though the work is a small-scale architecture test: the code corrects a single fault, and the final decoding of the most complex Toffoli test was done offline.</p><p><strong>Why it matters for tech:</strong> Live decoding fast enough to steer a running computation is a practical step toward error-corrected machines, and this test shows it working on a demanding code.</p><p>Source: </p><ul><li><a href="https://quantumcomputingreport.com/quantinuum-demonstrates-real-time-gpu-decoded-universal-fault-tolerant-computation-on-98-qubit-helios-processor/">Quantum Computing Report</a></li><li><a href="https://en.yna.co.kr/view/RPR20261202009300353?section=press-release/index">PR Newswire</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>NSA tells national security systems to speed up the move to post-quantum encryption</title>
+      <link>https://signal.luzovi.com/brief/2026-12-03/04/</link>
+      <guid isPermaLink="false">brief-2026-12-03-04</guid>
+      <pubDate>Thu, 03 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>The National Security Agency has advised owners, operators and vendors of US national security systems to immediately accelerate the move to post-quantum cryptography. Its advisory, “Immediate Actions to Push Toward Post-Quantum”, tells them to prioritise the CNSA 2.0 algorithm suite, map where vulnerable cryptography is used, and put quantum-resistant signatures and hardware protections in place. The NSA says delay exposes sensitive information, raises costs and disrupts critical systems. Why it matters for tech: The guidance sets the pace for the systems that guard classified data, and suppliers now have a concrete checklist to follow.</description>
+      <content:encoded><![CDATA[<p>The National Security Agency has advised owners, operators and vendors of US national security systems to immediately accelerate the move to post-quantum cryptography. Its advisory, “Immediate Actions to Push Toward Post-Quantum”, tells them to prioritise the CNSA 2.0 algorithm suite, map where vulnerable cryptography is used, and put quantum-resistant signatures and hardware protections in place. The NSA says delay exposes sensitive information, raises costs and disrupts critical systems.</p><p><strong>Why it matters for tech:</strong> The guidance sets the pace for the systems that guard classified data, and suppliers now have a concrete checklist to follow.</p><p>Source: </p><ul><li><a href="https://www.nsa.gov/DesktopModules/ArticleCS/Print.aspx?PortalId=75&amp;ModuleId=12594&amp;Article=4662430">NSA</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Anthropic's AI found a quantum algorithm that touches post-quantum encryption</title>
       <link>https://signal.luzovi.com/brief/2026-12-02/04/</link>

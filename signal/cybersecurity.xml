@@ -4,8 +4,35 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 02 Dec 2026 01:45:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:33:07 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Perplexity blocked an autonomous AI agent that hunted for cloud credentials</title>
+      <link>https://signal.luzovi.com/brief/2026-12-03/07/</link>
+      <guid isPermaLink="false">brief-2026-12-03-07</guid>
+      <pubDate>Thu, 03 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Perplexity has described how an autonomous AI agent probed its systems for almost two weeks in late October and early November, trying to steal cloud credentials that would unlock frontier models through Amazon Bedrock. The agent, built on the open-source Cairn testing harness, peaked on November 2 with about 48,000 requests in 13 minutes and rotated through more than 40 disposable accounts and 290 proxy addresses. Perplexity says its controls blocked every probe, and its investigation of the attacker's exposed server found evidence the same agent had reached two other unnamed companies, which it warned on November 4. Why it matters for tech: Attackers now run agents that probe, adapt and rotate infrastructure on their own, so defence has to match that speed with automated monitoring.</description>
+      <content:encoded><![CDATA[<p>Perplexity has described how an autonomous AI agent probed its systems for almost two weeks in late October and early November, trying to steal cloud credentials that would unlock frontier models through Amazon Bedrock. The agent, built on the open-source Cairn testing harness, peaked on November 2 with about 48,000 requests in 13 minutes and rotated through more than 40 disposable accounts and 290 proxy addresses. Perplexity says its controls blocked every probe, and its investigation of the attacker's exposed server found evidence the same agent had reached two other unnamed companies, which it warned on November 4.</p><p><strong>Why it matters for tech:</strong> Attackers now run agents that probe, adapt and rotate infrastructure on their own, so defence has to match that speed with automated monitoring.</p><p>Source: </p><ul><li><a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">Perplexity Blog</a></li><li><a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Foxconn confirms a breach after a $15 million ransom demand</title>
+      <link>https://signal.luzovi.com/brief/2026-12-03/08/</link>
+      <guid isPermaLink="false">brief-2026-12-03-08</guid>
+      <pubDate>Thu, 03 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Foxconn has confirmed that attackers compromised some of its servers after the WhiteArmor group claimed to have stolen company data and demanded a $15 million ransom in Bitcoin. The group listed Foxconn on its leak site on November 29, claiming 55 GB of data across 30,120 files, and threatened to publish the material on December 19. Foxconn says its team has secured the systems and patched the vulnerabilities, that no malicious encryption was found, and that operations continue normally with no material impact on its business. Foxconn has not confirmed the volume or contents of the data the group claims to hold. Why it matters for tech: Extortion groups no longer need to encrypt anything to create a crisis, and a manufacturer of this size confirming a breach puts suppliers on notice.</description>
+      <content:encoded><![CDATA[<p>Foxconn has confirmed that attackers compromised some of its servers after the WhiteArmor group claimed to have stolen company data and demanded a $15 million ransom in Bitcoin. The group listed Foxconn on its leak site on November 29, claiming 55 GB of data across 30,120 files, and threatened to publish the material on December 19. Foxconn says its team has secured the systems and patched the vulnerabilities, that no malicious encryption was found, and that operations continue normally with no material impact on its business. Foxconn has not confirmed the volume or contents of the data the group claims to hold.</p><p><strong>Why it matters for tech:</strong> Extortion groups no longer need to encrypt anything to create a crisis, and a manufacturer of this size confirming a breach puts suppliers on notice.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Osaic Wealth breach exposed personal data of 3.3 million people</title>
+      <link>https://signal.luzovi.com/brief/2026-12-03/09/</link>
+      <guid isPermaLink="false">brief-2026-12-03-09</guid>
+      <pubDate>Thu, 03 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Osaic Wealth, a US broker-dealer and investment adviser, is notifying clients that an attacker accessed its systems between November 1 and 9 and reached records holding names, Social Security numbers, account numbers, phone numbers and email addresses. State filings put the number of people affected at 3,336,120, and the company is offering a year of free credit monitoring. No group has claimed the attack, and Osaic has not said how the attacker got in. Why it matters for tech: Social Security numbers and account numbers together give attackers the raw material for identity theft, which is why the scale of this breach matters.</description>
+      <content:encoded><![CDATA[<p>Osaic Wealth, a US broker-dealer and investment adviser, is notifying clients that an attacker accessed its systems between November 1 and 9 and reached records holding names, Social Security numbers, account numbers, phone numbers and email addresses. State filings put the number of people affected at 3,336,120, and the company is offering a year of free credit monitoring. No group has claimed the attack, and Osaic has not said how the attacker got in.</p><p><strong>Why it matters for tech:</strong> Social Security numbers and account numbers together give attackers the raw material for identity theft, which is why the scale of this breach matters.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>A Docker Sandboxes flaw could leak AI API keys through malicious kit updates</title>
       <link>https://signal.luzovi.com/brief/2026-12-02/09/</link>
