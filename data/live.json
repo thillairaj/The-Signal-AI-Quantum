@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T17:58:19+05:30",
-  "next_update": "2026-12-03T18:00:00+05:30",
+  "updated": "2026-12-03T19:58:55+05:30",
+  "next_update": "2026-12-03T20:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -140,46 +140,6 @@
         {
           "label": "Groq",
           "url": "https://groq.com/blog/letter-from-the-ceo-building-the-new-groq-as-the-fast-ai-cloud"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-02-04",
-      "published": "2026-12-02T18:00:00+05:30",
-      "category": "AI",
-      "company": "AWS and Anthropic",
-      "headline": "Anthropic brings Claude on premises for the first time through AWS AI Factories",
-      "what": "AWS and Anthropic announced at re:Invent that enterprises and governments can now run Claude models inside their own data centres, the first time Anthropic has made its proprietary models available on premises. The models run through Amazon Bedrock inside AWS AI Factories, AWS managed racks placed in the customer's own facility inside a locked enclosure that only approved AWS staff can enter. Claude Opus, Sonnet and Haiku are available, and customers can also run Claude Code and open weights models such as Amazon's Ergo on the same racks. Named early customers include Turkish bank Akbank and Brazilian legal tech company Forlex, and Saudi AI company Humain plans a 58 megawatt deployment coming online in 2028. A typical installation starts at thousands of GPUs and 5 to 10 megawatts of power, with vetting and deployment taking around nine to 12 months and pricing negotiated per customer.",
-      "why": "Closed weight frontier models have so far run only in the vendor's own cloud, which kept them out of reach for governments and regulated companies that must keep data on their own premises. Putting Claude inside a customer data centre under AWS management opens that market, and the locked enclosure model is the mechanism that lets Anthropic protect its model weights while the customer keeps control of its data.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "About Amazon",
-          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
-        },
-        {
-          "label": "The New Stack",
-          "url": "https://thenewstack.io/claude-aws-on-prem/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-02-03",
-      "published": "2026-12-02T18:00:00+05:30",
-      "category": "Quantum",
-      "company": "Quantinuum",
-      "headline": "Quantinuum runs fault tolerant quantum computation guided by live GPU decoding",
-      "what": "Quantinuum published a paper describing what it calls the first universal fault tolerant logical computation guided by real time GPU decoding. The run took place on its Helios quantum computer, linked to NVIDIA Grace Hopper hardware through NVIDIA NVQLink. The computation combined two error correction codes, including one that packs eight logical qubits into 30 physical qubits, and needed seven decisions during the run, which the GPU decoder made fast enough to steer the next steps. In a separate benchmark, GPU decoding cut the logical error rate from 10.79 percent to 0.719 percent per operation layer, about a 15 fold improvement.",
-      "why": "Real time decoding is one of the hardest parts of fault tolerant quantum computing, because errors must be found and corrected while the computation is still running. Showing a GPU decoder keeping up with a live universal logical computation is a concrete step toward Quantinuum's planned fully fault tolerant Apollo machine in 2029.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding-302955091.html"
-        },
-        {
-          "label": "The Quantum Insider",
-          "url": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/"
         }
       ]
     }
