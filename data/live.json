@@ -1,69 +1,29 @@
 {
-  "updated": "2026-12-05T02:02:51+05:30",
-  "next_update": "2026-12-05T04:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
-      "id": "live-2026-12-04-03",
-      "published": "2026-12-04T04:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "F5",
-      "headline": "F5 to buy AI agent security firm Zenity for about $700 million",
-      "what": "F5, the application security and delivery company, has agreed to buy Zenity, which builds security and governance software for AI agents, for about $700 million plus equity to retain Zenity employees. F5 plans to pay with cash from its balance sheet and up to $500 million from a new term loan. The deal needs regulatory approval and is expected to close in F5's second fiscal quarter of 2027. Zenity's software tracks what an AI agent can access and whether it stays within its intended task. F5 also cut its fiscal 2027 adjusted earnings guidance to $17.25 to $17.55 per share, down from $18.00 to $18.30.",
-      "why": "AI agents are being given access to company systems and data, so software that watches what agents do and keeps them inside their assigned task is becoming a central part of enterprise security, and the purchase is F5's biggest step yet into that market after two smaller AI security deals.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "F5 press release",
-          "url": "https://www.businesswire.com/news/home/20261203699880/en/"
-        },
-        {
-          "label": "Morningstar",
-          "url": "https://www.morningstar.com/news/business-wire/20261203699880/f5-to-acquire-ai-agent-security-leader-zenity"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-04-04",
-      "published": "2026-12-04T04:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "DoorDash",
-      "headline": "DoorDash says AI-powered attack exposed user contact information",
-      "what": "DoorDash said on Thursday that unauthorised actors used AI tools to gain access to user information, which the company discovered in November. Names, email addresses, phone numbers and delivery addresses were affected. The company said no passwords, payment card details or full bank account information were compromised. It shut down the unauthorised access, started an investigation and notified affected users. DoorDash has not said how many users were affected or how the AI tools were used.",
-      "why": "DoorDash is one of the largest food delivery companies in the United States, so contact details for a large number of customers may have been exposed, and the company says the attackers used AI tools, which adds to a growing set of AI-enabled attacks reported across the industry this year.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-2026-12-03/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-04-05",
-      "published": "2026-12-04T08:00:00+05:30",
       "category": "Cybersecurity",
       "company": "Woolworths",
-      "headline": "Woolworths says cyber incident exposed records of about 14 million members",
-      "what": "Woolworths, Australia's largest supermarket chain, said intruders reached a customer database holding about 14 million member and customer records. The company said the number of people affected is still being assessed. Names, dates of birth, home addresses, email addresses, phone numbers and Everyday Rewards card numbers were accessed. The company said no credit card information, bank details or passwords were touched. Woolworths has limited access to the Everyday Rewards app and website while it investigates, and said customers in New Zealand were not affected. It has notified the Australian Cyber Security Centre and the privacy regulator, the Office of the Australian Information Commissioner, and will keep working with regulators as the investigation continues.",
-      "why": "The exposed records include dates of birth and home addresses as well as contact details, which can be used for identity fraud and phishing, so the effect on affected customers goes beyond a leaked email address. Woolworths says no payment details or passwords were touched, which limits the direct financial harm, but customers will need to watch for fraud attempts using the exposed details.",
       "financial": false,
+      "headline": "Woolworths says cyber incident exposed records of about 14 million members",
+      "id": "live-2026-12-04-05",
+      "published": "2026-12-04T08:00:00+05:30",
       "sources": [
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04/"
         }
-      ]
+      ],
+      "what": "Woolworths, Australia's largest supermarket chain, said intruders reached a customer database holding about 14 million member and customer records. The company said the number of people affected is still being assessed. Names, dates of birth, home addresses, email addresses, phone numbers and Everyday Rewards card numbers were accessed. The company said no credit card information, bank details or passwords were touched. Woolworths has limited access to the Everyday Rewards app and website while it investigates, and said customers in New Zealand were not affected. It has notified the Australian Cyber Security Centre and the privacy regulator, the Office of the Australian Information Commissioner, and will keep working with regulators as the investigation continues.",
+      "why": "The exposed records include dates of birth and home addresses as well as contact details, which can be used for identity fraud and phishing, so the effect on affected customers goes beyond a leaked email address. Woolworths says no payment details or passwords were touched, which limits the direct financial harm, but customers will need to watch for fraud attempts using the exposed details."
     },
     {
-      "id": "live-2026-12-04-06",
-      "published": "2026-12-04T10:00:00+05:30",
       "category": "Cybersecurity",
       "company": "Roche",
-      "headline": "Roche activates incident response after hackers claim theft of data on 3 million people",
-      "what": "Roche said on Friday it had activated its incident response procedures after reports of a possible cybersecurity incident. A group calling itself Inception said on the dark web that it had taken about 169 gigabytes of Roche data covering around 3 million people, including patients, employees and health workers, and threatened to publish the data on Friday. Roche said it was investigating with internal experts and outside specialists, and that protecting the supply of its medicines and diagnostic products and patient safety remained its top priority. The claim that data was taken has not been independently confirmed.",
-      "why": "Roche is one of the world's largest drug and diagnostics companies, and the claimed theft covers sensitive health and employment records, so confirmation of the claim or a release of the data would matter to millions of people and to other Swiss companies hit in a run of large data thefts over the past five weeks.",
       "financial": false,
+      "headline": "Roche activates incident response after hackers claim theft of data on 3 million people",
+      "id": "live-2026-12-04-06",
+      "published": "2026-12-04T10:00:00+05:30",
       "sources": [
         {
           "label": "Reuters",
@@ -73,7 +33,95 @@
           "label": "SWI swissinfo.ch",
           "url": "https://www.swissinfo.ch/eng/pharma-health/the-roche-group-hit-by-a-cyberattack/92486092"
         }
-      ]
+      ],
+      "what": "Roche said on Friday it had activated its incident response procedures after reports of a possible cybersecurity incident. A group calling itself Inception said on the dark web that it had taken about 169 gigabytes of Roche data covering around 3 million people, including patients, employees and health workers, and threatened to publish the data on Friday. Roche said it was investigating with internal experts and outside specialists, and that protecting the supply of its medicines and diagnostic products and patient safety remained its top priority. The claim that data was taken has not been independently confirmed.",
+      "why": "Roche is one of the world's largest drug and diagnostics companies, and the claimed theft covers sensitive health and employment records, so confirmation of the claim or a release of the data would matter to millions of people and to other Swiss companies hit in a run of large data thefts over the past five weeks."
+    },
+    {
+      "category": "Quantum",
+      "company": "VTT",
+      "financial": false,
+      "headline": "VTT starts a 500 million euro chip and quantum hub in Finland",
+      "id": "live-2026-12-04-07",
+      "published": "2026-12-04T16:00:00+05:30",
+      "sources": [
+        {
+          "label": "VTT press release",
+          "url": "https://www.prnewswire.com/news-releases/new-chip-and-quantum-technology-hub-to-sharpen-finlands-global-edge-and-boost-growth-opportunities---vtts-historys-biggest-project-starting-302957907.html"
+        },
+        {
+          "label": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/"
+        }
+      ],
+      "what": "VTT, Finland's technical research centre, has started the largest project in its history: a chip and quantum technology hub in Espoo with 5,000 square metres of cleanroom space and a pilot line where companies can test specialised chips on 200 and 300 millimetre wafers. The project is valued at about 500 million euros and is due for completion in 2029. The Finnish government and the European Union have put 100 million euros into the project through the Chips Act, and companies are expected to invest about 150 million euros.",
+      "why": "The hub gives chip, photonics and quantum companies a place to test new designs before moving to production, and it adds European capacity for specialised chips at a time when demand for semiconductors is rising with AI applications."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "Veeam",
+      "financial": false,
+      "headline": "Critical Veeam backup flaws patched in August are now being exploited",
+      "id": "live-2026-12-04-08",
+      "published": "2026-12-04T16:00:00+05:30",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+        },
+        {
+          "label": "Canadian Centre for Cyber Security",
+          "url": "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777"
+        }
+      ],
+      "what": "Canada's cyber agency said two critical flaws in Veeam Service Provider Console are being exploited in the wild. One flaw, CVE-2026-58073, lets an unauthenticated attacker pose as a backup agent and take that agent's credentials. The other, CVE-2026-58072, allows file writes on the management server that can lead to code execution. Veeam fixed both flaws on August 4 in version 9.3.0.35057. The console is the portal service providers use to manage backups for many customers from one place. No attacker or victims have been named.",
+      "why": "The console manages backups for many customers at once, so an attacker who takes it over can reach many organisations through one system, and the flaws were patched four months ago, so consoles that were never updated have been exposed for months."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "Google",
+      "financial": false,
+      "headline": "Chrome to stop trusting certificates from authorities using P-256 keys",
+      "id": "live-2026-12-04-09",
+      "published": "2026-12-04T22:00:00+05:30",
+      "sources": [
+        {
+          "label": "Google blog",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+        },
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
+        }
+      ],
+      "what": "Google said Chrome will stop trusting certificates that chain to a certificate authority key using ECDSA P-256 from March 15, 2027. Website operators whose certificates chain to an affected authority will need a replacement certificate, or Chrome will show visitors a full-page warning instead of the site. Google said it has contacted the affected authorities. The change is part of a faster move to post-quantum cryptography, and Mozilla is also moving away from P-256 in Firefox. Google did not say the change was linked to a cryptographic discovery that AI companies reported to the US government this week.",
+      "why": "P-256 is one of the most common key types on the web, so many site operators have about three months to get new certificates, and the move is the clearest sign yet that the web's shift to post-quantum cryptography is speeding up."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "JetBrains",
+      "financial": false,
+      "headline": "Exploitation attempts hit critical TeamCity flaw a day after disclosure",
+      "id": "live-2026-12-05-01",
+      "published": "2026-12-05T00:00:00+05:30",
+      "sources": [
+        {
+          "label": "JetBrains blog",
+          "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+        }
+      ],
+      "what": "Attackers tried to exploit a critical flaw in JetBrains TeamCity On-Premises a day after it was disclosed, security firm watchTowr said. The flaw, CVE-2026-136858, carries a score of 9.1 and lets an unauthenticated attacker who can reach a TeamCity server pose as a trusted build agent, intercept its builds and read the secrets those builds carry. JetBrains disclosed the flaw on December 2 and fixed it in versions 2026.1.7, 2026.2.3 and 2026.3. JetBrains said it had seen no active exploitation, while watchTowr said it observed attempts against its systems.",
+      "why": "TeamCity runs software builds for many companies, so a hijacked build agent can expose deployment keys and cloud tokens or tamper with build results, and the speed of the attempts shows how fast attackers move once a critical flaw is public."
     }
-  ]
+  ],
+  "next_update": "2026-12-05T04:00:00+05:30",
+  "updated": "2026-12-05T04:07:57+05:30"
 }
