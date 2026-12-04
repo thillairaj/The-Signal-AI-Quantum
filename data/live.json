@@ -1,40 +1,8 @@
 {
-  "updated": "2026-12-04T21:57:47+05:30",
-  "next_update": "2026-12-04T22:00:00+05:30",
+  "updated": "2026-12-05T00:01:58+05:30",
+  "next_update": "2026-12-05T00:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-04-01",
-      "published": "2026-12-04T00:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Linux",
-      "headline": "Critical 21-year-old Linux kernel flaw can let attackers bypass firewall rules",
-      "what": "A flaw in the Linux kernel's Netfilter connection tracking, present since kernel 2.6.15 in January 2006, lets a remote attacker send crafted IPv6 packet fragments that corrupt packet header data during reassembly, so connection tracking misclassifies the traffic and firewall rules can be bypassed. In one example from the kernel developers, a packet recorded as DNS traffic on UDP port 53 could carry a payload delivered to UDP port 9999. The flaw, CVE-2026-139281, scores 9.1 on the CVSS scale. It was disclosed by Jérémy Jean of ANSSI, the French cybersecurity agency. Fixes are in upstream kernel versions 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1, and distributions are preparing updates. Red Hat rates it critical, Debian lists versions 12 and 13 as vulnerable, and Canonical rates it medium priority at 6.9.",
-      "why": "Netfilter connection tracking underpins firewalling on most Linux servers, containers and network devices, so a remote bypass that needs no login reaches a very large number of systems, and the flaw sat in the kernel for almost 21 years.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-03-06",
-      "published": "2026-12-03T22:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "CODESYS",
-      "headline": "Critical CODESYS flaw lets attackers take over industrial controllers without a password",
-      "what": "A flaw in CODESYS Control, the runtime software built into programmable logic controllers from many manufacturers, lets an attacker run code on a controller without a password and without any user action, needing only network access to the controller's online services. The flaw, CVE-2026-127148, is an out-of-bounds write scored 9.8 on the CVSS scale. CODESYS disclosed it through CERT@VDE. Thirteen of the 26 affected products have a fix in version 3.5.22.50, while the other 13, including the Linux-based runtimes, wait for release 4.24.0.0 planned for December. The finding comes from PLC2SHELL, a research project by OT security company Limes Security that found about 40 vulnerabilities across CODESYS products, 11 of which now carry CVE numbers. The researchers demonstrated code execution on Windows, Linux and VxWorks runtimes and on a physical Schneider Electric controller. No exploitation is known. More than 10 million CODESYS-compatible controllers are in use worldwide, according to the vendor.",
-      "why": "Industrial controllers run water, energy and factory systems, so an unauthenticated takeover that needs no password puts physical processes at risk, and many of the affected runtimes ship inside other makers' firmware, so fixes reach operators only when each manufacturer releases an update.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-04-02",
       "published": "2026-12-04T02:00:00+05:30",
