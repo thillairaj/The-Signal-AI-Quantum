@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:01:03+05:30",
+  "updated": "2026-12-04T06:04:26+05:30",
   "next_update": "2026-12-04T06:00:00+05:30",
   "delay_hours": 2,
   "items": [
@@ -9,7 +9,7 @@
       "category": "Cybersecurity",
       "company": "Linux",
       "headline": "Critical 21-year-old Linux kernel flaw can let attackers bypass firewall rules",
-      "what": "A flaw in the Linux kernel's Netfilter connection tracking, present since kernel 2.6.15 in January 2006, lets a remote attacker send crafted IPv6 packet fragments that corrupt packet header data during reassembly, so connection tracking misclassifies the traffic and firewall rules can be bypassed. In one example from the kernel developers, a packet recorded as DNS traffic on UDP port 53 could carry a payload delivered to UDP port 9999. The flaw, CVE-2026-139281, scores 9.1 on the CVSS scale. It was disclosed by Jérémy Jean of ANSSI, the French cybersecurity agency. Fixes are in upstream kernel versions 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1, and distributions are preparing updates. Red Hat rates it critical, Debian lists versions 12 and 13 as vulnerable, and Canonical rates it medium priority at 6.9.",
+      "what": "A flaw in the Linux kernel's Netfilter connection tracking, present since kernel 2.6.15 in January 2006, lets a remote attacker send crafted IPv6 packet fragments that corrupt packet header data during reassembly, so connection tracking misclassifies the traffic and firewall rules can be bypassed. In one example from the kernel developers, a packet recorded as DNS traffic on UDP port 53 could carry a payload delivered to UDP port 9999. The flaw, CVE-2026-139281, scores 9.1 on the CVSS scale. It was disclosed by J\u00e9r\u00e9my Jean of ANSSI, the French cybersecurity agency. Fixes are in upstream kernel versions 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1, and distributions are preparing updates. Red Hat rates it critical, Debian lists versions 12 and 13 as vulnerable, and Canonical rates it medium priority at 6.9.",
       "why": "Netfilter connection tracking underpins firewalling on most Linux servers, containers and network devices, so a remote bypass that needs no login reaches a very large number of systems, and the flaw sat in the kernel for almost 21 years.",
       "financial": false,
       "sources": [
@@ -120,6 +120,26 @@
         {
           "label": "The Verge",
           "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-04-03",
+      "published": "2026-12-04T04:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "F5",
+      "headline": "F5 to buy AI agent security firm Zenity for about $700 million",
+      "what": "F5, the application security and delivery company, has agreed to buy Zenity, which builds security and governance software for AI agents, for about $700 million plus equity to retain Zenity employees. F5 plans to pay with cash from its balance sheet and up to $500 million from a new term loan. The deal needs regulatory approval and is expected to close in F5's second fiscal quarter of 2027. Zenity's software tracks what an AI agent can access and whether it stays within its intended task. F5 also cut its fiscal 2027 adjusted earnings guidance to $17.25 to $17.55 per share, down from $18.00 to $18.30.",
+      "why": "AI agents are being given access to company systems and data, so software that watches what agents do and keeps them inside their assigned task is becoming a central part of enterprise security, and the purchase is F5's biggest step yet into that market after two smaller AI security deals.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "F5 press release",
+          "url": "https://www.businesswire.com/news/home/20261203699880/en/"
+        },
+        {
+          "label": "Morningstar",
+          "url": "https://www.morningstar.com/news/business-wire/20261203699880/f5-to-acquire-ai-agent-security-leader-zenity"
         }
       ]
     }
