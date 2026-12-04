@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T08:00:26+05:30",
-  "next_update": "2026-12-04T10:00:00+05:30",
+  "updated": "2026-12-04T10:04:22+05:30",
+  "next_update": "2026-12-04T12:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -9,7 +9,7 @@
       "category": "Cybersecurity",
       "company": "Linux",
       "headline": "Critical 21-year-old Linux kernel flaw can let attackers bypass firewall rules",
-      "what": "A flaw in the Linux kernel's Netfilter connection tracking, present since kernel 2.6.15 in January 2006, lets a remote attacker send crafted IPv6 packet fragments that corrupt packet header data during reassembly, so connection tracking misclassifies the traffic and firewall rules can be bypassed. In one example from the kernel developers, a packet recorded as DNS traffic on UDP port 53 could carry a payload delivered to UDP port 9999. The flaw, CVE-2026-139281, scores 9.1 on the CVSS scale. It was disclosed by Jérémy Jean of ANSSI, the French cybersecurity agency. Fixes are in upstream kernel versions 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1, and distributions are preparing updates. Red Hat rates it critical, Debian lists versions 12 and 13 as vulnerable, and Canonical rates it medium priority at 6.9.",
+      "what": "A flaw in the Linux kernel's Netfilter connection tracking, present since kernel 2.6.15 in January 2006, lets a remote attacker send crafted IPv6 packet fragments that corrupt packet header data during reassembly, so connection tracking misclassifies the traffic and firewall rules can be bypassed. In one example from the kernel developers, a packet recorded as DNS traffic on UDP port 53 could carry a payload delivered to UDP port 9999. The flaw, CVE-2026-139281, scores 9.1 on the CVSS scale. It was disclosed by J\u00e9r\u00e9my Jean of ANSSI, the French cybersecurity agency. Fixes are in upstream kernel versions 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1, and distributions are preparing updates. Red Hat rates it critical, Debian lists versions 12 and 13 as vulnerable, and Canonical rates it medium priority at 6.9.",
       "why": "Netfilter connection tracking underpins firewalling on most Linux servers, containers and network devices, so a remote bypass that needs no login reaches a very large number of systems, and the flaw sat in the kernel for almost 21 years.",
       "financial": false,
       "sources": [
@@ -140,6 +140,22 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-2026-12-03/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-04-05",
+      "published": "2026-12-04T08:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Woolworths",
+      "headline": "Woolworths says cyber incident exposed records of about 14 million members",
+      "what": "Woolworths, Australia's largest supermarket chain, said intruders reached a customer database holding about 14 million member and customer records. The company said the number of people affected is still being assessed. Names, dates of birth, home addresses, email addresses, phone numbers and Everyday Rewards card numbers were accessed. The company said no credit card information, bank details or passwords were touched. Woolworths has limited access to the Everyday Rewards app and website while it investigates, and said customers in New Zealand were not affected. It has notified the Australian Cyber Security Centre and the privacy regulator, the Office of the Australian Information Commissioner, and will keep working with regulators as the investigation continues.",
+      "why": "The exposed records include dates of birth and home addresses as well as contact details, which can be used for identity fraud and phishing, so the effect on affected customers goes beyond a leaked email address. Woolworths says no payment details or passwords were touched, which limits the direct financial harm, but customers will need to watch for fraud attempts using the exposed details.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04/"
         }
       ]
     }
