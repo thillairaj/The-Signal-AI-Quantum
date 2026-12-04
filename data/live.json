@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T06:04:26+05:30",
-  "next_update": "2026-12-04T06:00:00+05:30",
+  "updated": "2026-12-04T08:00:26+05:30",
+  "next_update": "2026-12-04T10:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -9,7 +9,7 @@
       "category": "Cybersecurity",
       "company": "Linux",
       "headline": "Critical 21-year-old Linux kernel flaw can let attackers bypass firewall rules",
-      "what": "A flaw in the Linux kernel's Netfilter connection tracking, present since kernel 2.6.15 in January 2006, lets a remote attacker send crafted IPv6 packet fragments that corrupt packet header data during reassembly, so connection tracking misclassifies the traffic and firewall rules can be bypassed. In one example from the kernel developers, a packet recorded as DNS traffic on UDP port 53 could carry a payload delivered to UDP port 9999. The flaw, CVE-2026-139281, scores 9.1 on the CVSS scale. It was disclosed by J\u00e9r\u00e9my Jean of ANSSI, the French cybersecurity agency. Fixes are in upstream kernel versions 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1, and distributions are preparing updates. Red Hat rates it critical, Debian lists versions 12 and 13 as vulnerable, and Canonical rates it medium priority at 6.9.",
+      "what": "A flaw in the Linux kernel's Netfilter connection tracking, present since kernel 2.6.15 in January 2006, lets a remote attacker send crafted IPv6 packet fragments that corrupt packet header data during reassembly, so connection tracking misclassifies the traffic and firewall rules can be bypassed. In one example from the kernel developers, a packet recorded as DNS traffic on UDP port 53 could carry a payload delivered to UDP port 9999. The flaw, CVE-2026-139281, scores 9.1 on the CVSS scale. It was disclosed by Jérémy Jean of ANSSI, the French cybersecurity agency. Fixes are in upstream kernel versions 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1, and distributions are preparing updates. Red Hat rates it critical, Debian lists versions 12 and 13 as vulnerable, and Canonical rates it medium priority at 6.9.",
       "why": "Netfilter connection tracking underpins firewalling on most Linux servers, containers and network devices, so a remote bypass that needs no login reaches a very large number of systems, and the flaw sat in the kernel for almost 21 years.",
       "financial": false,
       "sources": [
@@ -64,22 +64,6 @@
         {
           "label": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-03-02",
-      "published": "2026-12-03T04:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Osaic Wealth",
-      "headline": "Osaic Wealth says breach exposed personal data of 3.3 million people",
-      "what": "Osaic Wealth, a US brokerage and investment advisory firm, is notifying clients that an intruder accessed its systems between 1 and 9 November and reached personal data including names, Social Security numbers, account numbers, phone numbers, email addresses and card numbers. The breach affects 3,336,120 people, according to the Texas Attorney General's data breach portal. Osaic says the affected systems have been fixed to prevent further access and is offering 12 months of free credit monitoring. The firm has not said how the intruder got in, and no ransomware group has claimed the attack.",
-      "why": "Osaic manages more than 810 billion dollars in assets for about 4 million clients, so a breach exposing Social Security numbers and account details at this scale creates a large identity theft risk, and the exposed card numbers raise the chance of phishing attempts against the affected clients.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
         }
       ]
     },
@@ -140,6 +124,22 @@
         {
           "label": "Morningstar",
           "url": "https://www.morningstar.com/news/business-wire/20261203699880/f5-to-acquire-ai-agent-security-leader-zenity"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-04-04",
+      "published": "2026-12-04T04:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "DoorDash",
+      "headline": "DoorDash says AI-powered attack exposed user contact information",
+      "what": "DoorDash said on Thursday that unauthorised actors used AI tools to gain access to user information, which the company discovered in November. Names, email addresses, phone numbers and delivery addresses were affected. The company said no passwords, payment card details or full bank account information were compromised. It shut down the unauthorised access, started an investigation and notified affected users. DoorDash has not said how many users were affected or how the AI tools were used.",
+      "why": "DoorDash is one of the largest food delivery companies in the United States, so contact details for a large number of customers may have been exposed, and the company says the attackers used AI tools, which adds to a growing set of AI-enabled attacks reported across the industry this year.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-2026-12-03/"
         }
       ]
     }
