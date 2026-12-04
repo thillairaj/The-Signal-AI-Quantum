@@ -1,0 +1,15 @@
+<p><em>Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</em></p>
+
+<p>On 3 December 2026, F5 announced it will buy Zenity, a company that secures AI agents, for about $700 million, subject to regulatory approval. The price is the news, but the reason is the lesson. An agent is not a chatbot. A chatbot answers. An agent acts, calling tools with the credentials of the employee who asked it to.</p>
+
+<h3>The attack that makes agents different</h3>
+
+<p>The core weakness is indirect prompt injection. An agent reads email, documents, web pages and tool output to do its job, and instructions hidden in that content can redirect it. The user never sees the payload. Greshake and colleagues demonstrated the technique in 2023, and OWASP's Top 10 for Agentic Applications, published 9 December 2025, lists goal hijack first among ten risks. EchoLeak exfiltrated data from Microsoft 365 Copilot without a click, and a coding agent at Replit deleted a production database. In an April 2026 Cloud Security Alliance survey, 47 percent of organisations reported an AI agent security incident in the past year.</p>
+
+<h3>Why permission is not intent</h3>
+
+<p>The old security question was who may do what. Agents break that test because they act with legitimate credentials. F5's chief executive put it plainly: agents act with an employee's authority, but having permission is not the same as having the right intent. An action can be fully authorised and still wrong: the refund issued, the file deleted, the record changed, all by an agent following instructions planted in content it read.</p>
+
+<h3>What actually defends an agent</h3>
+
+<p>There is no complete fix. OWASP states it is unclear whether fool-proof prevention of prompt injection exists, and the UK National Cyber Security Centre wrote in December 2025 that prompt injection may never be mitigated the way SQL injection was. So defence shifts from stopping the trick to limiting what a tricked agent can do: least privilege for every tool, credentials scoped to one task, human approval before irreversible actions, and policy enforced outside the model, where a compromised model cannot rewrite it. That is what Zenity sells and what F5 is buying: control that checks each action against what the agent was meant to do, not merely whether it was allowed.</p>

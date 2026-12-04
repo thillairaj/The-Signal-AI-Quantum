@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "2026-12-04-ai-agent-security",
+      "title": "How Do You Secure an AI Agent That Can Act?",
+      "subtitle": "F5 is paying about $700 million because permission is not intent.",
+      "date": "2026-12-04",
+      "kind": "Brief",
+      "card": "research/cards/edition-22.webp",
+      "body": "research/articles/2026-12-04-ai-agent-security.html",
+      "sources": [
+        {
+          "label": "F5: F5 to Acquire AI Agent Security Leader Zenity (BusinessWire, 3 Dec 2026)",
+          "url": "https://www.morningstar.com/news/business-wire/20261203699880/f5-to-acquire-ai-agent-security-leader-zenity"
+        },
+        {
+          "label": "OWASP GenAI Security Project: Top 10 for Agentic Applications 2026 (9 Dec 2025)",
+          "url": "https://genai.owasp.org/"
+        },
+        {
+          "label": "The Sec Guy: OWASP Top 10 for Agentic Applications 2026, explained",
+          "url": "https://thesecguy.com/notes/owasp-top-10-agentic-applications-2026/"
+        },
+        {
+          "label": "Masai: Prompt Injection and AI Agent Security",
+          "url": "https://www.masaischool.com/blog/ai-agent-security-prompt-injection-explained/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-eu-ai-act-december-2",
       "title": "What Changes in the EU AI Act on 2 December 2026?",
       "subtitle": "Two new bans take effect, and older generative AI must start marking its output.",
@@ -620,5 +647,5 @@
       "title": "Where Does Value Accrue in the AI Stack?"
     }
   ],
-  "generated_at": "2026-12-02T04:16:05.946927+00:00"
+  "generated_at": "2026-12-04T04:18:18.131475+00:00"
 }
