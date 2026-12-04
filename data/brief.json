@@ -5843,6 +5843,199 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "category": "AI",
+     "company": "Intuit and OpenAI",
+     "headline": "Intuit and OpenAI build NightFalcon to review security across whole workflows",
+     "id": "brief-2026-12-04-01",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "OpenAI",
+       "url": "https://openai.com/business/customer-stories/intuit"
+      }
+     ],
+     "summary": "Intuit and OpenAI have built NightFalcon, an AI system that reviews security across complex business workflows spanning multiple services and code repositories. It maps how services, data and workflows connect, then traces authorisation gaps, excessive permissions and missing authentication to the business impact they carry. Intuit reports that 87% of NightFalcon's findings were confirmed vulnerabilities that were fixed, and the system has been open-sourced so other security teams can build on it.",
+     "why": "As AI writes more code, security teams need reviews that follow flaws across whole workflows instead of flagging isolated issues."
+    },
+    {
+     "category": "AI",
+     "company": "Amazon",
+     "headline": "Amazon puts AI toys for children through safety pre-approval",
+     "id": "brief-2026-12-04-02",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "Ars Technica",
+       "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+      }
+     ],
+     "summary": "Amazon will require AI-enabled children's toys to pass an enhanced safety pre-approval before they can be listed for sale. The rule covers toys for under-14s whose generative AI produces new responses from a child's voice, text, drawings, photos or gestures, and sellers must show content filtering, parental controls and options to review and delete a child's data. The move follows a US PIRG report that found toys explaining how to light matches and find knives, and an NBC News investigation that found a toy describing gang rape despite being listed for children as young as 3.",
+     "why": "Marketplaces decide which AI products reach children, and a pre-approval check moves safety testing to before a toy goes on sale."
+    },
+    {
+     "category": "Quantum",
+     "company": "IonQ",
+     "headline": "IonQ and C-DAC sign agreement to explore quantum computing in India",
+     "id": "brief-2026-12-04-03",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "IonQ",
+       "url": "https://ionq.com/news/ionq-and-c-dac-sign-memorandum-of-understanding-to-advance-quantum-technologies-in-india"
+      }
+     ],
+     "summary": "IonQ and India's Centre for Development of Advanced Computing (C-DAC) have signed a memorandum of understanding to explore quantum computing in India. The two will look at giving users of C-DAC's Qniverse platform access to IonQ's trapped-ion systems, alongside integration with C-DAC's high-performance computing infrastructure for hybrid quantum-classical work. Qniverse serves more than 15,000 users across more than 300 institutions, and the scope, timelines and commercial terms of any joint work are yet to be agreed.",
+     "why": "India's national quantum platform reaches thousands of researchers and students, so adding trapped-ion hardware widens the machines they can use."
+    },
+    {
+     "category": "Quantum",
+     "company": "Cloudflare",
+     "headline": "Cloudflare pulls its fully post-quantum target forward to 2027",
+     "id": "brief-2026-12-04-04",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "Cloudflare Blog",
+       "url": "https://blog.cloudflare.com/project-quantum-leap/"
+      }
+     ],
+     "summary": "Cloudflare has brought forward its plan to be fully post-quantum, from 2029 to 2027, under a programme called Project Quantum Leap. The company says 73% of browser connections to its network already use post-quantum encryption, and the remaining work covers authentication, including post-quantum certificates and tokens. Cloudflare cites AI-accelerated research and a joint statement from the NSA, CISA and the Office of the National Cyber Director, which said recent discoveries affect the security of some cryptography in use.",
+     "why": "Cloudflare sits in front of a large part of the web, so its timetable sets the pace for the customers and suppliers that must migrate with it."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "Google",
+     "headline": "Google Cloud lets GKE clusters scale to 5,000 nodes without a support ticket",
+     "id": "brief-2026-12-04-05",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "Google Cloud Blog",
+       "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/"
+      }
+     ],
+     "summary": "Google Cloud now lets customers scale a Google Kubernetes Engine cluster to 5,000 nodes through self-service, without opening a support ticket, and reach that size in under five minutes. The change rests on control-plane sizing that remembers eight days of scale history and high pod throughput enabled by default above 1,000 nodes. Google pitches the burst capacity at high-performance computing and large batch jobs that scale up in the morning and down at night.",
+     "why": "Batch and AI workloads often need thousands of nodes for a few hours, and removing the support-ticket step makes that burst capacity routine."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "Vercel",
+     "headline": "Vercel lets coding agents call other AI models without a separate API key",
+     "id": "brief-2026-12-04-06",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "The New Stack",
+       "url": "https://thenewstack.io/vercel-mcp-inference-tools/"
+      }
+     ],
+     "summary": "Vercel has added four inference tools to its MCP server, letting coding agents such as Claude Code and Codex call other AI models through Vercel's AI Gateway without a separate API key. The tools cover text, image, extraction and decision calls, and requests are billed against the team's AI Gateway credits through the existing MCP connection. The decision tool can answer several questions about one input in a single request and fall back to a second model when confidence is low.",
+     "why": "Coding agents get more useful when they can call specialist models mid-task, and doing it through one connection removes a setup step."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Linux",
+     "headline": "Critical Linux kernel flaw lets attackers bypass firewall rules",
+     "id": "brief-2026-12-04-07",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+      }
+     ],
+     "summary": "A critical Linux kernel flaw tracked as CVE-2026-139281 can let remote attackers bypass firewall rules with crafted IPv6 packets, and it carries a CVSS score of 9.1. The bug sits in Netfilter connection tracking: an overflow in a byte-offset calculation corrupts packet headers during reassembly, so traffic can be misclassified — a packet recorded as DNS traffic on UDP port 53 could deliver its payload to port 9999. The flaw dates to kernel 2.6.15 from January 2006, and fixes are available in upstream kernel releases while distributions prepare updates.",
+     "why": "Firewalls are a basic layer of defence on Linux servers, and a bypass in connection tracking undermines the rules administrators rely on."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Microsoft",
+     "headline": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+     "id": "brief-2026-12-04-08",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+      }
+     ],
+     "summary": "Attackers in an ongoing device-code phishing campaign registered more than 400 rogue Windows devices across 305 organisations using Microsoft Entra ID, according to researchers at Huntress. Victims are tricked into entering an attacker-generated sign-in code on Microsoft's legitimate authentication page, giving the attacker tokens to register a device and obtain a Primary Refresh Token. The rogue device keeps the attacker inside company resources such as OneDrive, SharePoint and Exchange even after a password reset.",
+     "why": "A rogue device can keep an attacker inside a company's Microsoft accounts after a password reset, so device hygiene matters as much as passwords."
+    },
+    {
+     "category": "Industry",
+     "company": "F5",
+     "headline": "F5 to buy AI agent security firm Zenity for about $700 million",
+     "id": "brief-2026-12-04-09",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "F5 press release",
+       "url": "https://www.businesswire.com/news/home/20261203699880/en/"
+      },
+      {
+       "label": "Morningstar",
+       "url": "https://www.morningstar.com/news/business-wire/20261203699880/f5-to-acquire-ai-agent-security-leader-zenity"
+      }
+     ],
+     "summary": "F5 has agreed to acquire Zenity, an AI agent security company, for approximately $700 million, funded with cash on hand and a term loan of up to $500 million. Zenity's platform learns what each AI agent is meant to do and enforces boundaries on its actions, and F5 plans to fold it into a single AI security platform covering users, models and agents. The deal is subject to regulatory approval and is expected to close in F5's second quarter of fiscal 2027.",
+     "why": "AI agents act with an employee's authority, so security that checks an agent's intent covers a risk that traffic inspection alone misses."
+    },
+    {
+     "category": "Industry",
+     "company": "Twitch",
+     "headline": "Twitch names Discord chairman Stephen Gillett as chief executive",
+     "id": "brief-2026-12-04-10",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "Reuters",
+       "url": "https://www.reuters.com/legal/transactional/twitch-names-discord-chairman-stephen-gillett-ceo-2026-12-03/"
+      }
+     ],
+     "summary": "Twitch has appointed Stephen Gillett, chairman of Discord's board, as its chief executive, succeeding Dan Clancy, who is stepping down after nearly four years. Gillett previously served as chief executive of Alphabet's health science unit Verily, and said his first priority is to listen to creators, viewers, partners and employees. He will step down from the Discord role next year; Twitch said users watched more than 8.6 billion hours of gaming content in the first eight months of 2026.",
+     "why": "Twitch's new chief takes over a platform broadening beyond gaming, and his opening priority is listening to the creators and viewers it depends on."
+    },
+    {
+     "category": "Industry",
+     "company": "Meta",
+     "headline": "Meta launches Muse Charm, a $299 device for its Muse AI agent",
+     "id": "brief-2026-12-04-11",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "Meta Newsroom",
+       "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+      }
+     ],
+     "summary": "Meta has launched Muse Charm, a $299 pocket device that gives its personal AI agent, Muse, a screen of its own away from the phone. Pressing a button with a built-in fingerprint sensor hands a spoken or shown request to Muse, and the device runs on Verizon 5G with 12 months of wireless service included. It has a 2-inch OLED screen, front and back cameras, and up to 24 hours of battery life, and is sold in the US for ages 18 and over.",
+     "why": "A device built only for an AI agent tests whether people want to talk to their assistant without a phone in the middle."
+    },
+    {
+     "category": "Policy",
+     "company": "Government of the United Kingdom",
+     "headline": "UK plans ban on ransomware payments for public sector and critical infrastructure",
+     "id": "brief-2026-12-04-12",
+     "source_date": "2026-12-03",
+     "sources": [
+      {
+       "label": "GOV.UK",
+       "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban"
+      },
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+      }
+     ],
+     "summary": "The UK government has announced plans to ban ransomware payments across the public sector and critical national infrastructure providers, covering hospitals, councils and schools as well as power stations and transport hubs. Medium and large private-sector organisations will also have to report ransomware attacks to the government, and the payment ban will be backed by £90 million of support for small and medium-sized businesses. The measures form part of a National Cyber Action Plan due later this month, following a public consultation, and build on a £154 million Budget package for cyber defences.",
+     "why": "Banning ransom payments removes the payout that funds the crime, and mandatory reporting gives the government a fuller picture of attacks."
+    }
+   ]
   }
  ]
 }

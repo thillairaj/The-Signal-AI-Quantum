@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 01:33:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:42:15 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Cloud lets GKE clusters scale to 5,000 nodes without a support ticket</title>
+      <link>https://signal.luzovi.com/brief/2026-12-04/05/</link>
+      <guid isPermaLink="false">brief-2026-12-04-05</guid>
+      <pubDate>Fri, 04 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Google Cloud now lets customers scale a Google Kubernetes Engine cluster to 5,000 nodes through self-service, without opening a support ticket, and reach that size in under five minutes. The change rests on control-plane sizing that remembers eight days of scale history and high pod throughput enabled by default above 1,000 nodes. Google pitches the burst capacity at high-performance computing and large batch jobs that scale up in the morning and down at night. Why it matters for tech: Batch and AI workloads often need thousands of nodes for a few hours, and removing the support-ticket step makes that burst capacity routine.</description>
+      <content:encoded><![CDATA[<p>Google Cloud now lets customers scale a Google Kubernetes Engine cluster to 5,000 nodes through self-service, without opening a support ticket, and reach that size in under five minutes. The change rests on control-plane sizing that remembers eight days of scale history and high pod throughput enabled by default above 1,000 nodes. Google pitches the burst capacity at high-performance computing and large batch jobs that scale up in the morning and down at night.</p><p><strong>Why it matters for tech:</strong> Batch and AI workloads often need thousands of nodes for a few hours, and removing the support-ticket step makes that burst capacity routine.</p><p>Source: </p><ul><li><a href="https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/">Google Cloud Blog</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vercel lets coding agents call other AI models without a separate API key</title>
+      <link>https://signal.luzovi.com/brief/2026-12-04/06/</link>
+      <guid isPermaLink="false">brief-2026-12-04-06</guid>
+      <pubDate>Fri, 04 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Vercel has added four inference tools to its MCP server, letting coding agents such as Claude Code and Codex call other AI models through Vercel's AI Gateway without a separate API key. The tools cover text, image, extraction and decision calls, and requests are billed against the team's AI Gateway credits through the existing MCP connection. The decision tool can answer several questions about one input in a single request and fall back to a second model when confidence is low. Why it matters for tech: Coding agents get more useful when they can call specialist models mid-task, and doing it through one connection removes a setup step.</description>
+      <content:encoded><![CDATA[<p>Vercel has added four inference tools to its MCP server, letting coding agents such as Claude Code and Codex call other AI models through Vercel's AI Gateway without a separate API key. The tools cover text, image, extraction and decision calls, and requests are billed against the team's AI Gateway credits through the existing MCP connection. The decision tool can answer several questions about one input in a single request and fall back to a second model when confidence is low.</p><p><strong>Why it matters for tech:</strong> Coding agents get more useful when they can call specialist models mid-task, and doing it through one connection removes a setup step.</p><p>Source: </p><ul><li><a href="https://thenewstack.io/vercel-mcp-inference-tools/">The New Stack</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Claude runs inside customer data centres for the first time through AWS</title>
       <link>https://signal.luzovi.com/brief/2026-12-03/05/</link>

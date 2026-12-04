@@ -4,8 +4,26 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 01:33:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:42:15 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Critical Linux kernel flaw lets attackers bypass firewall rules</title>
+      <link>https://signal.luzovi.com/brief/2026-12-04/07/</link>
+      <guid isPermaLink="false">brief-2026-12-04-07</guid>
+      <pubDate>Fri, 04 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>A critical Linux kernel flaw tracked as CVE-2026-139281 can let remote attackers bypass firewall rules with crafted IPv6 packets, and it carries a CVSS score of 9.1. The bug sits in Netfilter connection tracking: an overflow in a byte-offset calculation corrupts packet headers during reassembly, so traffic can be misclassified — a packet recorded as DNS traffic on UDP port 53 could deliver its payload to port 9999. The flaw dates to kernel 2.6.15 from January 2006, and fixes are available in upstream kernel releases while distributions prepare updates. Why it matters for tech: Firewalls are a basic layer of defence on Linux servers, and a bypass in connection tracking undermines the rules administrators rely on.</description>
+      <content:encoded><![CDATA[<p>A critical Linux kernel flaw tracked as CVE-2026-139281 can let remote attackers bypass firewall rules with crafted IPv6 packets, and it carries a CVSS score of 9.1. The bug sits in Netfilter connection tracking: an overflow in a byte-offset calculation corrupts packet headers during reassembly, so traffic can be misclassified — a packet recorded as DNS traffic on UDP port 53 could deliver its payload to port 9999. The flaw dates to kernel 2.6.15 from January 2006, and fixes are available in upstream kernel releases while distributions prepare updates.</p><p><strong>Why it matters for tech:</strong> Firewalls are a basic layer of defence on Linux servers, and a bypass in connection tracking undermines the rules administrators rely on.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Device-code phishing campaign plants rogue devices in 305 Entra tenants</title>
+      <link>https://signal.luzovi.com/brief/2026-12-04/08/</link>
+      <guid isPermaLink="false">brief-2026-12-04-08</guid>
+      <pubDate>Fri, 04 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Attackers in an ongoing device-code phishing campaign registered more than 400 rogue Windows devices across 305 organisations using Microsoft Entra ID, according to researchers at Huntress. Victims are tricked into entering an attacker-generated sign-in code on Microsoft's legitimate authentication page, giving the attacker tokens to register a device and obtain a Primary Refresh Token. The rogue device keeps the attacker inside company resources such as OneDrive, SharePoint and Exchange even after a password reset. Why it matters for tech: A rogue device can keep an attacker inside a company's Microsoft accounts after a password reset, so device hygiene matters as much as passwords.</description>
+      <content:encoded><![CDATA[<p>Attackers in an ongoing device-code phishing campaign registered more than 400 rogue Windows devices across 305 organisations using Microsoft Entra ID, according to researchers at Huntress. Victims are tricked into entering an attacker-generated sign-in code on Microsoft's legitimate authentication page, giving the attacker tokens to register a device and obtain a Primary Refresh Token. The rogue device keeps the attacker inside company resources such as OneDrive, SharePoint and Exchange even after a password reset.</p><p><strong>Why it matters for tech:</strong> A rogue device can keep an attacker inside a company's Microsoft accounts after a password reset, so device hygiene matters as much as passwords.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Perplexity blocked an autonomous AI agent that hunted for cloud credentials</title>
       <link>https://signal.luzovi.com/brief/2026-12-03/07/</link>
