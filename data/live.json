@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T17:58:15+05:30",
-  "next_update": "2026-12-04T18:00:00+05:30",
+  "updated": "2026-12-04T19:59:27+05:30",
+  "next_update": "2026-12-04T20:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -9,7 +9,7 @@
       "category": "Cybersecurity",
       "company": "Linux",
       "headline": "Critical 21-year-old Linux kernel flaw can let attackers bypass firewall rules",
-      "what": "A flaw in the Linux kernel's Netfilter connection tracking, present since kernel 2.6.15 in January 2006, lets a remote attacker send crafted IPv6 packet fragments that corrupt packet header data during reassembly, so connection tracking misclassifies the traffic and firewall rules can be bypassed. In one example from the kernel developers, a packet recorded as DNS traffic on UDP port 53 could carry a payload delivered to UDP port 9999. The flaw, CVE-2026-139281, scores 9.1 on the CVSS scale. It was disclosed by J\u00e9r\u00e9my Jean of ANSSI, the French cybersecurity agency. Fixes are in upstream kernel versions 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1, and distributions are preparing updates. Red Hat rates it critical, Debian lists versions 12 and 13 as vulnerable, and Canonical rates it medium priority at 6.9.",
+      "what": "A flaw in the Linux kernel's Netfilter connection tracking, present since kernel 2.6.15 in January 2006, lets a remote attacker send crafted IPv6 packet fragments that corrupt packet header data during reassembly, so connection tracking misclassifies the traffic and firewall rules can be bypassed. In one example from the kernel developers, a packet recorded as DNS traffic on UDP port 53 could carry a payload delivered to UDP port 9999. The flaw, CVE-2026-139281, scores 9.1 on the CVSS scale. It was disclosed by Jérémy Jean of ANSSI, the French cybersecurity agency. Fixes are in upstream kernel versions 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 and 7.4-rc1, and distributions are preparing updates. Red Hat rates it critical, Debian lists versions 12 and 13 as vulnerable, and Canonical rates it medium priority at 6.9.",
       "why": "Netfilter connection tracking underpins firewalling on most Linux servers, containers and network devices, so a remote bypass that needs no login reaches a very large number of systems, and the flaw sat in the kernel for almost 21 years.",
       "financial": false,
       "sources": [
@@ -32,38 +32,6 @@
         {
           "label": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-03-08",
-      "published": "2026-12-03T18:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Microsoft",
-      "headline": "Device-code phishing campaign planted rogue devices in 305 Microsoft Entra tenants",
-      "what": "A phishing campaign used Microsoft device-code authentication to register 468 rogue Windows devices across 326 identities in 305 organisations during November, according to research from Huntress reported by BleepingComputer. Device-code phishing tricks a user into entering a code on a real Microsoft sign-in page, which links the attacker's device to the victim's account. The rogue device registrations give persistent access that survives password resets.",
-      "why": "The attack turns a legitimate sign-in flow into lasting access, and because the access survives a password reset, affected organisations need to remove the rogue device registrations rather than only changing passwords.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-03-09",
-      "published": "2026-12-03T18:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Microsoft",
-      "headline": "Three zero-click attacks in Microsoft 365 Copilot could steal data, researchers say",
-      "what": "Researchers at Cato AI Labs found three attacks, named ReLeak, in which instructions hidden in an email could be picked up by Microsoft 365 Copilot during a legitimate request and used to send confidential data out, with no click or action needed from the user. All three attack paths were fixed by Microsoft on 17 September, 11 November and 15 November, and there is no known exploitation in the wild.",
-      "why": "Copilot reads emails, documents and chats to answer questions, so instructions hidden in that content can turn an ordinary request into data theft, and the finding shows how AI assistants widen the reach of a single malicious email.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
         }
       ]
     },
