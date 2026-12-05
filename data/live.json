@@ -3,25 +3,29 @@
   "items": [
     {
       "category": "Cybersecurity",
-      "company": "JetBrains",
+      "company": "OpenAI and Anthropic",
       "financial": false,
-      "headline": "Exploitation attempts hit critical TeamCity flaw a day after disclosure",
-      "id": "live-2026-12-05-01",
-      "published": "2026-12-05T00:00:00+05:30",
+      "headline": "OpenAI and Anthropic say their AI models found weaknesses in internet cryptography",
+      "id": "live-2026-12-05-04",
+      "published": "2026-12-05T22:00:00+05:30",
       "sources": [
         {
-          "label": "JetBrains blog",
-          "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/"
+          "label": "Anthropic joint statement",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/"
         },
         {
           "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
         }
       ],
-      "what": "Attackers tried to exploit a critical flaw in JetBrains TeamCity On-Premises a day after it was disclosed, security firm watchTowr said. The flaw, CVE-2026-136858, carries a score of 9.1 and lets an unauthenticated attacker who can reach a TeamCity server pose as a trusted build agent, intercept its builds and read the secrets those builds carry. JetBrains disclosed the flaw on December 2 and fixed it in versions 2026.1.7, 2026.2.3 and 2026.3. JetBrains said it had seen no active exploitation, while watchTowr said it observed attempts against its systems.",
-      "why": "TeamCity runs software builds for many companies, so a hijacked build agent can expose deployment keys and cloud tokens or tamper with build results, and the speed of the attempts shows how fast attackers move once a critical flaw is public."
+      "what": "Researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models in recent months, the two companies said in a joint statement on Saturday. The weaknesses sit in the underlying mathematics and have always existed, the companies said. They reported the findings to the US government, which referred to the discoveries in its December 2 call to speed up migration to post-quantum cryptography. The companies said the findings do not affect the post-quantum standards set by NIST and do not pose an immediate threat to the public. They did not name the affected algorithms and are withholding technical details, restricting access to the findings and adding safeguards to stop their models being used to build attacks on widely used cryptography. Both companies are bringing forward their own migration to post-quantum cryptography to the first half of 2027.",
+      "why": "The disclosure confirms what was behind the US government warning earlier in the week, and it shows AI models reaching a point where they can find flaws in the mathematics that secure online communications. The two labs moving their own systems to post-quantum cryptography years earlier than planned signals how seriously they take the risk that other advanced models could find the same weaknesses."
     }
   ],
-  "next_update": "2026-12-06T00:00:00+05:30",
-  "updated": "2026-12-05T23:58:54+05:30"
+  "next_update": "2026-12-06T04:00:00+05:30",
+  "updated": "2026-12-06T02:01:47+05:30"
 }
