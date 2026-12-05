@@ -6036,6 +6036,211 @@
      "why": "Banning ransom payments removes the payout that funds the crime, and mandatory reporting gives the government a fuller picture of attacks."
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "category": "AI",
+     "company": "Alibaba",
+     "headline": "Alibaba releases Qwen4-35B-A3B as the first open-weight Qwen4 model",
+     "id": "brief-2026-12-05-01",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "The New Stack",
+       "url": "https://thenewstack.io/alibaba-qwen4-open-weights/"
+      },
+      {
+       "label": "Qwen",
+       "url": "https://qwen.ai/blog?id=qwen4-35b-a3b"
+      }
+     ],
+     "summary": "Alibaba has released Qwen4-35B-A3B, the first open-weight model in its Qwen4 family, under the Apache 2.0 licence and available through Hugging Face. The native multimodal mixture-of-experts model has around 35 billion parameters with 3 billion activated per token and a 1-million-token context window. Independent testing by Artificial Analysis gave it an Intelligence Index score of 25, the top score among models of 35 billion parameters or fewer, while also finding it used nearly twice the median output tokens of models at a similar level.",
+     "why": "Open-weight models at this capability level decide what smaller teams can build and run on their own hardware, and the token cost shows the trade-off behind the benchmark score."
+    },
+    {
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI brings ChatGPT Enterprise to California's public servants",
+     "id": "brief-2026-12-05-02",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "OpenAI",
+       "url": "https://openai.com/index/expanding-ai-access-california-government"
+      }
+     ],
+     "summary": "OpenAI for Government has signed a statewide agreement with California to make its AI tools available to the state's public servants. Eligible state and local agencies can use ChatGPT Enterprise with no monthly platform fee per user and a 50% discount on usage, with no minimum seat count or spending commitment. OpenAI says the tools can help with faster processing of government applications, easier access to information about public programmes and reviewing complex documents.",
+     "why": "Statewide deals like this show how governments are putting AI tools into everyday administrative work."
+    },
+    {
+     "category": "Quantum",
+     "company": "VTT",
+     "headline": "VTT starts a €500 million chip and quantum hub in Finland",
+     "id": "brief-2026-12-05-03",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/"
+      }
+     ],
+     "summary": "VTT is building the Kvanttinova Hub, a roughly €500 million semiconductor and quantum technology hub in Espoo, Finland, due for completion in 2029. The hub will provide 5,000 square metres of cleanroom space and a pilot line where companies can test specialised chips on 200- and 300-millimetre silicon wafers before moving to production. The Finnish government and the European Union have invested a combined €100 million in the project, and companies are expected to invest about €150 million.",
+     "why": "Pilot lines decide whether chip and quantum research becomes products, and Europe is adding capacity so more of that work happens at home."
+    },
+    {
+     "category": "Quantum",
+     "company": "IBM",
+     "headline": "IBM backs the NSA call to speed up post-quantum migration",
+     "id": "brief-2026-12-05-04",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration/"
+      },
+      {
+       "label": "PR Newswire",
+       "url": "https://www.prnewswire.com/news-releases/ibm-ceo-urges-immediate-action-on-post-quantum-security-points-to-technology-and-expertise-available-today-302957248.html"
+      }
+     ],
+     "summary": "IBM says it strongly supports the US National Security Agency's directive to accelerate the move to post-quantum cryptography, urging organisations to start replacing vulnerable cryptographic systems now. The company says it helped develop three of the four NIST post-quantum cryptography standards now being adopted, and has built post-quantum protections into its z17, LinuxONE 5 and Power11 systems. IBM offers software and services, including IBM Quantum Safe, to help organisations find vulnerable cryptography and deploy quantum-safe defences.",
+     "why": "When a vendor of IBM's size lines up behind the NSA timetable, customers get a clear signal to start their own migration."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "AWS",
+     "headline": "AWS open-sources Strands Stash to give agents one shared folder of context",
+     "id": "brief-2026-12-05-05",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "The New Stack",
+       "url": "https://thenewstack.io/aws-strands-stash-context/"
+      },
+      {
+       "label": "Strands Agents",
+       "url": "https://strandsagents.com/blog/introducing-strands-stash/"
+      }
+     ],
+     "summary": "AWS has open-sourced Strands Stash, a tool that mounts an agent's memory, knowledge bases and MCP servers as one folder of Markdown and JSON files. Coding agents such as Claude Code, Codex and Kiro can read that shared context with ordinary file tools, and large tool results are saved to disk with only a preview and a file path sent to the model. The tool is designed to cut the context and token cost of long agent sessions that pull from several sources.",
+     "why": "Agents waste context on repeated tool output, and a shared folder of context lets several agents work from the same state at lower cost."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "Superlogical",
+     "headline": "Superlogical opens Rex terminal so coding agents keep running after you disconnect",
+     "id": "brief-2026-12-05-06",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "The New Stack",
+       "url": "https://thenewstack.io/rex-terminal-coding-agents/"
+      }
+     ],
+     "summary": "Superlogical has opened Rex, its terminal and multiplexer, to everyone with no waitlist or account required. A background server keeps sessions running when the client disconnects, restores sessions, tabs and panes after a restart, and lets agents drive the terminal through commands such as rex run, rex wait and rex capture. Rex is free, collects no telemetry and is self-hostable, with a macOS app and a server that runs on Linux, Windows and FreeBSD.",
+     "why": "Long agent runs outlast a laptop session, so a terminal that survives disconnects removes a common reason agent work stops halfway."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Woolworths",
+     "headline": "Woolworths breach exposes records of up to 14 million members",
+     "id": "brief-2026-12-05-07",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
+      }
+     ],
+     "summary": "Woolworths Group says attackers accessed a customer database containing personal information of up to 14 million Australians, including names, dates of birth, addresses, email addresses, phone numbers and Everyday Rewards card numbers. Credit card information, bank details and passwords were not affected, and New Zealand customers were not affected. The company says it has contained the system, notified the Australian Cyber Security Centre and the Office of the Australian Information Commissioner, and is investigating with cybersecurity experts.",
+     "why": "Loyalty databases hold the identity details attackers reuse for fraud, and a breach of this size tests how quickly a retailer can limit the damage."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "DoorDash",
+     "headline": "DoorDash discloses November breach carried out with automated AI tools",
+     "id": "brief-2026-12-05-08",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+      },
+      {
+       "label": "DoorDash",
+       "url": "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident"
+      }
+     ],
+     "summary": "DoorDash says hackers accessed its systems in a November cyberattack using automated AI tools, and that it moved immediately to contain and patch the affected systems. The exposed data was mostly contact information such as names, email addresses, phone numbers and delivery addresses, while a small subset of Dashers also had delivery counts and referral bonus details exposed. No full banking information or passwords were accessed, and DoorDash has not said how many users were affected.",
+     "why": "The disclosure is a concrete example of AI tooling appearing on the attack side of a breach, not only on the defence side."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Google",
+     "headline": "Chrome to stop trusting P-256 certificate authority keys in March 2027",
+     "id": "brief-2026-12-05-09",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+      }
+     ],
+     "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys from March 15, 2027, showing a full-page warning to visitors of affected sites. Google says it has already contacted certificate authorities using the affected keys and advises website operators to obtain replacement certificates before the deadline. The move follows the NSA's warning urging operators of national security systems to accelerate their migration to post-quantum cryptography.",
+     "why": "P-256 is one of the most common key types on the web, so a browser deadline forces a large, concrete migration for site operators."
+    },
+    {
+     "category": "Industry",
+     "company": "DevCo Partners",
+     "headline": "DevCo raises €1.1 billion fund to back Bluefors expansion",
+     "id": "brief-2026-12-05-10",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/devco-partners-raises-e1-1-billion-1-19-billion-usd-continuation-fund-to-back-bluefors-expansion/"
+      },
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/03/devco-raises-e1-1-billion-to-support-bluefors-next-phase-of-growth/"
+      }
+     ],
+     "summary": "DevCo Partners has raised €1.1 billion (about $1.19 billion) in an oversubscribed single-asset continuation fund led by Blackstone Strategic Partners and Coller EQT, to extend its majority ownership of Bluefors. Bluefors, a Finnish maker of dilution refrigerators for quantum computers, has roughly tripled its annual revenue to about €240 million since DevCo first partnered with it in 2021, and has nearly 2,000 ultra-low-temperature systems installed. The new capital will fund organic expansion and acquisitions as quantum hardware moves towards commercial deployment.",
+     "why": "Cryogenic hardware is the bottleneck for scaling quantum computers, and this funding keeps a key supplier growing whatever qubit design wins out."
+    },
+    {
+     "category": "Industry",
+     "company": "Meta",
+     "headline": "WhatsApp brings group chats to third-party messaging in Europe",
+     "id": "brief-2026-12-05-11",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "Meta",
+       "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/"
+      }
+     ],
+     "summary": "Meta has started rolling out third-party group chats on WhatsApp in Europe, as part of its requirements under the Digital Markets Act. Users in Europe who have turned on third-party chats can now start or join a group with people using a supported third-party app, sharing text, photos, videos, files and voice messages. Balsio, formerly BirdyChat, is the first partner to go live, and third-party apps must use the same level of end-to-end encryption as WhatsApp.",
+     "why": "Interoperability turns messaging from separate walled gardens into a connected market, and group chats were the missing piece for it to work in practice."
+    },
+    {
+     "category": "Policy",
+     "company": "European Commission",
+     "headline": "EU disburses €1.79 billion to Ukraine for drones and air defence",
+     "id": "brief-2026-12-05-12",
+     "source_date": "2026-12-04",
+     "sources": [
+      {
+       "label": "European Commission",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699"
+      }
+     ],
+     "summary": "The European Commission has disbursed €1.79 billion to Ukraine under the €90 billion Ukraine Support Loan, for drones, ammunition and air and anti-missile defence systems. The Commission says the funding responds to Ukraine's urgent military needs and its need for capability support to defend itself.",
+     "why": "Defence funding of this size flows directly into drone and air-defence technology, linking procurement decisions to the pace of military technology development."
+    }
+   ]
   }
  ]
 }

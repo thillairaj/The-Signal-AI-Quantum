@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 01:42:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:35:06 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AWS open-sources Strands Stash to give agents one shared folder of context</title>
+      <link>https://signal.luzovi.com/brief/2026-12-05/05/</link>
+      <guid isPermaLink="false">brief-2026-12-05-05</guid>
+      <pubDate>Sat, 05 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>AWS has open-sourced Strands Stash, a tool that mounts an agent's memory, knowledge bases and MCP servers as one folder of Markdown and JSON files. Coding agents such as Claude Code, Codex and Kiro can read that shared context with ordinary file tools, and large tool results are saved to disk with only a preview and a file path sent to the model. The tool is designed to cut the context and token cost of long agent sessions that pull from several sources. Why it matters for tech: Agents waste context on repeated tool output, and a shared folder of context lets several agents work from the same state at lower cost.</description>
+      <content:encoded><![CDATA[<p>AWS has open-sourced Strands Stash, a tool that mounts an agent's memory, knowledge bases and MCP servers as one folder of Markdown and JSON files. Coding agents such as Claude Code, Codex and Kiro can read that shared context with ordinary file tools, and large tool results are saved to disk with only a preview and a file path sent to the model. The tool is designed to cut the context and token cost of long agent sessions that pull from several sources.</p><p><strong>Why it matters for tech:</strong> Agents waste context on repeated tool output, and a shared folder of context lets several agents work from the same state at lower cost.</p><p>Source: </p><ul><li><a href="https://thenewstack.io/aws-strands-stash-context/">The New Stack</a></li><li><a href="https://strandsagents.com/blog/introducing-strands-stash/">Strands Agents</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Superlogical opens Rex terminal so coding agents keep running after you disconnect</title>
+      <link>https://signal.luzovi.com/brief/2026-12-05/06/</link>
+      <guid isPermaLink="false">brief-2026-12-05-06</guid>
+      <pubDate>Sat, 05 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Superlogical has opened Rex, its terminal and multiplexer, to everyone with no waitlist or account required. A background server keeps sessions running when the client disconnects, restores sessions, tabs and panes after a restart, and lets agents drive the terminal through commands such as rex run, rex wait and rex capture. Rex is free, collects no telemetry and is self-hostable, with a macOS app and a server that runs on Linux, Windows and FreeBSD. Why it matters for tech: Long agent runs outlast a laptop session, so a terminal that survives disconnects removes a common reason agent work stops halfway.</description>
+      <content:encoded><![CDATA[<p>Superlogical has opened Rex, its terminal and multiplexer, to everyone with no waitlist or account required. A background server keeps sessions running when the client disconnects, restores sessions, tabs and panes after a restart, and lets agents drive the terminal through commands such as rex run, rex wait and rex capture. Rex is free, collects no telemetry and is self-hostable, with a macOS app and a server that runs on Linux, Windows and FreeBSD.</p><p><strong>Why it matters for tech:</strong> Long agent runs outlast a laptop session, so a terminal that survives disconnects removes a common reason agent work stops halfway.</p><p>Source: </p><ul><li><a href="https://thenewstack.io/rex-terminal-coding-agents/">The New Stack</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Google Cloud lets GKE clusters scale to 5,000 nodes without a support ticket</title>
       <link>https://signal.luzovi.com/brief/2026-12-04/05/</link>
