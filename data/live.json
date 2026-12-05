@@ -2,46 +2,6 @@
   "delay_hours": 2,
   "items": [
     {
-      "category": "Quantum",
-      "company": "VTT",
-      "financial": false,
-      "headline": "VTT starts a 500 million euro chip and quantum hub in Finland",
-      "id": "live-2026-12-04-07",
-      "published": "2026-12-04T16:00:00+05:30",
-      "sources": [
-        {
-          "label": "VTT press release",
-          "url": "https://www.prnewswire.com/news-releases/new-chip-and-quantum-technology-hub-to-sharpen-finlands-global-edge-and-boost-growth-opportunities---vtts-historys-biggest-project-starting-302957907.html"
-        },
-        {
-          "label": "The Quantum Insider",
-          "url": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/"
-        }
-      ],
-      "what": "VTT, Finland's technical research centre, has started the largest project in its history: a chip and quantum technology hub in Espoo with 5,000 square metres of cleanroom space and a pilot line where companies can test specialised chips on 200 and 300 millimetre wafers. The project is valued at about 500 million euros and is due for completion in 2029. The Finnish government and the European Union have put 100 million euros into the project through the Chips Act, and companies are expected to invest about 150 million euros.",
-      "why": "The hub gives chip, photonics and quantum companies a place to test new designs before moving to production, and it adds European capacity for specialised chips at a time when demand for semiconductors is rising with AI applications."
-    },
-    {
-      "category": "Cybersecurity",
-      "company": "Veeam",
-      "financial": false,
-      "headline": "Critical Veeam backup flaws patched in August are now being exploited",
-      "id": "live-2026-12-04-08",
-      "published": "2026-12-04T16:00:00+05:30",
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
-        },
-        {
-          "label": "Canadian Centre for Cyber Security",
-          "url": "https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777"
-        }
-      ],
-      "what": "Canada's cyber agency said two critical flaws in Veeam Service Provider Console are being exploited in the wild. One flaw, CVE-2026-58073, lets an unauthenticated attacker pose as a backup agent and take that agent's credentials. The other, CVE-2026-58072, allows file writes on the management server that can lead to code execution. Veeam fixed both flaws on August 4 in version 9.3.0.35057. The console is the portal service providers use to manage backups for many customers from one place. No attacker or victims have been named.",
-      "why": "The console manages backups for many customers at once, so an attacker who takes it over can reach many organisations through one system, and the flaws were patched four months ago, so consoles that were never updated have been exposed for months."
-    },
-    {
       "category": "Cybersecurity",
       "company": "Google",
       "financial": false,
@@ -86,6 +46,6 @@
       "why": "TeamCity runs software builds for many companies, so a hijacked build agent can expose deployment keys and cloud tokens or tamper with build results, and the speed of the attempts shows how fast attackers move once a critical flaw is public."
     }
   ],
-  "next_update": "2026-12-05T16:00:00+05:30",
-  "updated": "2026-12-05T14:01:00+05:30"
+  "next_update": "2026-12-05T18:00:00+05:30",
+  "updated": "2026-12-05T16:00:28+05:30"
 }
