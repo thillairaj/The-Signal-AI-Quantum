@@ -3,30 +3,6 @@
   "items": [
     {
       "category": "Cybersecurity",
-      "company": "Google",
-      "financial": false,
-      "headline": "Chrome to stop trusting certificates from authorities using P-256 keys",
-      "id": "live-2026-12-04-09",
-      "published": "2026-12-04T22:00:00+05:30",
-      "sources": [
-        {
-          "label": "Google blog",
-          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
-        },
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
-        },
-        {
-          "label": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
-        }
-      ],
-      "what": "Google said Chrome will stop trusting certificates that chain to a certificate authority key using ECDSA P-256 from March 15, 2027. Website operators whose certificates chain to an affected authority will need a replacement certificate, or Chrome will show visitors a full-page warning instead of the site. Google said it has contacted the affected authorities. The change is part of a faster move to post-quantum cryptography, and Mozilla is also moving away from P-256 in Firefox. Google did not say the change was linked to a cryptographic discovery that AI companies reported to the US government this week.",
-      "why": "P-256 is one of the most common key types on the web, so many site operators have about three months to get new certificates, and the move is the clearest sign yet that the web's shift to post-quantum cryptography is speeding up."
-    },
-    {
-      "category": "Cybersecurity",
       "company": "JetBrains",
       "financial": false,
       "headline": "Exploitation attempts hit critical TeamCity flaw a day after disclosure",
@@ -46,6 +22,6 @@
       "why": "TeamCity runs software builds for many companies, so a hijacked build agent can expose deployment keys and cloud tokens or tamper with build results, and the speed of the attempts shows how fast attackers move once a critical flaw is public."
     }
   ],
-  "next_update": "2026-12-05T22:00:00+05:30",
-  "updated": "2026-12-05T20:00:36+05:30"
+  "next_update": "2026-12-06T00:00:00+05:30",
+  "updated": "2026-12-05T22:00:34+05:30"
 }
