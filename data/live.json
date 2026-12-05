@@ -3,22 +3,6 @@
   "items": [
     {
       "category": "Cybersecurity",
-      "company": "Woolworths",
-      "financial": false,
-      "headline": "Woolworths says cyber incident exposed records of about 14 million members",
-      "id": "live-2026-12-04-05",
-      "published": "2026-12-04T08:00:00+05:30",
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04/"
-        }
-      ],
-      "what": "Woolworths, Australia's largest supermarket chain, said intruders reached a customer database holding about 14 million member and customer records. The company said the number of people affected is still being assessed. Names, dates of birth, home addresses, email addresses, phone numbers and Everyday Rewards card numbers were accessed. The company said no credit card information, bank details or passwords were touched. Woolworths has limited access to the Everyday Rewards app and website while it investigates, and said customers in New Zealand were not affected. It has notified the Australian Cyber Security Centre and the privacy regulator, the Office of the Australian Information Commissioner, and will keep working with regulators as the investigation continues.",
-      "why": "The exposed records include dates of birth and home addresses as well as contact details, which can be used for identity fraud and phishing, so the effect on affected customers goes beyond a leaked email address. Woolworths says no payment details or passwords were touched, which limits the direct financial harm, but customers will need to watch for fraud attempts using the exposed details."
-    },
-    {
-      "category": "Cybersecurity",
       "company": "Roche",
       "financial": false,
       "headline": "Roche activates incident response after hackers claim theft of data on 3 million people",
@@ -122,6 +106,6 @@
       "why": "TeamCity runs software builds for many companies, so a hijacked build agent can expose deployment keys and cloud tokens or tamper with build results, and the speed of the attempts shows how fast attackers move once a critical flaw is public."
     }
   ],
-  "next_update": "2026-12-05T08:00:00+05:30",
-  "updated": "2026-12-05T07:59:57+05:30"
+  "next_update": "2026-12-05T10:00:00+05:30",
+  "updated": "2026-12-05T09:59:39+05:30"
 }
