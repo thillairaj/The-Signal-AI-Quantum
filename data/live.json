@@ -24,8 +24,28 @@
       ],
       "what": "Researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models in recent months, the two companies said in a joint statement on Saturday. The weaknesses sit in the underlying mathematics and have always existed, the companies said. They reported the findings to the US government, which referred to the discoveries in its December 2 call to speed up migration to post-quantum cryptography. The companies said the findings do not affect the post-quantum standards set by NIST and do not pose an immediate threat to the public. They did not name the affected algorithms and are withholding technical details, restricting access to the findings and adding safeguards to stop their models being used to build attacks on widely used cryptography. Both companies are bringing forward their own migration to post-quantum cryptography to the first half of 2027.",
       "why": "The disclosure confirms what was behind the US government warning earlier in the week, and it shows AI models reaching a point where they can find flaws in the mathematics that secure online communications. The two labs moving their own systems to post-quantum cryptography years earlier than planned signals how seriously they take the risk that other advanced models could find the same weaknesses."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "Mixpanel",
+      "financial": false,
+      "headline": "Mixpanel discloses security incident affecting a subset of customers",
+      "id": "live-2026-12-06-01",
+      "published": "2026-12-06T02:00:00+05:30",
+      "sources": [
+        {
+          "label": "Mixpanel security update",
+          "url": "https://trust.mixpanel.com/updates"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+        }
+      ],
+      "what": "Analytics company Mixpanel said attackers gained unauthorized access to its systems through a vulnerability in third-party open-source software used by its web application. The incident began earlier in the week and affected a subset of customers. Mixpanel said it fixed the vulnerability, blocked the attackers, signed out all users, rotated internal credentials, revoked access for third-party apps connected through OAuth, and changed its export and query APIs to accept service accounts only. It has notified the customers it found were affected and warned them to watch for phishing messages asking for credentials or payment. Mixpanel has not said which software was vulnerable, how many customers were affected, or what data was accessed.",
+      "why": "Mixpanel is a widely used product analytics service, so a breach of its systems can put customer data and credentials at risk across many companies. The scale of the response, signing out every user and changing how its APIs accept credentials, shows the company treats the incident as serious. This is the second security incident at Mixpanel in just over a year, after a breach in November 2025."
     }
   ],
-  "next_update": "2026-12-06T04:00:00+05:30",
-  "updated": "2026-12-06T02:01:47+05:30"
+  "next_update": "2026-12-06T06:00:00+05:30",
+  "updated": "2026-12-06T04:03:57+05:30"
 }
