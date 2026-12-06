@@ -6241,6 +6241,193 @@
      "why": "Defence funding of this size flows directly into drone and air-defence technology, linking procurement decisions to the pace of military technology development."
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "category": "AI",
+     "company": "OpenAI and Anthropic",
+     "headline": "OpenAI and Anthropic say their models found weaknesses in internet cryptography",
+     "id": "brief-2026-12-06-01",
+     "source_date": "2026-12-05",
+     "sources": [
+      {
+       "label": "OpenAI",
+       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+      }
+     ],
+     "summary": "OpenAI and Anthropic have said that researchers testing unreleased models at each company separately found weaknesses in some of the cryptography that protects the internet. The two companies say the flaws sit in the underlying mathematics, have always existed, and do not affect NIST's post-quantum standards, nor pose an immediate threat to the public. Both companies say they reported the findings to the US government, are moving their own migration to post-quantum cryptography forward to the first half of 2027, and are not publishing their methods or discovery timelines.",
+     "why": "The disclosure links frontier AI research directly to the security of the cryptography the internet runs on, and it sets the timetable for post-quantum migration."
+    },
+    {
+     "category": "Quantum",
+     "company": "IonQ",
+     "headline": "IonQ wins UK ProQure contract to build a 256-qubit system",
+     "id": "brief-2026-12-06-02",
+     "source_date": "2026-12-05",
+     "sources": [
+      {
+       "label": "IonQ",
+       "url": "https://ionq.com/news/ionq-selected-for-uks-proqure-national-quantum-computing-programme-becomes-only-company-with-validation-from-multiple-uk-and-u-s-national-quantum-programs"
+      },
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/"
+      }
+     ],
+     "summary": "IonQ has been selected for a Phase 1 contract under the UK government's ProQure programme, worth £12.9 million over 24 months. The company will build OCTET, a 256-qubit full-stack quantum computer, at its Oxford site and deploy it at the National Quantum Computing Centre in Harwell. IonQ says the award makes it the only company selected for three DARPA quantum programmes in the US and the UK's ProQure programme.",
+     "why": "Government procurement programmes are becoming a proving ground for quantum hardware, and the contract puts a 256-qubit IonQ system in a national lab for researchers and businesses to use."
+    },
+    {
+     "category": "Quantum",
+     "company": "IBM",
+     "headline": "IBM Research cuts the cost of factoring structured integers on a quantum computer by over half",
+     "id": "brief-2026-12-06-03",
+     "source_date": "2026-12-05",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/ibm-research-cuts-logical-qubit-and-toffoli-gate-costs-by-over-50-for-structured-integer-factoring/"
+      },
+      {
+       "label": "arXiv",
+       "url": "https://arxiv.org/abs/2612.06046"
+      }
+     ],
+     "summary": "IBM Research has published a fault-tolerant quantum algorithm for factoring structured integers that cuts logical qubit and Toffoli gate counts by more than 50% compared with earlier Jacobi-symbol factoring designs. The work targets integers whose prime factors contain squared components, a class of problem behind some number-theoretic cryptosystems. For a 960-bit example, the team estimates a rigorous circuit using 1,927 logical qubits and a heuristic version using 958, with runtimes from under half an hour to about 17 hours depending on the error-correction code.",
+     "why": "Cheaper factoring circuits change the resource estimates defenders use when planning post-quantum migration."
+    },
+    {
+     "category": "Quantum",
+     "company": "Xanadu, Rolls-Royce and AMD",
+     "headline": "Xanadu, Rolls-Royce and AMD simulate a 40-qubit fluid dynamics problem on a supercomputer",
+     "id": "brief-2026-12-06-04",
+     "source_date": "2026-12-05",
+     "sources": [
+      {
+       "label": "Xanadu",
+       "url": "https://www.xanadu.ai/blog/xanadu-rolls-royce-and-amd-advance-quantum-capabilities-for-next-generation-aerospace-engineering-design"
+      },
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/xanadu-rolls-royce-and-amd-simulate-40-qubit-aerospace-fluid-dynamics-block-encoding-on-ornls-lux-supercomputer/"
+      }
+     ],
+     "summary": "Xanadu, working with Rolls-Royce and AMD, has run a 40-qubit quantum block-encoding simulation of a fluid dynamics matrix on Oak Ridge National Laboratory's Lux supercomputer, modelling airflow for aircraft engine design. The run used 64 AMD Instinct MI355X graphics processors across eight Lux nodes and took under 18 hours, up from a 20-qubit baseline run in March. The teams say compiler changes cut the estimated non-Clifford gate count by more than 200 times and reduced T-gate estimates by 450 to 570 times.",
+     "why": "The work tests fault-tolerant quantum methods for aircraft design on today's supercomputers, before the quantum hardware to run them exists."
+    },
+    {
+     "category": "Quantum",
+     "company": "S-Transistors",
+     "headline": "S-Transistors reports 99.86% yield on a pilot wafer of graphene superconducting transistors",
+     "id": "brief-2026-12-06-05",
+     "source_date": "2026-12-05",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
+      }
+     ],
+     "summary": "Cryogenic electronics developer S-Transistors has reported a 99.86% device yield across a 150-millimetre pilot-line wafer of graphene-based Josephson field-effect transistors, with 2,175 of 2,178 devices passing room-temperature probing. The transistors are built with CMOS-compatible processes and are designed to switch and route signals inside dilution refrigerators, where they could cut the cabling that limits how many qubits fit in one fridge. The company notes the yield figure comes from room-temperature electrical tests, not millikelvin superconducting tests, and will present the results on December 9 at a workshop in Finland.",
+     "why": "Wafer-scale yield is the manufacturing step that decides whether cryogenic control chips can be made in volume for larger quantum processors."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Ping Identity and Microsoft",
+     "headline": "CISA orders federal agencies to patch three actively exploited flaws in PingIDM and Azure",
+     "id": "brief-2026-12-06-06",
+     "source_date": "2026-12-05",
+     "sources": [
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+      },
+      {
+       "label": "CISA",
+       "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+     ],
+     "summary": "The US Cybersecurity and Infrastructure Security Agency has added three critical flaws to its Known Exploited Vulnerabilities catalogue, giving federal agencies until December 7 to patch them. Two flaws affect Ping Identity's PingIDM, both scored 9.3, and let an authenticated or lower-privileged user run scripts or gain control of the identity server. The third, scored 9.8, affects Microsoft's Azure API Management classic tier and lets an unauthenticated attacker perform administrative operations, including secrets management; Microsoft says the platform issue was fixed on November 19 and exposed credentials should still be rotated.",
+     "why": "Actively exploited identity and API flaws put the systems that guard access to other systems at risk, and federal agencies must patch by December 7."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "FBI",
+     "headline": "FBI warns hackers are using autonomous AI to attack government and critical infrastructure",
+     "id": "brief-2026-12-06-07",
+     "source_date": "2026-12-05",
+     "sources": [
+      {
+       "label": "FBI / IC3",
+       "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+      },
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+      }
+     ],
+     "summary": "The FBI has warned that hackers are using autonomous AI frameworks to attack government, law enforcement and critical infrastructure organisations, in campaigns running since at least October. The tools automate intrusion steps from reconnaissance to data theft, though human attackers still choose the targets. The warning centres on ARTEX, an open-source AI penetration-testing tool that attackers adopted within weeks of its July release and that was pulled from GitHub on October 8. CISA says it has responded to incidents involving these frameworks at federal agencies, state and local governments and critical infrastructure organisations.",
+     "why": "Attack software that plans and runs its own intrusion steps raises the speed and scale of attacks without needing new vulnerabilities."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Mixpanel",
+     "headline": "Mixpanel discloses a security breach affecting a subset of customers",
+     "id": "brief-2026-12-06-08",
+     "source_date": "2026-12-05",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+      },
+      {
+       "label": "Mixpanel Trust Center",
+       "url": "https://trust.mixpanel.com/updates"
+      }
+     ],
+     "summary": "Analytics platform Mixpanel has disclosed a security incident in which attackers exploited a vulnerability in third-party open-source software used by its web application to gain unauthorised access. The company says the incident began earlier in the week and affected a subset of customers, but has not said which software was exploited, how many customers were affected, or what data was exposed. Mixpanel has patched the flaw, blocked the attackers, signed out all users and rotated internal credentials, and has also disabled project API secret authentication on its export and query APIs, which now accept only service accounts, and revoked access for third-party applications connected through OAuth.",
+     "why": "A flaw in a supplier's code reached a widely used analytics platform, and the fix forces export and query API users off project secrets and onto service accounts."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Veeam and OpenEMR",
+     "headline": "Attackers exploit two Veeam console flaws and eight OpenEMR flaws",
+     "id": "brief-2026-12-06-09",
+     "source_date": "2026-12-05",
+     "sources": [
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+      }
+     ],
+     "summary": "Canada's cyber security centre has warned that two patched flaws in Veeam's Service Provider Console are being exploited in the wild, months after Veeam fixed them in August. The flaws, scored 9.0 and 9.5, allow arbitrary file writes leading to remote code execution and let an unauthenticated attacker impersonate a managed agent to obtain its credentials. Separately, attackers have been observed exploiting eight OpenEMR flaws over the past month, with more than 1,000 attacks recorded against VulnCheck honeypots since November 9, stealing database credentials and planting web shells.",
+     "why": "Patched flaws stay dangerous when systems go unpatched, and the OpenEMR attacks show how quickly public disclosure turns into mass exploitation."
+    },
+    {
+     "category": "Policy",
+     "company": "Government of the United Kingdom",
+     "headline": "UK commits £140 million to eleven firms building quantum computers",
+     "id": "brief-2026-12-06-10",
+     "source_date": "2026-12-05",
+     "sources": [
+      {
+       "label": "GOV.UK",
+       "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation"
+      },
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/"
+      }
+     ],
+     "summary": "The UK government has announced £140 million in funding for eleven UK-based companies to develop and test next-generation quantum computers under the first phase of its ProQure programme. The programme will set up testbeds to independently evaluate prototypes, including light-based and silicon-based systems and a project connecting to the UK's supercomputing network. The funding covers contracts of up to £14 million each, and the government says the results will inform a public procurement of large-scale quantum computers after 2030, backed by a budget of up to £1 billion.",
+     "why": "Public money is now paying for independent testing of quantum hardware, which decides which designs move from research labs into national infrastructure."
+    }
+   ]
   }
  ]
 }

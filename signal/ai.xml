@@ -4,8 +4,17 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 01:35:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:42:39 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI and Anthropic say their models found weaknesses in internet cryptography</title>
+      <link>https://signal.luzovi.com/brief/2026-12-06/01/</link>
+      <guid isPermaLink="false">brief-2026-12-06-01</guid>
+      <pubDate>Sun, 06 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>OpenAI and Anthropic have said that researchers testing unreleased models at each company separately found weaknesses in some of the cryptography that protects the internet. The two companies say the flaws sit in the underlying mathematics, have always existed, and do not affect NIST's post-quantum standards, nor pose an immediate threat to the public. Both companies say they reported the findings to the US government, are moving their own migration to post-quantum cryptography forward to the first half of 2027, and are not publishing their methods or discovery timelines. Why it matters for tech: The disclosure links frontier AI research directly to the security of the cryptography the internet runs on, and it sets the timetable for post-quantum migration.</description>
+      <content:encoded><![CDATA[<p>OpenAI and Anthropic have said that researchers testing unreleased models at each company separately found weaknesses in some of the cryptography that protects the internet. The two companies say the flaws sit in the underlying mathematics, have always existed, and do not affect NIST's post-quantum standards, nor pose an immediate threat to the public. Both companies say they reported the findings to the US government, are moving their own migration to post-quantum cryptography forward to the first half of 2027, and are not publishing their methods or discovery timelines.</p><p><strong>Why it matters for tech:</strong> The disclosure links frontier AI research directly to the security of the cryptography the internet runs on, and it sets the timetable for post-quantum migration.</p><p>Source: </p><ul><li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography">OpenAI</a></li><li><a href="https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Alibaba releases Qwen4-35B-A3B as the first open-weight Qwen4 model</title>
       <link>https://signal.luzovi.com/brief/2026-12-05/01/</link>
