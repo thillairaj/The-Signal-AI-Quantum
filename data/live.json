@@ -1,28 +1,6 @@
 {
-  "updated": "2026-12-06T15:59:27+05:30",
-  "next_update": "2026-12-06T16:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "category": "Cybersecurity",
-      "company": "Greece",
-      "financial": false,
-      "headline": "Greece takes tax portal offline after cyberattack on government systems",
-      "id": "live-2026-12-05-05",
-      "published": "2026-12-05T18:00:00+05:30",
-      "sources": [
-        {
-          "label": "Arab News (AFP)",
-          "url": "https://www.arabnews.com/world/greece-takes-down-tax-site-after-cyberattack-3015357"
-        },
-        {
-          "label": "Security Affairs",
-          "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html"
-        }
-      ],
-      "what": "Greece took its myAADE tax portal offline for nearly three hours on Saturday afternoon while responding to a cyberattack on the government's core digital systems. The General Secretariat for Information Systems and Digital Governance, which hosts systems for ministries and other public bodies, said on Friday that it had found a cyberattack in systems under its responsibility, without saying which systems were hit. The portal, which residents use to manage tax payments, was described as temporarily unavailable for infrastructure upgrade work. The ministry said on Friday that it was still working out how far the attack went, and there is no sign so far that personal data was exposed. The intrusion was detected on Thursday or Friday, but the attackers are reported to have entered the systems several days earlier.",
-      "why": "The attack reached the central systems that host services for Greek ministries and public bodies, and it forced a national tax service offline while investigators established what was reached. It is the latest in a run of attacks on government institutions in several countries, after Canada and Britain reported similar incidents in recent days."
-    },
     {
       "category": "Cybersecurity",
       "company": "OpenAI and Anthropic",
@@ -86,6 +64,28 @@
       ],
       "what": "Analytics company Mixpanel said attackers gained unauthorized access to its systems through a vulnerability in third-party open-source software used by its web application. The incident began earlier in the week and affected a subset of customers. Mixpanel said it fixed the vulnerability, blocked the attackers, signed out all users, rotated internal credentials, revoked access for third-party apps connected through OAuth, and changed its export and query APIs to accept service accounts only. It has notified the customers it found were affected and warned them to watch for phishing messages asking for credentials or payment. Mixpanel has not said which software was vulnerable, how many customers were affected, or what data was accessed.",
       "why": "Mixpanel is a widely used product analytics service, so a breach of its systems can put customer data and credentials at risk across many companies. The scale of the response, signing out every user and changing how its APIs accept credentials, shows the company treats the incident as serious. This is the second security incident at Mixpanel in just over a year, after a breach in November 2025."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "Transnet",
+      "financial": false,
+      "headline": "Transnet declares force majeure at container terminals after cyber incident",
+      "id": "live-2026-12-06-03",
+      "published": "2026-12-06T12:00:00+05:30",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/africa/south-africas-transnet-declares-force-majeure-after-cybersecurity-incident-2026-12-06/"
+        },
+        {
+          "label": "SA Trucker",
+          "url": "https://satrucker.co.za/transnet-force-majeure-navis-system-disruption/"
+        }
+      ],
+      "what": "Transnet Port Terminals, the state-owned operator of South Africa's container ports, declared force majeure on Sunday after a cyber incident forced it to take one of its terminal operating systems offline. The company detected malicious software in the system on Friday and quarantined the affected servers. The disruption affected operations at its five container terminals across the country, while the Durban Gateway Terminal, which runs its own separate system, was not affected. Transnet said its early detection prevented any compromise of company data, and its cyber teams have started the recovery process with business continuity measures in effect. No date has been given for restoring the system.",
+      "why": "Transnet's terminals handle almost all of South Africa's containerised sea freight, so taking the operating system offline disrupts imports, exports and mineral shipments across the country. It is the second major cyber incident at Transnet in five years, after a ransomware attack in July 2021 that also forced the ports operator to declare force majeure."
     }
-  ]
+  ],
+  "next_update": "2026-12-06T18:00:00+05:30",
+  "updated": "2026-12-06T18:00:54+05:30"
 }
