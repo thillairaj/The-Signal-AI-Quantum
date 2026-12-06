@@ -1,30 +1,8 @@
 {
+  "updated": "2026-12-06T22:02:20+05:30",
+  "next_update": "2026-12-06T22:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "category": "Cybersecurity",
-      "company": "OpenAI and Anthropic",
-      "financial": false,
-      "headline": "OpenAI and Anthropic say their AI models found weaknesses in internet cryptography",
-      "id": "live-2026-12-05-04",
-      "published": "2026-12-05T22:00:00+05:30",
-      "sources": [
-        {
-          "label": "Anthropic joint statement",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/"
-        },
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-        }
-      ],
-      "what": "Researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models in recent months, the two companies said in a joint statement on Saturday. The weaknesses sit in the underlying mathematics and have always existed, the companies said. They reported the findings to the US government, which referred to the discoveries in its December 2 call to speed up migration to post-quantum cryptography. The companies said the findings do not affect the post-quantum standards set by NIST and do not pose an immediate threat to the public. They did not name the affected algorithms and are withholding technical details, restricting access to the findings and adding safeguards to stop their models being used to build attacks on widely used cryptography. Both companies are bringing forward their own migration to post-quantum cryptography to the first half of 2027.",
-      "why": "The disclosure confirms what was behind the US government warning earlier in the week, and it shows AI models reaching a point where they can find flaws in the mathematics that secure online communications. The two labs moving their own systems to post-quantum cryptography years earlier than planned signals how seriously they take the risk that other advanced models could find the same weaknesses."
-    },
     {
       "category": "Cybersecurity",
       "company": "LG Energy Solution",
@@ -85,7 +63,5 @@
       "what": "Transnet Port Terminals, the state-owned operator of South Africa's container ports, declared force majeure on Sunday after a cyber incident forced it to take one of its terminal operating systems offline. The company detected malicious software in the system on Friday and quarantined the affected servers. The disruption affected operations at its five container terminals across the country, while the Durban Gateway Terminal, which runs its own separate system, was not affected. Transnet said its early detection prevented any compromise of company data, and its cyber teams have started the recovery process with business continuity measures in effect. No date has been given for restoring the system.",
       "why": "Transnet's terminals handle almost all of South Africa's containerised sea freight, so taking the operating system offline disrupts imports, exports and mineral shipments across the country. It is the second major cyber incident at Transnet in five years, after a ransomware attack in July 2021 that also forced the ports operator to declare force majeure."
     }
-  ],
-  "next_update": "2026-12-06T20:00:00+05:30",
-  "updated": "2026-12-06T19:58:22+05:30"
+  ]
 }
