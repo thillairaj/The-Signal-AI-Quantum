@@ -59,7 +59,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../#podcast">All episodes</a>
 </footer>
-<script src="../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "1d45972fd78e0fa0", title: "Nvidia freezes AI server shipments, the FCA draws lines around agent money, and Copilot Vision goes free", line: "Daily AI Intelligence \u00b7 Episode 58 \u00b7 28 Nov 2026 \u00b7 4:29", series: "Daily AI Intelligence", summary: "Nvidia halts AI server shipments to four Southeast Asian countries under new US export rules; Anthropic ships MCP Tasks and Elicitation generally available; Google moves Workspace agents onto its MCP rails; the UK FCA sets expectations for AI agents that move money; Microsoft mak", ep: "Episode 58 \u00b7 28 Nov 2026", full: "Daily AI Intelligence \u2014 Episode 58: Nvidia freezes AI server shipments, the FCA draws lines around agent money, and Copilot Vision goes free" };
@@ -69,7 +69,7 @@
   window.__epUrl = url;
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series }, E.id + ".png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + ".png") };
   window.__epSpec = spec;
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();

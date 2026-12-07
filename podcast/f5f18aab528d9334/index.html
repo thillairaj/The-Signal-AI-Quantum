@@ -59,7 +59,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../#podcast">All episodes</a>
 </footer>
-<script src="../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "f5f18aab528d9334", title: "Huang admits chips are being smuggled, Gemini 4 Live arrives, and the NSA pushes post-quantum now", line: "Daily AI Intelligence \u00b7 Episode 64 \u00b7 4 Dec 2026 \u00b7 4:15", series: "Daily AI Intelligence", summary: "Luna and Bhavesh on Jensen Huang's Senate testimony, Gemini 4 Live, Dots on the cheaper GPT-6.2 Sol, Muse Charm in stores, Copilot connectors gaining write access, and the NSA's post-quantum push.", ep: "Episode 64 \u00b7 4 Dec 2026", full: "Daily AI Intelligence \u2014 Episode 64 (Fri Dec 4, 2026): Huang admits chips are being smuggled, Gemini 4 Live arrives, and the NSA pushes post-quantum now" };
@@ -69,7 +69,7 @@
   window.__epUrl = url;
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series }, E.id + ".png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + ".png") };
   window.__epSpec = spec;
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();

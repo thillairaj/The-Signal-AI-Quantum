@@ -59,7 +59,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../#podcast">All episodes</a>
 </footer>
-<script src="../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "44526fd1e434fd12", title: "AWS re:Invent bets on governed agents, Muse Charm goes on sale, and the EU AI Act deadline lands", line: "Daily AI Intelligence \u00b7 Episode 62 \u00b7 2 Dec 2026 \u00b7 4:16", series: "Daily AI Intelligence", summary: "Luna and Bhavesh cover AWS re:Invent's agent-governance push, Claude on Apple Watch and in customer data centres, Muse Charm on sale, and the EU AI Act deadline.", ep: "Episode 62 \u00b7 2 Dec 2026", full: "Daily AI Intelligence \u2014 Episode 62 (Wed Dec 2, 2026): AWS re:Invent bets on governed agents, Muse Charm goes on sale, and the EU AI Act deadline lands" };
@@ -69,7 +69,7 @@
   window.__epUrl = url;
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series }, E.id + ".png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + ".png") };
   window.__epSpec = spec;
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();

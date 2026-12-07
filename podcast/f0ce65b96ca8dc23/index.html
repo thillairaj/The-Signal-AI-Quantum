@@ -59,7 +59,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../#podcast">All episodes</a>
 </footer>
-<script src="../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "f0ce65b96ca8dc23", title: "From Lakes to Lakehouse: Delta Lake Explained", line: "Technology Learnings \u00b7 Data Engineering & Analytics \u00b7 Episode 9 \u00b7 16 Oct 2026 \u00b7 8:13", series: "Technology Learnings", summary: "Data Engineering & Analytics track: Why the lakehouse emerged and how Delta Lake adds warehouse-grade reliability to cheap lake storage. AI Generated", ep: "Episode 9 \u00b7 16 Oct 2026", full: "Tech Learning: Data Engineering & Analytics \u2014 Ep 9: From Lakes to Lakehouse: Delta Lake Explained" };
@@ -69,7 +69,7 @@
   window.__epUrl = url;
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series }, E.id + ".png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + ".png") };
   window.__epSpec = spec;
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();

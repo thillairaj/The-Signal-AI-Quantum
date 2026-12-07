@@ -59,7 +59,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../#podcast">All episodes</a>
 </footer>
-<script src="../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "3c4d89b193b0ceec", title: "QuTech's Majorana qubit, DeepMind's AI-designed quantum programs, Diraq's CHIPS award", line: "Quantum Intelligence \u00b7 Episode 7 \u00b7 30 Nov 2026 \u00b7 5:36", series: "Quantum Intelligence", summary: "QuTech drives a Majorana qubit through its first controlled swings; Google DeepMind's Gemini 4 agents design Lean-verified quantum programs; Diraq finalises its CHIPS award.", ep: "Episode 7 \u00b7 30 Nov 2026", full: "Quantum Intelligence \u2014 Episode 7 (Mon Nov 30, 2026): QuTech's Majorana qubit, DeepMind's AI-designed quantum programs, Diraq's CHIPS award" };
@@ -69,7 +69,7 @@
   window.__epUrl = url;
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series }, E.id + ".png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + ".png") };
   window.__epSpec = spec;
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();

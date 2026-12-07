@@ -59,7 +59,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../#podcast">All episodes</a>
 </footer>
-<script src="../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "b32cfc4582fb9bcf", title: "Anthropic denies Claude sabotage claims, OpenAI countersues Apple, and Blackwell chips surface in Shanghai", line: "Daily AI Intelligence \u00b7 Episode 59 \u00b7 29 Nov 2026 \u00b7 4:15", series: "Daily AI Intelligence", summary: "Anthropic denies Claude is trained to sabotage work; OpenAI countersues Apple; Google's DeepCrossAttention; Grok Bots as company employees; Muse Spaces and Cyber Week agent traffic; Copilot Workspaces; Nvidia Blackwell hardware found in a Shanghai data centre.", ep: "Episode 59 \u00b7 29 Nov 2026", full: "Daily AI Intelligence \u2014 Episode 59 (Sun Nov 29, 2026): Anthropic denies Claude sabotage claims, OpenAI countersues Apple, and Blackwell chips surface in Shanghai" };
@@ -69,7 +69,7 @@
   window.__epUrl = url;
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series }, E.id + ".png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + ".png") };
   window.__epSpec = spec;
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();

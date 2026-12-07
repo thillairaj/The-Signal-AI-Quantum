@@ -59,7 +59,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../#podcast">All episodes</a>
 </footer>
-<script src="../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "9f2af089d6464f2a", title: "Quantinuum's five errors per million, the post-quantum deadline, Xanadu's DARPA extension", line: "Quantum Intelligence \u00b7 Episode 2 \u00b7 26 Oct 2026 \u00b7 5:27", series: "Quantum Intelligence", summary: "Quantinuum's Helios sets a logical fidelity record, US federal agencies hit the post-quantum migration planning deadline, Xanadu gains more DARPA funding, and the logical qubit explained in plain language. AI Generated", ep: "Episode 2 \u00b7 26 Oct 2026", full: "Quantum Intelligence \u2014 Episode 2 (Mon Oct 26, 2026): Quantinuum's five errors per million, the post-quantum deadline, Xanadu's DARPA extension" };
@@ -69,7 +69,7 @@
   window.__epUrl = url;
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series }, E.id + ".png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + ".png") };
   window.__epSpec = spec;
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();

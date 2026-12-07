@@ -59,7 +59,7 @@
   <span>The Signal · Podcasts</span>
   <a href="../../#podcast">All episodes</a>
 </footer>
-<script src="../../assets/signal-share.js?v=20261127b"></script>
+<script src="../../assets/signal-share.js?v=20261207b"></script>
 <script>
 (function () {
   var E = { id: "650643f7a5e35749", title: "Real Scenario: The Public S3 Bucket", line: "Technology Learnings \u00b7 Cybersecurity & SOC \u00b7 Episode 18 \u00b7 2 Nov 2026 \u00b7 7:22", series: "Technology Learnings", summary: "Cybersecurity & SOC track: a public storage bucket is found, contained, and fixed before the damage spreads. AI Generated", ep: "Episode 18 \u00b7 2 Nov 2026", full: "Tech Learning: Cybersecurity & SOC \u2014 Ep 18: Real Scenario: The Public S3 Bucket" };
@@ -69,7 +69,7 @@
   window.__epUrl = url;
   var spec = { title: E.title, line: E.line, link: url, caption: caption,
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series }, E.id + ".png") };
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: SignalShare.episodeBody(E.summary, E.full), source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + ".png") };
   window.__epSpec = spec;
   document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
 })();
