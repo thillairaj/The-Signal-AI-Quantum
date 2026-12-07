@@ -96,8 +96,76 @@
       ],
       "what": "Anthropic reported elevated errors on requests to multiple Claude models starting at about 12:46 IST on Monday, marking claude.ai, the Claude API, Claude Code and Claude Cowork as in major outage. The company identified the cause within about half an hour and said most models had recovered, then confirmed the issue resolved at about 13:51 IST. The disruption lasted about 53 minutes.",
       "why": "Claude is one of the most widely used AI assistants, and the outage hit its website, developer API and coding tools at the same time, interrupting work for users and for applications built on the API. The company has not said what caused the errors."
+    },
+    {
+      "category": "Industry",
+      "company": "WHI Holdings",
+      "financial": true,
+      "headline": "WHI Holdings delays $652 million Tokyo listing after data leak at subsidiary",
+      "id": "live-2026-12-07-07",
+      "published": "2026-12-07T14:00:00+05:30",
+      "sources": [
+        {
+          "label": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/cyberattacks-cause-lg-energy-shutdown-derail-japans-biggest-ipo/article71786409.ece/amp/"
+        }
+      ],
+      "what": "WHI Holdings, a Japanese human resources software company backed by Bain Capital and Singapore's GIC, said it has postponed its planned $652 million initial public offering to deal with a data leak. The company had planned to set its final share price on 7 December and list on the Tokyo Stock Exchange on 15 December. WHI previously disclosed that a breach at a subsidiary exposed employee information, including salaries and performance reviews, at 10 corporate clients. The company said it delayed the listing to prioritise measures to address the leak.",
+      "why": "The listing was set to be Japan's largest initial public offering of the year, so the delay shows a data breach reaching a company's financing plans. It also puts the focus on how much a supplier's security incident can affect the clients whose employee data was exposed."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "TeamViewer",
+      "financial": false,
+      "headline": "TeamViewer patches maximum severity flaw that allowed remote code execution",
+      "id": "live-2026-12-07-08",
+      "published": "2026-12-07T16:00:00+05:30",
+      "sources": [
+        {
+          "label": "TeamViewer security bulletin",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1011/"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+        }
+      ],
+      "what": "TeamViewer released security updates on Monday for a critical chain of flaws that could let an attacker run code on affected devices over a network without signing in or any action by the user. The main flaw, tracked as CVE-2026-125690, carries the maximum severity score of 10.0. It affects TeamViewer Remote, TeamViewer Tensor and TeamViewer ONE. TeamViewer said it has no evidence the flaw was exploited, and it is withholding technical details to give customers time to update. As a precaution, the company added server-side protection so devices running an affected version only accept connections from partners that have connected to them before.",
+      "why": "TeamViewer is used widely for remote access and support, so a flaw that needs no sign-in and no user action puts a large number of devices at risk until they are updated. The server-side restriction limits new connections to unpatched devices, but updating remains the fix."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "DoorDash",
+      "financial": false,
+      "headline": "DoorDash breach exposes addresses of more than 273 million customers",
+      "id": "live-2026-12-07-09",
+      "published": "2026-12-07T20:00:00+05:30",
+      "sources": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+        }
+      ],
+      "what": "A cyberattack and data theft at DoorDash affected more than 273 million customers, according to breach notification service Have I Been Pwned, which obtained a copy of the stolen data from a breach in November. The leaked data includes customer names, email addresses, phone numbers and the drop-off addresses used for deliveries. DoorDash said hackers used AI tools to gain access to information about its users, exploiting a vulnerability it did not identify. The company said it shut down the unauthorised access, patched the affected systems and notified affected users. It said it had no information about who was behind the attack or their motive.",
+      "why": "The data includes where customers live or work, which makes it useful for scams and impersonation. At more than 273 million people affected, it is one of the largest customer data breaches reported this year, and DoorDash said AI tools were used both in the attack and in its own search for vulnerabilities."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "Munich Re",
+      "financial": false,
+      "headline": "Munich Re restores services step by step after cyberattack",
+      "id": "live-2026-12-07-10",
+      "published": "2026-12-07T22:00:00+05:30",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/munich-re-bringing-services-online-after-cyberattack-2026-12-07/"
+        }
+      ],
+      "what": "Munich Re, one of the world's largest reinsurers, said on Monday it is bringing services back online in a controlled restart after detecting cyberattacks last week. The company took internet-facing systems offline as a result and is now restoring them step by step, with some services still unavailable. Munich Re said the work will take considerable time given its complexity, and that it is investigating and in touch with the authorities. It did not say what the attacks involved or how much data was affected.",
+      "why": "Munich Re sits at the centre of the global insurance market, so an attack that takes its systems offline disrupts the reinsurer's own operations and the insurers that rely on it. The incident is one of several cyberattacks reported in the same week across finance, manufacturing and logistics."
     }
   ],
-  "next_update": "2026-12-08T02:00:00+05:30",
-  "updated": "2026-12-08T00:00:18+05:30"
+  "next_update": "2026-12-08T04:00:00+05:30",
+  "updated": "2026-12-08T01:59:04+05:30"
 }
