@@ -3,22 +3,6 @@
   "items": [
     {
       "category": "Cybersecurity",
-      "company": "Principal Financial Group",
-      "financial": false,
-      "headline": "Principal Financial takes all systems offline after security incident",
-      "id": "live-2026-12-07-02",
-      "published": "2026-12-07T00:00:00+05:30",
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
-        }
-      ],
-      "what": "Principal Financial Group, a US retirement, insurance and investment firm serving about 83 million customers, took all of its systems offline late on 2 December after detecting suspicious activity in its technology environment. The shutdown closed its website, online customer portals, mobile app and call centres for several days. On Sunday the company confirmed the outage was a security incident, saying it had contained the suspicious activity and that its investigation had found no impact to customer data or accounts so far. It has not said what type of attack it was, how its systems were reached, or whether any data was taken, and teams are still bringing systems back online.",
-      "why": "Principal manages retirement savings and insurance for about 83 million people worldwide, so a shutdown of every customer channel for days is a large disruption even with no confirmed data loss. The case also shows a major financial firm choosing a full shutdown as its first response, and disclosing the security cause only after several days of describing the problem as an outage."
-    },
-    {
-      "category": "Cybersecurity",
       "company": "Liberty Mutual",
       "financial": false,
       "headline": "Liberty Mutual investigates customer data breach after extortion group emails policyholders",
@@ -92,8 +76,28 @@
       ],
       "what": "LG CNS, the information technology services arm of LG Group, said it detected signs of a suspected intrusion in the cloud PC systems it runs for some LG affiliates and blocked the affected systems. Employee access to the cloud PCs was suspended while the company investigated. LG CNS reported the incident to the Korea Internet and Security Agency and other authorities, and said no leak of personal or customer information has been confirmed. Systems at LG CNS and some affiliates have since been restored. The incident followed a cyberattack on LG Energy Solution early on Sunday that halted production at its plants worldwide, and other LG affiliates including LG Electronics and LG Display shut their intranets for emergency security checks. A link between the two incidents has not been established.",
       "why": "LG CNS runs the internal networks for LG Group, so a suspected intrusion in its systems prompted precautions across several of the group's largest companies. The incident adds to a weekend of security disruption across LG affiliates, with LG Energy Solution production still halted and no restart date given."
+    },
+    {
+      "category": "AI",
+      "company": "Anthropic",
+      "financial": false,
+      "headline": "Claude services hit by elevated errors across web, API and coding tools",
+      "id": "live-2026-12-07-06",
+      "published": "2026-12-07T12:00:00+05:30",
+      "sources": [
+        {
+          "label": "Anthropic status page",
+          "url": "https://status.anthropic.com/"
+        },
+        {
+          "label": "Anthropic incident page",
+          "url": "https://stspg.io/cqvbn61lxbwh"
+        }
+      ],
+      "what": "Anthropic reported elevated errors on requests to multiple Claude models starting at about 12:46 IST on Monday, marking claude.ai, the Claude API, Claude Code and Claude Cowork as in major outage. The company identified the cause within about half an hour and said most models had recovered, then confirmed the issue resolved at about 13:51 IST. The disruption lasted about 53 minutes.",
+      "why": "Claude is one of the most widely used AI assistants, and the outage hit its website, developer API and coding tools at the same time, interrupting work for users and for applications built on the API. The company has not said what caused the errors."
     }
   ],
-  "next_update": "2026-12-08T00:00:00+05:30",
-  "updated": "2026-12-07T21:58:30+05:30"
+  "next_update": "2026-12-08T02:00:00+05:30",
+  "updated": "2026-12-08T00:00:18+05:30"
 }
