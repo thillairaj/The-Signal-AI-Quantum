@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "2026-12-07-quantum-clock-ticking",
+      "title": "Why Did Eight Tech Giants Just Agree the Quantum Clock Is Ticking?",
+      "subtitle": "AI found a theoretical crack in the new encryption, Washington answered within a day, and the hardware keeps closing the gap.",
+      "date": "2026-12-07",
+      "kind": "Deep Dive",
+      "card": "research/cards/edition-23.webp",
+      "body": "research/articles/2026-12-07-quantum-clock-ticking.html",
+      "sources": [
+        {
+          "label": "Reuters: Anthropic, others support US post-quantum encryption guidance (Dec 3, 2026)",
+          "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/"
+        },
+        {
+          "label": "Al Jazeera: Tech giants urge shift to post-quantum encryption after US government warning (Dec 3, 2026)",
+          "url": "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning"
+        },
+        {
+          "label": "Quantinuum: First fault-tolerant quantum computation enabled by real-time GPU decoding (Dec 2, 2026)",
+          "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding"
+        },
+        {
+          "label": "Brown et al.: Real-time decoding of quantum kirigami for fast computation with a high-rate code (arXiv:2612.02257, Dec 1, 2026)",
+          "url": "https://arxiv.org/abs/2612.02257"
+        },
+        {
+          "label": "CASRAI: Anthropic lattice cryptography and NIST PQC safety (Nov 30, 2026)",
+          "url": "https://casrai.org/news/anthropic-post-quantum-lattice-cryptography-research-nist-standards-2026"
+        },
+        {
+          "label": "Smithsonian: Anthropic says its AI found a theoretical way to crack certain advanced encryption systems (Dec 3, 2026)",
+          "url": "https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/"
+        },
+        {
+          "label": "The Code W: Quantum Computing Watch, December 4, 2026 (IBM Nighthawk, PQC migration)",
+          "url": "https://www.thecodew.com/2026/12/quantum-computing-watch-december-3.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-ai-agent-security",
       "title": "How Do You Secure an AI Agent That Can Act?",
       "subtitle": "F5 is paying about $700 million because permission is not intent.",
@@ -647,5 +686,5 @@
       "title": "Where Does Value Accrue in the AI Stack?"
     }
   ],
-  "generated_at": "2026-12-04T04:18:18.131475+00:00"
+  "generated_at": "2026-12-07T04:17:36.135165+00:00"
 }

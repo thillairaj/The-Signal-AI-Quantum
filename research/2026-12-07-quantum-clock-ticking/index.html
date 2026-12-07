@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" class="sgp sgp-article">
+<head>
+<meta charset="UTF-8">
+<script src="../../assets/signal-theme.js?v=20261126t"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Did Eight Tech Giants Just Agree the Quantum Clock Is Ticking? · The Signal</title>
+<meta name="description" content="AI found a theoretical crack in the new encryption, Washington answered within a day, and the hardware keeps closing the gap.">
+<link rel="canonical" href="https://signal.luzovi.com/research/2026-12-07-quantum-clock-ticking/">
+<link rel="alternate" type="application/rss+xml" title="The Signal: Articles" href="https://signal.luzovi.com/articles.xml">
+<link rel="stylesheet" href="../../assets/signal-follow.css?v=20261126g">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal">
+<meta property="og:title" content="Why Did Eight Tech Giants Just Agree the Quantum Clock Is Ticking?">
+<meta property="og:description" content="AI found a theoretical crack in the new encryption, Washington answered within a day, and the hardware keeps closing the gap.">
+<meta property="og:url" content="https://signal.luzovi.com/research/2026-12-07-quantum-clock-ticking/">
+<meta property="og:image" content="https://signal.luzovi.com/research/cards/edition-23.png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.ap-weekly{max-width:1060px;margin:18px auto 0;padding:0 20px;font:600 13px var(--font-body)}
+.ap-weekly a{color:var(--muted);text-decoration:none}
+.ap-weekly a:hover{color:var(--ink)}
+.ap-wrap{max-width:1060px;margin:0 auto;padding:28px 20px 8px}
+.ap-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.ap-brand{font-family:var(--font-display);font-weight:800;font-size:26px;color:var(--ink);text-decoration:none}
+.ap-brand em{color:#B8860B;font-style:italic}
+.ap-back{font:600 13px var(--font-body);color:var(--muted);text-decoration:none}
+.ap-back:hover{color:var(--ink)}
+.ap-foot{max-width:1060px;margin:34px auto 0;padding:18px 20px 30px;border-top:1px solid var(--border);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ap-foot a{color:var(--muted)}
+</style>
+<link rel="stylesheet" href="../../assets/signal-shell.css?v=20261126k">
+<link rel="stylesheet" href="../../assets/signal-pages.css">
+<link rel="stylesheet" href="../../assets/signal-brand.css?v=20261125">
+<meta name="sg-stage" content="2">
+<link rel="stylesheet" href="../../assets/signal-themes.css?v=20261126t">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#3F7D20">
+
+<meta name="signal-build" content="2026-11-07.footer1">
+<link rel="stylesheet" href="../../assets/signal-footer.css?v=2026-11-07.footer1">
+</head>
+<body>
+<div class="ap-wrap">
+  <h1 class="research-title">Why Did Eight Tech Giants Just Agree the <span class="sg-t sg-t-quantum">Quantum Clock Is Ticking</span>?</h1>
+  <p class="research-sub">AI found a theoretical crack in the new encryption, Washington answered within a day, and the hardware keeps closing the gap.</p>
+  <p class="research-date">7 Dec 2026 · By The Signal</p>
+  <div class="research-share" id="artShare"></div>
+  <div class="research-layout">
+    <div class="research-main">
+      <div class="research-body"><p>In three days, the quantum threat stopped being a date on a calendar and became a coordination event. On November 30, Anthropic published four papers in which an internal research Claude model had found a theoretical quantum algorithm against the lattice mathematics behind the new post-quantum encryption standards. On December 2, the NSA, the Cybersecurity and Infrastructure Security Agency and the White House cyber office urged organisations to accelerate migration to those standards. Hours later, eight technology companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, said the same thing. The same day, Quantinuum reported a fault-tolerant quantum computation steered in real time by a graphics processor. Four events, one message: the migration is now, and the clock is real.</p>
+
+<h3>The attack that started the week</h3>
+
+<p>Anthropic's papers are the strangest part of the story, because the attack they describe does not work. The centrepiece, a 283-page monograph, presents a quasi-polynomial quantum algorithm for certain structured lattice problems, including versions of Module Learning With Errors, the problem beneath ML-KEM and ML-DSA, NIST's lattice standards from August 2024. The algorithm wins asymptotically: it beats known methods only on inputs far larger than any deployed key. Anthropic says plainly that the results "do not have practical, real-world consequences for today's security systems". The independent Cryptography Incident Review Group, 21 cryptographers, put a number on it: the attack would need at least 2 to the power of 1,000 quantum operations on the smallest deployed parameter sets, a scale it calls galactic. Nothing deployed is at risk.</p>
+
+<p>So why did it move governments? Because of what Anthropic conceded alongside the reassurance: the results "lower our long-term confidence in structured lattices, on which both schemes rely". An AI model found, in weeks, a result human researchers had not found in years, and it targets the destination of the migration, not the cryptography being left behind. The review group expects the attack to be improved, and still advises continuing the migration, because the alternative, RSA and elliptic curves, is worse. Nothing was broken. What changed is the confidence interval around the replacement.</p>
+
+<h3>Why Washington moved the same week</h3>
+
+<p>The US government did not wait for the debate to settle. Its December 2 statement says the newest AI models can now solve hard, previously unsolved problems in mathematics, and that US labs have disclosed discoveries affecting some cryptography in use. The NSA's advisory the same day was blunter: national security systems must accelerate migration immediately. The deadlines were already on the books. The NSA's CNSA 2.0 requires new national security system purchases to meet post-quantum requirements from 2027, with legacy systems phased out by 2030, and Executive Order 14412 sets December 31, 2030 for federal agencies to move high-value assets to post-quantum key establishment. The December statements did not create the deadline. They removed the excuse for treating it as distant.</p>
+
+<h3>Why eight rivals signed one sentence</h3>
+
+<p>The companies' statement is two sentences long. "We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet." Eight rivals agreed on one paragraph, and the agreement is the news. Cloudflare's chief executive, Matthew Prince, said the companies had been "briefed on something". Google has set 2029 as its completion deadline. Cloudflare reported in April 2026 that more than 65 percent of human-generated traffic on its network already used post-quantum encryption. Microsoft moved its own target forward from 2033 to 2029 in June 2026. The joint statement turns those individual deadlines into a shared one.</p>
+
+<h3>The hardware side of the clock</h3>
+
+<p>The same day brought a reminder of why the deadline exists. Quantinuum reported what it calls the industry's first universal, fault-tolerant logical computation guided by real-time GPU decoding, on its 98-qubit Helios processor, connected through NVIDIA NVQLink to a Grace Hopper chip. Seven times, the machine paused and waited for the GPU decoder to say whether to apply a correction. The decoder answered in a median 1.17 milliseconds per request, and the framework cut the effective logical error rate from 10.79 percent to 0.719 percent per operation layer, about a 15-fold improvement. Quantinuum's target is Apollo, a fully fault-tolerant machine planned for 2029. IBM's Nighthawk r3, announced November 11, aims at a 1,040-qubit system in 2027. None of this breaks encryption. All of it shortens the distance to the machines the migration is meant to defend against.</p>
+
+<h3>What the clock actually measures</h3>
+
+<p>The wrong way to read this week is as a countdown to a quantum computer breaking RSA. The right way is as a countdown to a finished migration. Large organisations take years to inventory their cryptography and replace libraries, and the data being harvested now will still be valuable when a capable machine arrives. That is the harvest now, decrypt later problem, and it is why the deadlines sit in 2029 and 2030. The week's events also correct a common assumption: that the threat arrives as a single breakthrough. Instead it arrives as a stack of small ones. Each is small. Together they move the date on which waiting becomes the riskier choice. The eight companies did not agree that encryption is broken. They agreed that the migration can no longer be scheduled as if it were optional, and that the work starts now.</p>
+</div>
+      <p class="sgp-note">Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</p><h3 class="research-sources-h">Sources</h3><ul class="research-sources"><li><a href="https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/" target="_blank" rel="noopener">Reuters: Anthropic, others support US post-quantum encryption guidance (Dec 3, 2026)</a></li><li><a href="https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning" target="_blank" rel="noopener">Al Jazeera: Tech giants urge shift to post-quantum encryption after US government warning (Dec 3, 2026)</a></li><li><a href="https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding" target="_blank" rel="noopener">Quantinuum: First fault-tolerant quantum computation enabled by real-time GPU decoding (Dec 2, 2026)</a></li><li><a href="https://arxiv.org/abs/2612.02257" target="_blank" rel="noopener">Brown et al.: Real-time decoding of quantum kirigami for fast computation with a high-rate code (arXiv:2612.02257, Dec 1, 2026)</a></li><li><a href="https://casrai.org/news/anthropic-post-quantum-lattice-cryptography-research-nist-standards-2026" target="_blank" rel="noopener">CASRAI: Anthropic lattice cryptography and NIST PQC safety (Nov 30, 2026)</a></li><li><a href="https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/" target="_blank" rel="noopener">Smithsonian: Anthropic says its AI found a theoretical way to crack certain advanced encryption systems (Dec 3, 2026)</a></li><li><a href="https://www.thecodew.com/2026/12/quantum-computing-watch-december-3.html" target="_blank" rel="noopener">The Code W: Quantum Computing Watch, December 4, 2026 (IBM Nighthawk, PQC migration)</a></li></ul>
+    </div>
+    <aside class="research-rail">
+      <img src="../../research/cards/edition-23.webp" alt="Why Did Eight Tech Giants Just Agree the Quantum Clock Is Ticking? cover" style="width:100%;border-radius:12px">
+    </aside>
+  </div>
+</div>
+
+<section class="sg-fsec" id="follow-feeds" aria-labelledby="fsArticle">
+  <div class="sg-fsec-hd"><span class="sg-fsec-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.8" fill="currentColor" stroke="none"/></svg></span><h2 id="fsArticle">Follow in a news reader</h2></div>
+  <p class="sg-fsec-how">Tap to copy, then paste it into your reader app. For example: Feedly or Inoreader (web, iPhone, Android), NetNewsWire (iPhone), Feeder (Android), or any news-reader app.</p>
+  <div class="sg-frow1">
+    <button type="button" class="sg-fchip" data-url="https://signal.luzovi.com/articles.xml" aria-label="Copy the All articles feed link"><span class="sg-fdot" style="--dot:var(--sg-ink)"></span><span class="sg-fname"><span class="l">All articles</span><span class="s">All articles</span></span><span class="sg-fcp"><svg class="cy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span></button>
+  </div>
+</section>
+<footer class="ap-foot">
+  <span>The Signal · Research Notes</span>
+  
+</footer>
+<script src="../../assets/signal-share.js?v=20261127b"></script>
+<script>
+(function () {
+  var A = { id: "2026-12-07-quantum-clock-ticking", title: "Why Did Eight Tech Giants Just Agree the Quantum Clock Is Ticking?", subtitle: "AI found a theoretical crack in the new encryption, Washington answered within a day, and the hardware keeps closing the gap." };
+  var url = SignalShare.BASE + "/research/" + A.id + "/";
+  var caption = SignalShare.articleCaption(A.title, A.subtitle, url);
+  window.__articleCaption = caption;
+  window.__articleUrl = url;
+  var spec = { title: A.title, line: A.subtitle, link: url, caption: caption,
+    tags: "#TheSignal " + SignalShare.topicHashtag(A.title + " " + A.subtitle),
+    image: SignalShare.cardImage({ type: "Article \u00b7 Research Notes", tech: "quantum", heading: A.title, body: A.subtitle, source: "Research Notes" }, A.id + ".png") };
+  window.__articleSpec = spec;
+  document.getElementById("artShare").appendChild(SignalShare.shareButton(spec));
+})();
+</script>
+<script src="../../assets/signal-listen.js?v=20261201b"></script>
+<script src="../../assets/signal-follow.js?v=20261126g"></script>
+<script src="../../assets/signal-shell.js?v=20261126k" defer></script>
+<footer class="signal-footer">
+  <div class="sf-follow"><span class="sf-label">Follow along</span><span class="sf-links"><a class="sf-link" href="https://www.linkedin.com/company/luzovi/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Luzovi</a><a class="sf-link" href="https://www.linkedin.com/in/thillairaj" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Thillai Raj</a><a class="sf-link" href="https://www.linkedin.com/showcase/qu-bits/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>QuBits · Quantum &amp; AI</a><a class="sf-link" href="https://www.linkedin.com/showcase/agentic-ai-architect/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Agentic AI Architect</a></span></div>
+  <p class="sf-copy">© 2026 The Signal</p>
+  <p class="sf-tag">Learn it. Then share it.</p>
+</footer>
+<script src="../../assets/version-check.js?v=2026-11-07.footer1"></script>
+</body>
+</html>
