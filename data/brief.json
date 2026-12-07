@@ -6428,6 +6428,173 @@
      "why": "Public money is now paying for independent testing of quantum hardware, which decides which designs move from research labs into national infrastructure."
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "id": "brief-2026-12-07-01",
+     "category": "AI",
+     "company": "Apple",
+     "headline": "Apple is reported to be planning an App Store for AI agents",
+     "summary": "Apple is racing to turn Siri into a fully agentic AI chatbot that works with third-party services. Bloomberg's Mark Gurman reports the company may go further than giving those extensions their own section of the App Store and build a dedicated store for AI agents. The report describes the idea as a possibility rather than an announced product.",
+     "why": "A store for agents would give Apple a distribution channel for third-party AI tools inside Siri, and a new gatekeeper role over how agents reach iPhone users.",
+     "source_date": "2026-12-06",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-07-02",
+     "category": "Quantum",
+     "company": "Creotech Quantum",
+     "headline": "Creotech Quantum signs an 11 million zloty contract for a hybrid quantum-safe communications system",
+     "summary": "Creotech Quantum has signed a 24-month research and development contract worth about PLN 11 million ($2.67 million), including more than PLN 6 million in public funding, with the Polish Agency for Enterprise Development. The company will build a hybrid secure communications system that combines quantum key distribution with post-quantum cryptography for critical infrastructure, telecoms, defence, public administration and financial institutions. The system is designed to carry quantum, synchronisation and classical data over a single fibre link, and will be tested in the lab and in field conditions.",
+     "why": "The contract puts quantum key distribution and post-quantum cryptography into one deployable system for the networks that carry a country's most sensitive traffic.",
+     "source_date": "2026-12-06",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-07-03",
+     "category": "Cloud & DevOps",
+     "company": "Salesforce",
+     "headline": "Salesforce Service Cloud disruption traced to its IA6 data centre",
+     "summary": "Salesforce's Service Cloud Voice, Core Service and Search were disrupted on 26 instances on 6 December, in an incident Salesforce rated major. The company traced the fault to name lookup servers in its IA6 data centre and restored service after about four hours, from 14:17 to 18:15 UTC. Its engineers power-cycled a firewall to restore outbound connectivity.",
+     "why": "A fault in one data centre's name lookup servers took down core CRM functions across 26 instances, showing how much of a cloud service can hinge on one shared component.",
+     "source_date": "2026-12-06",
+     "sources": [
+      {
+       "label": "Salesforce Status",
+       "url": "https://status.salesforce.com/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-07-04",
+     "category": "Cybersecurity",
+     "company": "Transnet",
+     "headline": "Transnet declares force majeure at container terminals after cyber incident",
+     "summary": "Transnet Port Terminals, the state-owned operator of South Africa's container ports, declared force majeure after a cyber incident forced it to take one of its terminal operating systems offline. The company detected malicious software in the system on Friday and quarantined the affected servers. Operations at its five container terminals were affected, while the Durban Gateway Terminal, which runs its own separate system, was not. Transnet said early detection prevented any compromise of company data, and its cyber teams have started recovery with business continuity measures in effect.",
+     "why": "Transnet's terminals handle almost all of South Africa's containerised sea freight, so the shutdown disrupts imports, exports and mineral shipments across the country.",
+     "source_date": "2026-12-06",
+     "sources": [
+      {
+       "label": "Reuters",
+       "url": "https://www.reuters.com/world/africa/south-africas-transnet-declares-force-majeure-after-cybersecurity-incident-2026-12-06/"
+      },
+      {
+       "label": "SA Trucker",
+       "url": "https://satrucker.co.za/transnet-force-majeure-navis-system-disruption/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-07-05",
+     "category": "Cybersecurity",
+     "company": "LG Energy Solution",
+     "headline": "LG Energy Solution shuts down global IT systems after cyberattack",
+     "summary": "LG Energy Solution shut down its IT systems in Korea and overseas after confirming an external cyberattack. The battery maker cut power to its systems across its global operations as a precaution and reported the incident to the Korea Internet and Security Agency and other authorities. Industry sources described the attack as suspected ransomware, but the company has not confirmed the attack type, the extent of the damage, or whether any data was taken. It is investigating whether the attack is linked to a separate breach of its employee account system on 27 November.",
+     "why": "LG Energy Solution supplies batteries to car makers around the world, so a shutdown of its global IT systems can slow orders, production planning and deliveries.",
+     "source_date": "2026-12-06",
+     "sources": [
+      {
+       "label": "The Korea Herald",
+       "url": "https://www.koreaherald.com/article/10960562"
+      },
+      {
+       "label": "MoneyToday",
+       "url": "https://www.mt.co.kr/en/industry/2026/12/06/2026120618362352341"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-07-06",
+     "category": "Cybersecurity",
+     "company": "Principal Financial Group",
+     "headline": "Principal Financial takes all systems offline after security incident",
+     "summary": "Principal Financial Group, a US retirement, insurance and investment firm serving about 83 million customers, took all of its systems offline late on 2 December after detecting suspicious activity in its technology environment. The shutdown closed its website, online customer portals, mobile app and call centres for several days. On Sunday the company confirmed the outage was a security incident, saying it had contained the suspicious activity and that its investigation had found no impact to customer data or accounts so far. It has not said what type of attack it was, how its systems were reached, or whether any data was taken, and teams are still bringing systems back online.",
+     "why": "Principal manages retirement savings and insurance for about 83 million people, so a shutdown of every customer channel for days is a large disruption even with no confirmed data loss.",
+     "source_date": "2026-12-06",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-07-07",
+     "category": "Cybersecurity",
+     "company": "Liberty Mutual",
+     "headline": "Liberty Mutual investigates customer data breach after extortion group emails policyholders",
+     "summary": "An extortion group calling itself Redwire emailed Liberty Mutual customers saying it had taken their insurance records and photographs of their homes and published the material. The group claims the material covers about 165,000 insurance records and about 257,000 home photos, around 47 gigabytes in total. Liberty Mutual confirmed it is investigating an incident at a third-party vendor used for photo submissions in the homeowners claims flow of its mobile app, and said it has suspended the vendor's access. The company has not confirmed how many customers are affected or how much data was taken, and says its own systems were not disrupted.",
+     "why": "A leak of homeowners claim records and photographs of customers' homes puts policyholders' addresses and property details in criminal hands, and the breach came through a third-party supplier rather than the insurer's own systems.",
+     "source_date": "2026-12-06",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-07-08",
+     "category": "Cybersecurity",
+     "company": "Monash IVF",
+     "headline": "Monash IVF discloses breach exposing patient health and fertility data",
+     "summary": "Monash IVF Group, one of Australia's largest fertility providers, said hackers breached its network and stole health and fertility treatment information about some patients. The company found the incident between 1 and 2 December, when an attacker exploited a website vulnerability and used social engineering to get into its systems. The stolen data includes names, contact details, dates of birth, government IDs, Medicare numbers and bank account details for some patients, and the company has not yet determined how many people are affected. Monash IVF has notified the Office of the Australian Information Commissioner and the Australian Cyber Security Centre, and says clinics, labs and hospitals are operating normally, with no impact on stored embryos, eggs or sperm.",
+     "why": "Fertility records combine medical, identity and financial data, so a breach of this kind exposes patients to fraud as well as to the disclosure of deeply personal health information.",
+     "source_date": "2026-12-06",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-07-09",
+     "category": "Industry",
+     "company": "planqc",
+     "headline": "planqc closes first stage of Series B to industrialise neutral-atom quantum computers",
+     "summary": "Munich-based planqc has announced the first stage of its Series B financing, co-led by the Scaleup Europe Fund managed by EQT, Artal Group and Firgun Ventures. Financial terms were not disclosed, and the round is due to close in the first half of 2027. The company says the money will fund serial manufacturing facilities and expansion into North America and Asia, as it moves from development to industrial production of its neutral-atom quantum computers.",
+     "why": "The round backs a European quantum hardware maker at the point where it shifts from building prototypes to manufacturing systems at scale.",
+     "source_date": "2026-12-06",
+     "sources": [
+      {
+       "label": "planqc",
+       "url": "https://planqc.eu/news/planqc-attracts-top-international-investors-to-industrialise-quantum-computing"
+      },
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/planqc-announces-first-stage-of-series-b-financing-co-led-by-scaleup-europe-fund-artal-group-and-firgun-ventures/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-07-10",
+     "category": "Policy",
+     "company": "Nvidia",
+     "headline": "US lawmakers question export oversight after Nvidia chip diversion reports",
+     "summary": "Republican and Democratic US lawmakers said on Sunday that Congress needs to examine Nvidia's China-related business and Commerce Secretary Howard Lutnick's oversight of chip exports. Senator John Kennedy said Lutnick 'has some explaining to do' about how the chips reached China, and that Congress may move export-control oversight to the Treasury or State Department if his answers fall short. Lutnick faces questioning at a Senate Banking Committee hearing on 17 December, and Attorney General Todd Blanche said the Justice Department is examining whether Nvidia is complying with US law, adding that investigators so far have no evidence of wrongdoing. The Commerce Department did not immediately respond to a request for comment.",
+     "why": "The dispute decides who controls the flow of advanced AI chips to China, and whether export rules are tightened, moved to another department, or left as they are.",
+     "source_date": "2026-12-06",
+     "sources": [
+      {
+       "label": "Reuters",
+       "url": "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
