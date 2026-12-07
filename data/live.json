@@ -1,1 +1,99 @@
-{"delay_hours":2,"items":[{"category":"Cybersecurity","company":"Transnet","financial":false,"headline":"Transnet declares force majeure at container terminals after cyber incident","id":"live-2026-12-06-03","published":"2026-12-06T12:00:00+05:30","sources":[{"label":"Reuters","url":"https://www.reuters.com/world/africa/south-africas-transnet-declares-force-majeure-after-cybersecurity-incident-2026-12-06/"},{"label":"SA Trucker","url":"https://satrucker.co.za/transnet-force-majeure-navis-system-disruption/"}],"what":"Transnet Port Terminals, the state-owned operator of South Africa's container ports, declared force majeure on Sunday after a cyber incident forced it to take one of its terminal operating systems offline. The company detected malicious software in the system on Friday and quarantined the affected servers. The disruption affected operations at its five container terminals across the country, while the Durban Gateway Terminal, which runs its own separate system, was not affected. Transnet said its early detection prevented any compromise of company data, and its cyber teams have started the recovery process with business continuity measures in effect. No date has been given for restoring the system.","why":"Transnet's terminals handle almost all of South Africa's containerised sea freight, so taking the operating system offline disrupts imports, exports and mineral shipments across the country. It is the second major cyber incident at Transnet in five years, after a ransomware attack in July 2021 that also forced the ports operator to declare force majeure."},{"category":"Cybersecurity","company":"LG Energy Solution","financial":false,"headline":"LG Energy Solution shuts down global IT systems after cyberattack","id":"live-2026-12-06-04","published":"2026-12-06T16:00:00+05:30","sources":[{"label":"The Korea Herald","url":"https://www.koreaherald.com/article/10960562"},{"label":"MoneyToday","url":"https://www.mt.co.kr/en/industry/2026/12/06/2026120618362352341"}],"what":"LG Energy Solution, a South Korean battery maker, shut down its IT systems in Korea and overseas on Sunday after confirming an external cyberattack. The company cut power to its systems across its global operations as a precaution and reported the incident to the Korea Internet and Security Agency and other authorities. Industry sources described the attack as suspected ransomware, but the company has not confirmed the attack type, the extent of the damage, or whether any data was taken. It is investigating whether the attack is linked to a separate breach of its employee account system on 27 November.","why":"LG Energy Solution supplies batteries to car makers around the world, so a shutdown of its global IT systems can slow orders, production planning and deliveries. The incident is also the second security event at the company in about ten days, after employee email addresses were exposed in the November breach."},{"category":"Cybersecurity","company":"Principal Financial Group","financial":false,"headline":"Principal Financial takes all systems offline after security incident","id":"live-2026-12-07-02","published":"2026-12-07T00:00:00+05:30","sources":[{"label":"BleepingComputer","url":"https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"}],"what":"Principal Financial Group, a US retirement, insurance and investment firm serving about 83 million customers, took all of its systems offline late on 2 December after detecting suspicious activity in its technology environment. The shutdown closed its website, online customer portals, mobile app and call centres for several days. On Sunday the company confirmed the outage was a security incident, saying it had contained the suspicious activity and that its investigation had found no impact to customer data or accounts so far. It has not said what type of attack it was, how its systems were reached, or whether any data was taken, and teams are still bringing systems back online.","why":"Principal manages retirement savings and insurance for about 83 million people worldwide, so a shutdown of every customer channel for days is a large disruption even with no confirmed data loss. The case also shows a major financial firm choosing a full shutdown as its first response, and disclosing the security cause only after several days of describing the problem as an outage."},{"category":"Cybersecurity","company":"Liberty Mutual","financial":false,"headline":"Liberty Mutual investigates customer data breach after extortion group emails policyholders","id":"live-2026-12-07-01","published":"2026-12-07T02:00:00+05:30","sources":[{"label":"BleepingComputer","url":"https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"}],"what":"An extortion group calling itself Redwire emailed Liberty Mutual customers saying it had taken their insurance records and photographs of their homes and published the material. The group claims the material covers about 165,000 insurance records and about 257,000 home photos, around 47 gigabytes in total. Liberty Mutual confirmed it is investigating an incident at a third party vendor used for photo submissions in the homeowners claims flow of its mobile app, and said it has suspended the vendor's access. The company has not confirmed how many customers are affected or how much data was taken, and says its own systems were not disrupted.","why":"Liberty Mutual is one of the largest property and casualty insurers in the United States, so a leak of homeowners claim records and photos of customers' homes touches a large customer base. The case also shows extortion groups contacting customers directly and reaching an insurer through a third party supplier rather than the insurer's own systems."}],"next_update":"2026-12-07T08:00:00+05:30","updated":"2026-12-07T06:00:00+05:30"}
+{
+  "updated": "2026-12-07T08:01:10+05:30",
+  "next_update": "2026-12-07T10:00:00+05:30",
+  "delay_hours": 2,
+  "items": [
+    {
+      "category": "Cybersecurity",
+      "company": "Transnet",
+      "financial": false,
+      "headline": "Transnet declares force majeure at container terminals after cyber incident",
+      "id": "live-2026-12-06-03",
+      "published": "2026-12-06T12:00:00+05:30",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/africa/south-africas-transnet-declares-force-majeure-after-cybersecurity-incident-2026-12-06/"
+        },
+        {
+          "label": "SA Trucker",
+          "url": "https://satrucker.co.za/transnet-force-majeure-navis-system-disruption/"
+        }
+      ],
+      "what": "Transnet Port Terminals, the state-owned operator of South Africa's container ports, declared force majeure on Sunday after a cyber incident forced it to take one of its terminal operating systems offline. The company detected malicious software in the system on Friday and quarantined the affected servers. The disruption affected operations at its five container terminals across the country, while the Durban Gateway Terminal, which runs its own separate system, was not affected. Transnet said its early detection prevented any compromise of company data, and its cyber teams have started the recovery process with business continuity measures in effect. No date has been given for restoring the system.",
+      "why": "Transnet's terminals handle almost all of South Africa's containerised sea freight, so taking the operating system offline disrupts imports, exports and mineral shipments across the country. It is the second major cyber incident at Transnet in five years, after a ransomware attack in July 2021 that also forced the ports operator to declare force majeure."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "LG Energy Solution",
+      "financial": false,
+      "headline": "LG Energy Solution shuts down global IT systems after cyberattack",
+      "id": "live-2026-12-06-04",
+      "published": "2026-12-06T16:00:00+05:30",
+      "sources": [
+        {
+          "label": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10960562"
+        },
+        {
+          "label": "MoneyToday",
+          "url": "https://www.mt.co.kr/en/industry/2026/12/06/2026120618362352341"
+        }
+      ],
+      "what": "LG Energy Solution, a South Korean battery maker, shut down its IT systems in Korea and overseas on Sunday after confirming an external cyberattack. The company cut power to its systems across its global operations as a precaution and reported the incident to the Korea Internet and Security Agency and other authorities. Industry sources described the attack as suspected ransomware, but the company has not confirmed the attack type, the extent of the damage, or whether any data was taken. It is investigating whether the attack is linked to a separate breach of its employee account system on 27 November.",
+      "why": "LG Energy Solution supplies batteries to car makers around the world, so a shutdown of its global IT systems can slow orders, production planning and deliveries. The incident is also the second security event at the company in about ten days, after employee email addresses were exposed in the November breach."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "Principal Financial Group",
+      "financial": false,
+      "headline": "Principal Financial takes all systems offline after security incident",
+      "id": "live-2026-12-07-02",
+      "published": "2026-12-07T00:00:00+05:30",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/"
+        }
+      ],
+      "what": "Principal Financial Group, a US retirement, insurance and investment firm serving about 83 million customers, took all of its systems offline late on 2 December after detecting suspicious activity in its technology environment. The shutdown closed its website, online customer portals, mobile app and call centres for several days. On Sunday the company confirmed the outage was a security incident, saying it had contained the suspicious activity and that its investigation had found no impact to customer data or accounts so far. It has not said what type of attack it was, how its systems were reached, or whether any data was taken, and teams are still bringing systems back online.",
+      "why": "Principal manages retirement savings and insurance for about 83 million people worldwide, so a shutdown of every customer channel for days is a large disruption even with no confirmed data loss. The case also shows a major financial firm choosing a full shutdown as its first response, and disclosing the security cause only after several days of describing the problem as an outage."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "Liberty Mutual",
+      "financial": false,
+      "headline": "Liberty Mutual investigates customer data breach after extortion group emails policyholders",
+      "id": "live-2026-12-07-01",
+      "published": "2026-12-07T02:00:00+05:30",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+        }
+      ],
+      "what": "An extortion group calling itself Redwire emailed Liberty Mutual customers saying it had taken their insurance records and photographs of their homes and published the material. The group claims the material covers about 165,000 insurance records and about 257,000 home photos, around 47 gigabytes in total. Liberty Mutual confirmed it is investigating an incident at a third party vendor used for photo submissions in the homeowners claims flow of its mobile app, and said it has suspended the vendor's access. The company has not confirmed how many customers are affected or how much data was taken, and says its own systems were not disrupted.",
+      "why": "Liberty Mutual is one of the largest property and casualty insurers in the United States, so a leak of homeowners claim records and photos of customers' homes touches a large customer base. The case also shows extortion groups contacting customers directly and reaching an insurer through a third party supplier rather than the insurer's own systems."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "Woolworths",
+      "financial": false,
+      "headline": "Woolworths customer data listed for sale after breach, sample published online",
+      "id": "live-2026-12-07-03",
+      "published": "2026-12-07T06:00:00+05:30",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/australias-woolworths-says-customer-data-sample-published-online-after-cyber-2026-12-07/"
+        },
+        {
+          "label": "RNZ (ABC News)",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/3065950/hackers-advertise-personal-data-of-10-point-3-million-woolworths-customers-on-dark-web"
+        }
+      ],
+      "what": "Woolworths, Australia's largest grocer, said on Monday that a sample of data said to come from its breached customer database had been published online. A seller using the name KrimCo listed the data for sale on a cybercrime forum early on Monday, asking between 100,000 and 200,000 US dollars for the full set and claiming it covers 10.3 million records that hold both an email address and a phone number. Woolworths disclosed the breach on Friday, saying attackers reached a database holding about 14 million customer records, including names, dates of birth, addresses, email addresses, phone numbers and loyalty card numbers. The company said the published sample has not yet been verified as genuine, and that card and banking details, passwords and transaction records were not in the database. Woolworths had not said how many records were taken, and it did not know about the listing until the ABC contacted it.",
+      "why": "The listing turns a breach Woolworths disclosed on Friday into live exposure, with customer contact details now offered for sale to anyone who wants them for scams. The data covers about a third of Australia's population, and the low asking price makes wide distribution likely. Woolworths has warned customers to watch for scam messages using the exposed details."
+    }
+  ]
+}
