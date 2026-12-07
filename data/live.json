@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T08:01:10+05:30",
-  "next_update": "2026-12-07T10:00:00+05:30",
+  "updated": "2026-12-07T09:58:41+05:30",
+  "next_update": "2026-12-07T12:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -94,6 +94,46 @@
       ],
       "what": "Woolworths, Australia's largest grocer, said on Monday that a sample of data said to come from its breached customer database had been published online. A seller using the name KrimCo listed the data for sale on a cybercrime forum early on Monday, asking between 100,000 and 200,000 US dollars for the full set and claiming it covers 10.3 million records that hold both an email address and a phone number. Woolworths disclosed the breach on Friday, saying attackers reached a database holding about 14 million customer records, including names, dates of birth, addresses, email addresses, phone numbers and loyalty card numbers. The company said the published sample has not yet been verified as genuine, and that card and banking details, passwords and transaction records were not in the database. Woolworths had not said how many records were taken, and it did not know about the listing until the ABC contacted it.",
       "why": "The listing turns a breach Woolworths disclosed on Friday into live exposure, with customer contact details now offered for sale to anyone who wants them for scams. The data covers about a third of Australia's population, and the low asking price makes wide distribution likely. Woolworths has warned customers to watch for scam messages using the exposed details."
+    },
+    {
+      "category": "Industry",
+      "company": "Standard Chartered",
+      "financial": false,
+      "headline": "Standard Chartered restores mobile banking after outage lasting more than a day",
+      "id": "live-2026-12-07-04",
+      "published": "2026-12-07T08:00:00+05:30",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/standard-chartered-temporarily-suspends-digital-banking-services-some-markets-2026-12-06/"
+        },
+        {
+          "label": "Moneycontrol",
+          "url": "https://www.moneycontrol.com/news/business/banks/stanchart-restores-mobile-banking-services-after-major-outage-14097356.html"
+        }
+      ],
+      "what": "Standard Chartered said its mobile banking services are running normally again after an outage that lasted more than 24 hours in some markets. The bank suspended internet and mobile banking in a number of markets over the weekend while it added new security measures, and began restoring services gradually. The disruption affected customers in markets including Singapore, Hong Kong, India, the United Arab Emirates, Bahrain, China, Kenya, Nigeria, Ghana, Botswana and Zambia. Broader online banking services in Hong Kong, India and Singapore were still disrupted when the mobile services came back. The bank did not explain what the security measures were or why they required the suspension.",
+      "why": "Standard Chartered is a major international bank, and the outage cut off digital banking for customers across Asia, Africa and the Middle East for more than a day. The bank said the suspension was a precaution tied to new security controls, and the episode shows how security work at large banks can itself interrupt customer services."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "LG CNS",
+      "financial": false,
+      "headline": "LG CNS blocks cloud PC systems after signs of suspected intrusion",
+      "id": "live-2026-12-07-05",
+      "published": "2026-12-07T08:00:00+05:30",
+      "sources": [
+        {
+          "label": "The Korea Herald Business",
+          "url": "https://biz.heraldcorp.com/article/10961306"
+        },
+        {
+          "label": "Maeil Business Newspaper",
+          "url": "https://www.mk.co.kr/en/it/12227688"
+        }
+      ],
+      "what": "LG CNS, the information technology services arm of LG Group, said it detected signs of a suspected intrusion in the cloud PC systems it runs for some LG affiliates and blocked the affected systems. Employee access to the cloud PCs was suspended while the company investigated. LG CNS reported the incident to the Korea Internet and Security Agency and other authorities, and said no leak of personal or customer information has been confirmed. Systems at LG CNS and some affiliates have since been restored. The incident followed a cyberattack on LG Energy Solution early on Sunday that halted production at its plants worldwide, and other LG affiliates including LG Electronics and LG Display shut their intranets for emergency security checks. A link between the two incidents has not been established.",
+      "why": "LG CNS runs the internal networks for LG Group, so a suspected intrusion in its systems prompted precautions across several of the group's largest companies. The incident adds to a weekend of security disruption across LG affiliates, with LG Energy Solution production still halted and no restart date given."
     }
   ]
 }
