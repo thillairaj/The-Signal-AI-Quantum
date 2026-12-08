@@ -2,26 +2,6 @@
   "delay_hours": 2,
   "items": [
     {
-      "category": "Cybersecurity",
-      "company": "Woolworths",
-      "financial": false,
-      "headline": "Woolworths customer data listed for sale after breach, sample published online",
-      "id": "live-2026-12-07-03",
-      "published": "2026-12-07T06:00:00+05:30",
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/australias-woolworths-says-customer-data-sample-published-online-after-cyber-2026-12-07/"
-        },
-        {
-          "label": "RNZ (ABC News)",
-          "url": "https://www.rnz.co.nz/news/crime-and-justice/3065950/hackers-advertise-personal-data-of-10-point-3-million-woolworths-customers-on-dark-web"
-        }
-      ],
-      "what": "Woolworths, Australia's largest grocer, said on Monday that a sample of data said to come from its breached customer database had been published online. A seller using the name KrimCo listed the data for sale on a cybercrime forum early on Monday, asking between 100,000 and 200,000 US dollars for the full set and claiming it covers 10.3 million records that hold both an email address and a phone number. Woolworths disclosed the breach on Friday, saying attackers reached a database holding about 14 million customer records, including names, dates of birth, addresses, email addresses, phone numbers and loyalty card numbers. The company said the published sample has not yet been verified as genuine, and that card and banking details, passwords and transaction records were not in the database. Woolworths had not said how many records were taken, and it did not know about the listing until the ABC contacted it.",
-      "why": "The listing turns a breach Woolworths disclosed on Friday into live exposure, with customer contact details now offered for sale to anyone who wants them for scams. The data covers about a third of Australia's population, and the low asking price makes wide distribution likely. Woolworths has warned customers to watch for scam messages using the exposed details."
-    },
-    {
       "category": "Industry",
       "company": "Standard Chartered",
       "financial": false,
@@ -148,8 +128,84 @@
       ],
       "what": "Munich Re, one of the world's largest reinsurers, said on Monday it is bringing services back online in a controlled restart after detecting cyberattacks last week. The company took internet-facing systems offline as a result and is now restoring them step by step, with some services still unavailable. Munich Re said the work will take considerable time given its complexity, and that it is investigating and in touch with the authorities. It did not say what the attacks involved or how much data was affected.",
       "why": "Munich Re sits at the centre of the global insurance market, so an attack that takes its systems offline disrupts the reinsurer's own operations and the insurers that rely on it. The incident is one of several cyberattacks reported in the same week across finance, manufacturing and logistics."
+    },
+    {
+      "category": "AI",
+      "company": "Nvidia",
+      "financial": false,
+      "headline": "Nvidia, Microsoft and OpenAI form group to make AI agents share data",
+      "id": "live-2026-12-07-11",
+      "published": "2026-12-07T22:00:00+05:30",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/"
+        },
+        {
+          "label": "PYMNTS",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/"
+        }
+      ],
+      "what": "Nvidia, Microsoft and OpenAI, together with productivity company Notion, are forming a consortium to let artificial intelligence agents from different makers exchange data and context with each other. The group will expand support for new and existing standards, including MCP and AGENTS.md, so a user can move the information that powers an agent from one system to another instead of starting over. The companies published an open letter inviting other firms to join, and said software makers can also improve compatibility through an application programming interface without joining. The letter says some data, such as conversation history and personalisation, can reasonably stay private inside one agent or platform.",
+      "why": "Agents from different companies currently keep their data separate, so work done in one system does not carry over to another. A shared approach to moving context between agents would make the tools easier to adopt and manage, and the involvement of the three largest AI companies gives the effort weight across the industry."
+    },
+    {
+      "category": "Cloud & DevOps",
+      "company": "GitHub",
+      "financial": false,
+      "headline": "GitHub Actions hit by disruption that also slowed Pages",
+      "id": "live-2026-12-08-01",
+      "published": "2026-12-08T00:00:00+05:30",
+      "sources": [
+        {
+          "label": "GitHub Status",
+          "url": "https://www.githubstatus.com/incidents/53t083fsgv4t"
+        }
+      ],
+      "what": "GitHub reported a disruption to GitHub Actions on Monday that caused failures or delays when queueing and running workflows, and degraded performance for GitHub Pages. The company opened the incident at 19:29 UTC and rated its impact critical, then applied mitigations and said services had returned to normal operation within about half an hour, with delays possible while a backlog of queued work cleared. The incident was resolved after about 40 minutes. GitHub said a detailed account of the cause would follow.",
+      "why": "GitHub Actions runs the build, test and deployment pipelines for millions of repositories, so even a short disruption stalls releases and checks across the software industry. Pages hosting was affected at the same time, which widened the impact to published sites."
+    },
+    {
+      "category": "Policy",
+      "company": "California",
+      "financial": false,
+      "headline": "California proposes putting state auditors inside major AI labs",
+      "id": "live-2026-12-08-02",
+      "published": "2026-12-08T04:00:00+05:30",
+      "sources": [
+        {
+          "label": "The Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23"
+        },
+        {
+          "label": "Engadget",
+          "url": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/"
+        }
+      ],
+      "what": "California lawmakers introduced a bill on Monday that would place state assigned auditors inside the largest AI developers, including OpenAI and Anthropic, to review safety practices around their most advanced models on a regular basis. The Assure Act would require assessments and reports at least every 90 days and before major releases, and would give state officials emergency power to suspend the training, use or release of a model that poses a potential risk. The bill is sponsored by California Attorney General Rob Bonta and was introduced by Assemblywoman Rebecca Bauer-Kahan. It builds on the state's earlier AI transparency law, SB 53, which took effect in January. The bill is only a proposal and must pass the legislature and win the governor's signature before it takes effect.",
+      "why": "California is home to the largest AI developers, and the bill would move the state from asking companies to report on safety to watching their work from inside. If passed, it would be the most direct state oversight of frontier AI development in the United States."
+    },
+    {
+      "category": "Cybersecurity",
+      "company": "AARP",
+      "financial": false,
+      "headline": "AARP takes some systems offline to strengthen safeguards as AI changes",
+      "id": "live-2026-12-08-03",
+      "published": "2026-12-08T06:00:00+05:30",
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+        },
+        {
+          "label": "AARP",
+          "url": "https://www.aarp.org/about-aarp/site-disruption/"
+        }
+      ],
+      "what": "AARP has taken some of its online systems offline as a precaution while it strengthens its security safeguards, disrupting access to member accounts and services. The organization said it was adapting to rapid changes in artificial intelligence. Access to member accounts, AARP Rewards, online membership renewals and registration for some events has been affected, and AARP has not given a timeline for restoring full service. Memberships remain active and accumulated rewards points will not be lost, AARP said. The organization also warned members to be cautious of scammers impersonating AARP during the disruption and said it would never ask for passwords, Social Security numbers or payments to restore access. AARP has not said what specific security concerns prompted the shutdown or whether it is responding to a cyberattack.",
+      "why": "AARP serves nearly 38 million members, most of them aged 50 and older, a group scammers frequently target. A shutdown of member services at that scale, with no restoration date, leaves millions unable to reach their benefits and creates an opening for impersonation scams."
     }
   ],
-  "next_update": "2026-12-08T08:00:00+05:30",
-  "updated": "2026-12-08T05:57:37+05:30"
+  "next_update": "2026-12-08T10:00:00+05:30",
+  "updated": "2026-12-08T07:59:19+05:30"
 }
