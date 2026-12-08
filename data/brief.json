@@ -6595,6 +6595,207 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "id": "brief-2026-12-08-01",
+     "category": "AI",
+     "company": "Meta",
+     "headline": "Meta brings its Muse AI agent to the European Union",
+     "summary": "Meta's personal AI agent Muse is available in the EU from 7 December, for users aged 18 and over, on iOS, Android and muse.ai, with Meta AI glasses to follow. Powered by Muse Spark, it can plan and carry out tasks across connected apps and websites, and asks for user approval before important actions such as sending an email or making a purchase. Muse launches in the EU with global connectors alongside local partner brands and retailers.",
+     "why": "The launch brings Meta's agent to EU users, widening the contest for personal AI assistants in Europe.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "Meta Newsroom",
+       "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-08-02",
+     "category": "AI",
+     "company": "Cognition",
+     "headline": "Cognition launches Devin Red Teaming, an AI service that attacks a company's own systems",
+     "summary": "Cognition has launched Devin Red Teaming, a managed service that sends swarms of autonomous coding agents to test a customer's live systems the way an attacker would, using models including Anthropic's Claude Mythos and Cognition's own SWE-2.1 Cyber, overseen by human researchers. The agents probe internet-facing applications and internal networks, record evidence for each finding, and open pull requests with proposed fixes. The service is generally available now, with one free comprehensive assessment per organisation through January 2027 as part of more than $100 million in free scans.",
+     "why": "It turns the coding agent into a security tester, letting teams probe live systems on demand instead of waiting for a scheduled human penetration test.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "Devin",
+       "url": "https://devin.ai/blog/red-teaming"
+      },
+      {
+       "label": "The New Stack",
+       "url": "https://thenewstack.io/cognition-devin-red-teaming/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-08-03",
+     "category": "Quantum",
+     "company": "IonQ",
+     "headline": "IonQ and Notch Compute to build a quantum hub in Utah",
+     "summary": "IonQ and Lehi-based Notch Compute have signed a multi-year agreement to build quantum infrastructure in Utah. IonQ will install a 100-qubit Tempo quantum computer at a Notch facility, expected in the second half of 2027, alongside a quantum key distribution network with a cybersecurity learning lab, an Evergreen-30 optical atomic clock, and a three-year workforce training programme. Utah governor Spencer Cox welcomed the investment.",
+     "why": "The deal bundles computing, quantum-safe networking, precision timing and training into one state hub, a model for how quantum capability is spreading beyond national labs.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "IonQ News",
+       "url": "https://ionq.com/news/ionq-and-notch-compute-sign-a-multi-year-multi-product-agreement-to-bring-quantum-computing-networking-and-sensing-to-utah"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-08-04",
+     "category": "Quantum",
+     "company": "ORCA Computing",
+     "headline": "ORCA Computing wins £11.8 million UK contract for photonic quantum computer",
+     "summary": "ORCA Computing has won an £11.8 million contract under ProQure, the UK government's quantum computing procurement programme delivered by Innovate UK, to build its Omura nonlinear photonic quantum computer, hosted at the National Quantum Computing Centre in Harwell. The 24-month project, starting in December 2026, will develop a system that makes photons interact directly so two-qubit gates need fewer components. ORCA will work with the NQCC, EPCC, Riverlane, Phasecraft and JIJ, and successful Phase 1 projects can bid for contracts of up to £75 million in Phase 2.",
+     "why": "The contract funds a different approach to photonic quantum computing and tests whether government procurement can pull the technology toward commercial use.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/07/orca-computing-11-8-million-uk-contract-photonic-quantum-computer/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-08-05",
+     "category": "Cloud & DevOps",
+     "company": "Microsoft",
+     "headline": "Post-quantum TLS key exchange reaches general availability on Azure App Service and Functions",
+     "summary": "Microsoft has marked hybrid post-quantum TLS key exchange as generally available for Azure App Service and Azure Functions in public Azure. Compatible TLS 1.3 clients now automatically negotiate the hybrid X25519MLKEM768 group, which combines classical X25519 with the NIST-standardised ML-KEM-768 mechanism. No code, setting, certificate or TLS version change is needed, and clients that do not support the hybrid group fall back to classical key exchange.",
+     "why": "It puts quantum-resistant encryption into the default path for hosted web apps, protecting traffic captured today against decryption by future quantum computers.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "Azure Updates",
+       "url": "https://azure.microsoft.com/updates?id=582748"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-08-06",
+     "category": "Cloud & DevOps",
+     "company": "AWS",
+     "headline": "AWS brings SageMaker HyperPod training and deployment into SageMaker Studio",
+     "summary": "Amazon has added training job submission, model deployment and observability for SageMaker HyperPod EKS clusters directly into SageMaker Studio. Data scientists can now submit PyTorch and Ray training jobs and deploy models through forms with a live YAML preview, instead of writing Kubernetes manifests and kubectl commands. Workload pages bring metrics, logs and Kubernetes events together, and a queue view lets teams manage task priority on shared GPU clusters.",
+     "why": "It lets data scientists run and watch large training jobs without leaving Studio, closing the gap between model work and cluster operations.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "AWS Machine Learning Blog",
+       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-08-07",
+     "category": "Cybersecurity",
+     "company": "Microsoft",
+     "headline": "Microsoft Exchange zero-day under active attack with no patch yet",
+     "summary": "Microsoft has disclosed a critical Exchange Server zero-day, tracked as CVE-2026-145693, that is being exploited in cross-site scripting attacks against Outlook Web Access users. A specially crafted email can run JavaScript in the reader's webmail session when the message is opened and certain interaction conditions are met. No security update is available yet; the Exchange Emergency Mitigation Service applies an interim mitigation automatically on Exchange Server Subscription Edition, while Exchange 2016 and 2019 are also affected but will not be patched because they are out of support. CISA added the flaw to its Known Exploited Vulnerabilities catalogue on 7 December.",
+     "why": "With exploitation already detected and no patch available, administrators must rely on Microsoft's emergency mitigation while the fix is prepared.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+      },
+      {
+       "label": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-08-08",
+     "category": "Cybersecurity",
+     "company": "HashiCorp",
+     "headline": "HashiCorp bot accounts breached to steal release-signing credentials",
+     "summary": "Attackers compromised two HashiCorp bot accounts and used them to push malicious GitHub Actions workflows to 12 repositories, including Vault and major Terraform providers, according to application security company Aikido. The workflows stole CI/CD secrets and cloud identity tokens, including production and staging release keys, signing service credentials and registry tokens, which could be used to sign and distribute malicious releases through HashiCorp's official channels. Aikido found no malicious code in published releases, and HashiCorp had not issued a public statement at the time of the report.",
+     "why": "Stolen signing keys undermine trust in future releases, so users are being told to pin versions and pause automatic upgrades until HashiCorp confirms the credentials are rotated.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-08-09",
+     "category": "Cybersecurity",
+     "company": "TeamViewer",
+     "headline": "TeamViewer patches maximum-severity remote code execution chain",
+     "summary": "TeamViewer has released security updates for a critical vulnerability chain, tracked as CVE-2026-125690, that carries the maximum CVSS score of 10.0 and can let an unauthenticated attacker run code on a device over a network, with no user interaction needed. The flaw affects TeamViewer Remote, TeamViewer Tensor and TeamViewer ONE, was reported through the company's bug bounty programme, and TeamViewer says it has no evidence it was exploited. The company has also added a server-side measure so unpatched devices accept connections only from partners that connected before.",
+     "why": "With the flaw rated at the maximum severity and the fix already out, the risk now sits with users who delay the update.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+      },
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-08-10",
+     "category": "Industry",
+     "company": "Nord Quantique",
+     "headline": "Nord Quantique doubles its Series A to US$64 million",
+     "summary": "Canadian quantum company Nord Quantique has closed the second part of its Series A round, bringing the total to US$64 million, including a previously announced US$30 million first close. More than 90 percent of the round came from Canadian investors, and the financing values the company at US$1.4 billion. The company builds fault-tolerant quantum computers with error correction integrated into each qubit and aims to reach fault-tolerant machines by 2030, backed by Canada's Quantum Champions Program and DARPA's Quantum Benchmarking Initiative.",
+     "why": "The round keeps a quantum hardware maker funded by mostly domestic capital as governments treat the technology as strategic.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "Business Wire",
+       "url": "https://www.businesswire.com/news/home/20261207379632/en/"
+      },
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/07/nord-quantique-more-than-doubles-series-a-to-us64-million-as-additional-investors-join/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-08-11",
+     "category": "Policy",
+     "company": "Meta",
+     "headline": "Meta says it removed 1.5 million under-16 accounts under Australia's social media ban",
+     "summary": "Meta says it has removed access to more than 1.5 million Facebook and Instagram accounts in Australia that it assessed as belonging to people under 16, as of 30 November 2026, ahead of the first anniversary of the country's under-16 social media ban on 10 December. The total includes more than 500,000 accounts removed in the initial rollout in December 2025 and is up from more than 750,000 reported in August. Meta says it has strengthened AI detection, made reporting easier and added measures against re-registration, and reports its compliance activity to the eSafety Commissioner.",
+     "why": "The numbers give a full-year picture of enforcement under Australia's under-16 social media ban.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "Meta Newsroom",
+       "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-08-12",
+     "category": "Policy",
+     "company": "Anthropic",
+     "headline": "Anthropic chief says he never read the leaked federal AI bill and backs five safety measures",
+     "summary": "Anthropic chief executive Dario Amodei has said he did not personally read a leaked draft federal AI bill based on the company's framework before it circulated, and called the mistakes in it 'ultimately my fault'. Writing on X in reply to a critic, Amodei said the draft was too broad on federal preemption of state AI laws and looked like a complete bill. He said Anthropic will support five measures from his recent essay on pacing AI development: internal risk assessments, mandatory testing and auditing, embedded evaluators, a waiting period to slow recursive self-improvement, and safety-based pacing, with federal preemption as a floor rather than a ceiling.",
+     "why": "The exchange sets out what Anthropic says it will back in US AI legislation, after its own draft drew criticism.",
+     "source_date": "2026-12-07",
+     "sources": [
+      {
+       "label": "The New Stack",
+       "url": "https://thenewstack.io/amodei-frontier-ai-legislation/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

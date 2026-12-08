@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 01:36:45 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:29:26 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Post-quantum TLS key exchange reaches general availability on Azure App Service and Functions</title>
+      <link>https://signal.luzovi.com/brief/2026-12-08/05/</link>
+      <guid isPermaLink="false">brief-2026-12-08-05</guid>
+      <pubDate>Tue, 08 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Microsoft has marked hybrid post-quantum TLS key exchange as generally available for Azure App Service and Azure Functions in public Azure. Compatible TLS 1.3 clients now automatically negotiate the hybrid X25519MLKEM768 group, which combines classical X25519 with the NIST-standardised ML-KEM-768 mechanism. No code, setting, certificate or TLS version change is needed, and clients that do not support the hybrid group fall back to classical key exchange. Why it matters for tech: It puts quantum-resistant encryption into the default path for hosted web apps, protecting traffic captured today against decryption by future quantum computers.</description>
+      <content:encoded><![CDATA[<p>Microsoft has marked hybrid post-quantum TLS key exchange as generally available for Azure App Service and Azure Functions in public Azure. Compatible TLS 1.3 clients now automatically negotiate the hybrid X25519MLKEM768 group, which combines classical X25519 with the NIST-standardised ML-KEM-768 mechanism. No code, setting, certificate or TLS version change is needed, and clients that do not support the hybrid group fall back to classical key exchange.</p><p><strong>Why it matters for tech:</strong> It puts quantum-resistant encryption into the default path for hosted web apps, protecting traffic captured today against decryption by future quantum computers.</p><p>Source: </p><ul><li><a href="https://azure.microsoft.com/updates?id=582748">Azure Updates</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>AWS brings SageMaker HyperPod training and deployment into SageMaker Studio</title>
+      <link>https://signal.luzovi.com/brief/2026-12-08/06/</link>
+      <guid isPermaLink="false">brief-2026-12-08-06</guid>
+      <pubDate>Tue, 08 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Amazon has added training job submission, model deployment and observability for SageMaker HyperPod EKS clusters directly into SageMaker Studio. Data scientists can now submit PyTorch and Ray training jobs and deploy models through forms with a live YAML preview, instead of writing Kubernetes manifests and kubectl commands. Workload pages bring metrics, logs and Kubernetes events together, and a queue view lets teams manage task priority on shared GPU clusters. Why it matters for tech: It lets data scientists run and watch large training jobs without leaving Studio, closing the gap between model work and cluster operations.</description>
+      <content:encoded><![CDATA[<p>Amazon has added training job submission, model deployment and observability for SageMaker HyperPod EKS clusters directly into SageMaker Studio. Data scientists can now submit PyTorch and Ray training jobs and deploy models through forms with a live YAML preview, instead of writing Kubernetes manifests and kubectl commands. Workload pages bring metrics, logs and Kubernetes events together, and a queue view lets teams manage task priority on shared GPU clusters.</p><p><strong>Why it matters for tech:</strong> It lets data scientists run and watch large training jobs without leaving Studio, closing the gap between model work and cluster operations.</p><p>Source: </p><ul><li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/">AWS Machine Learning Blog</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Salesforce Service Cloud disruption traced to its IA6 data centre</title>
       <link>https://signal.luzovi.com/brief/2026-12-07/03/</link>
