@@ -2,42 +2,6 @@
   "delay_hours": 2,
   "items": [
     {
-      "category": "AI",
-      "company": "Anthropic",
-      "financial": false,
-      "headline": "Claude services hit by elevated errors across web, API and coding tools",
-      "id": "live-2026-12-07-06",
-      "published": "2026-12-07T12:00:00+05:30",
-      "sources": [
-        {
-          "label": "Anthropic status page",
-          "url": "https://status.anthropic.com/"
-        },
-        {
-          "label": "Anthropic incident page",
-          "url": "https://stspg.io/cqvbn61lxbwh"
-        }
-      ],
-      "what": "Anthropic reported elevated errors on requests to multiple Claude models starting at about 12:46 IST on Monday, marking claude.ai, the Claude API, Claude Code and Claude Cowork as in major outage. The company identified the cause within about half an hour and said most models had recovered, then confirmed the issue resolved at about 13:51 IST. The disruption lasted about 53 minutes.",
-      "why": "Claude is one of the most widely used AI assistants, and the outage hit its website, developer API and coding tools at the same time, interrupting work for users and for applications built on the API. The company has not said what caused the errors."
-    },
-    {
-      "category": "Industry",
-      "company": "WHI Holdings",
-      "financial": true,
-      "headline": "WHI Holdings delays $652 million Tokyo listing after data leak at subsidiary",
-      "id": "live-2026-12-07-07",
-      "published": "2026-12-07T14:00:00+05:30",
-      "sources": [
-        {
-          "label": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/cyberattacks-cause-lg-energy-shutdown-derail-japans-biggest-ipo/article71786409.ece/amp/"
-        }
-      ],
-      "what": "WHI Holdings, a Japanese human resources software company backed by Bain Capital and Singapore's GIC, said it has postponed its planned $652 million initial public offering to deal with a data leak. The company had planned to set its final share price on 7 December and list on the Tokyo Stock Exchange on 15 December. WHI previously disclosed that a breach at a subsidiary exposed employee information, including salaries and performance reviews, at 10 corporate clients. The company said it delayed the listing to prioritise measures to address the leak.",
-      "why": "The listing was set to be Japan's largest initial public offering of the year, so the delay shows a data breach reaching a company's financing plans. It also puts the focus on how much a supplier's security incident can affect the clients whose employee data was exposed."
-    },
-    {
       "category": "Cybersecurity",
       "company": "TeamViewer",
       "financial": false,
@@ -90,6 +54,6 @@
       "why": "Munich Re sits at the centre of the global insurance market, so an attack that takes its systems offline disrupts the reinsurer's own operations and the insurers that rely on it. The incident is one of several cyberattacks reported in the same week across finance, manufacturing and logistics."
     }
   ],
-  "next_update": "2026-12-08T14:00:00+05:30",
-  "updated": "2026-12-08T12:00:27+05:30"
+  "next_update": "2026-12-08T16:00:00+05:30",
+  "updated": "2026-12-08T14:00:42+05:30"
 }
