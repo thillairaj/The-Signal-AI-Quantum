@@ -1,26 +1,8 @@
 {
+  "updated": "2026-12-08T18:00:27+05:30",
+  "next_update": "2026-12-08T20:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "category": "Cybersecurity",
-      "company": "TeamViewer",
-      "financial": false,
-      "headline": "TeamViewer patches maximum severity flaw that allowed remote code execution",
-      "id": "live-2026-12-07-08",
-      "published": "2026-12-07T16:00:00+05:30",
-      "sources": [
-        {
-          "label": "TeamViewer security bulletin",
-          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1011/"
-        },
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
-        }
-      ],
-      "what": "TeamViewer released security updates on Monday for a critical chain of flaws that could let an attacker run code on affected devices over a network without signing in or any action by the user. The main flaw, tracked as CVE-2026-125690, carries the maximum severity score of 10.0. It affects TeamViewer Remote, TeamViewer Tensor and TeamViewer ONE. TeamViewer said it has no evidence the flaw was exploited, and it is withholding technical details to give customers time to update. As a precaution, the company added server-side protection so devices running an affected version only accept connections from partners that have connected to them before.",
-      "why": "TeamViewer is used widely for remote access and support, so a flaw that needs no sign-in and no user action puts a large number of devices at risk until they are updated. The server-side restriction limits new connections to unpatched devices, but updating remains the fix."
-    },
     {
       "category": "Cybersecurity",
       "company": "DoorDash",
@@ -53,7 +35,5 @@
       "what": "Munich Re, one of the world's largest reinsurers, said on Monday it is bringing services back online in a controlled restart after detecting cyberattacks last week. The company took internet-facing systems offline as a result and is now restoring them step by step, with some services still unavailable. Munich Re said the work will take considerable time given its complexity, and that it is investigating and in touch with the authorities. It did not say what the attacks involved or how much data was affected.",
       "why": "Munich Re sits at the centre of the global insurance market, so an attack that takes its systems offline disrupts the reinsurer's own operations and the insurers that rely on it. The incident is one of several cyberattacks reported in the same week across finance, manufacturing and logistics."
     }
-  ],
-  "next_update": "2026-12-08T18:00:00+05:30",
-  "updated": "2026-12-08T16:00:29+05:30"
+  ]
 }
