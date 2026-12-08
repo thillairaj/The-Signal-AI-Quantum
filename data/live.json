@@ -1,23 +1,95 @@
 {
-  "updated": "2026-12-08T21:59:54+05:30",
-  "next_update": "2026-12-09T00:00:00+05:30",
+  "updated": "2026-12-09T00:01:18+05:30",
+  "next_update": "2026-12-09T02:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
+      "id": "live-2026-12-08-01",
+      "published": "2026-12-08T06:00:00+05:30",
       "category": "Cybersecurity",
-      "company": "Munich Re",
-      "financial": false,
-      "headline": "Munich Re restores services step by step after cyberattack",
-      "id": "live-2026-12-07-10",
-      "published": "2026-12-07T22:00:00+05:30",
+      "company": "Megaport",
+      "headline": "Megaport halts share trading after security incident at cloud unit",
+      "what": "Australian network and cloud provider Megaport halted trading in its shares on Tuesday after a security incident disrupted its cloud computing platform Latitude.sh. Latitude.sh said customer access to its virtual machine service was suspended while it investigated and restored access, and told customers to change root passwords and watch for suspicious activity. Megaport shares fell as much as 15.6 percent before trading was halted. The company bought Latitude.sh in November last year, and the platform also runs dedicated GPU clusters used for AI work.",
+      "why": "A trading halt is a rare step that shows how seriously the market took the incident, and Latitude.sh runs bare metal servers and GPU clusters for customers, so a security incident there can reach the systems those customers run on it.",
+      "financial": true,
       "sources": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/munich-re-bringing-services-online-after-cyberattack-2026-12-07/"
+          "url": "https://northlandnewsradio.com/2026/12/07/australias-megaport-halts-share-trading-after-security-incident-at-cloud-computing-platform/"
         }
-      ],
-      "what": "Munich Re, one of the world's largest reinsurers, said on Monday it is bringing services back online in a controlled restart after detecting cyberattacks last week. The company took internet-facing systems offline as a result and is now restoring them step by step, with some services still unavailable. Munich Re said the work will take considerable time given its complexity, and that it is investigating and in touch with the authorities. It did not say what the attacks involved or how much data was affected.",
-      "why": "Munich Re sits at the centre of the global insurance market, so an attack that takes its systems offline disrupts the reinsurer's own operations and the insurers that rely on it. The incident is one of several cyberattacks reported in the same week across finance, manufacturing and logistics."
+      ]
+    },
+    {
+      "id": "live-2026-12-08-02",
+      "published": "2026-12-08T14:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "NHN Payco",
+      "headline": "NHN Payco breach exposes data of about 6 million members",
+      "what": "NHN Payco, the South Korean payment service, said on Tuesday that a breach exposed personal data belonging to about 5.7 million individual members and about 360,000 merchant members. The data included names, addresses, mobile phone numbers and bank account numbers, with identity numbers and ID document copies also exposed for some members. The attack ran from 29 November to 5 December and used a flaw in an infrastructure service provided by NHN Cloud, which disclosed its own breach a day earlier. Payco said login and payment passwords and card details were not taken, and police have opened an investigation.",
+      "why": "Payco is one of South Korea's widely used payment services, and the breach reached bank account numbers and identity documents for millions of people. It followed a breach at its cloud provider that used a flaw in Nvidia graphics drivers, showing how one cloud incident can spread to the services running on it.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "CNA",
+          "url": "https://www.channelnewsasia.com/business/south-korea-nhn-payco-data-breach-6627271"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-08-03",
+      "published": "2026-12-08T14:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Woolworths",
+      "headline": "Woolworths shuts down website and online shopping after second breach",
+      "what": "Woolworths, which runs Australia's largest supermarket chain, has shut down its website and online shopping after detecting a second cybersecurity incident. The company told the Australian Securities Exchange it took services offline to isolate affected systems, and said stores remain open with in-store shopping unaffected. The shutdown covers Woolworths supermarkets in Australia and New Zealand, BIG W and Milkrun, plus its Everyday Rewards service. It follows a breach disclosed last week that reached personal data of up to 14 million customers. A threat actor has claimed the latest attack and is offering what it says is data on more than 10 million people for sale.",
+      "why": "Woolworths serves about 24 million customers a week, so taking its website and online shopping offline is a major disruption for Australian shoppers. It is the second incident at the retailer in a week, and the company is working with the Australian Signals Directorate and other agencies to establish the full impact.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-08-04",
+      "published": "2026-12-08T16:00:00+05:30",
+      "category": "Quantum",
+      "company": "D-Wave",
+      "headline": "D-Wave agrees to acquire defense technology firm Davidson",
+      "what": "D-Wave Quantum has agreed to acquire Davidson Technologies, a technology company that supplies engineering services to the US Department of Defense and aerospace customers. Davidson will become a wholly owned subsidiary of D-Wave, and the deal is expected to close in the first quarter of 2027. Davidson is on track for more than 100 million dollars of revenue in fiscal 2026 and is profitable on an adjusted EBITDA basis. The companies have worked together since 2022, including placing a D-Wave quantum computer at Davidson's Huntsville headquarters in November 2025. No price was disclosed.",
+      "why": "The deal brings a quantum computing company together with an established defense contractor, giving D-Wave a direct route into government work and adding a profitable business with more than 100 million dollars of annual revenue. It is one of the largest deals yet in the quantum industry.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Davidson press release",
+          "url": "https://www.davidson-tech.com/press-releases/d-wave-announces-agreement-to-acquire-davidson-technologies-inc/"
+        },
+        {
+          "label": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4680271-d-wave-quantum-announces-deal-to-acquire-davidson-technologies"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-08-05",
+      "published": "2026-12-08T16:00:00+05:30",
+      "category": "Quantum",
+      "company": "Atom Computing",
+      "headline": "Atom Computing raises 355 million dollars at 5.9 billion dollar valuation",
+      "what": "Atom Computing has raised 355 million dollars in a Series D funding round at a 5.9 billion dollar post-money valuation. The round was led by venture capital firm USIT, with existing investors Third Point Ventures, Liquid 2 Ventures and DCVC taking part. Atom builds quantum computers using neutral atoms held in place by lasers, and plans to use the money to develop fault-tolerant systems and have a fully modular quantum computer ready for deployment in 2029 or 2030.",
+      "why": "The round values Atom at nearly 6 billion dollars and is one of the largest funding rounds in quantum computing this year, showing investor confidence in neutral-atom machines as the industry works toward computers that can correct their own errors.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/quantum-computing-firm-atom-valued-6-billion-latest-funding-round-2026-12-08/"
+        }
+      ]
     }
   ]
 }
