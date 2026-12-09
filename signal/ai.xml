@@ -4,8 +4,26 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 01:29:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:34:03 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google launches Nano Banana 3, an image model built for precise editing</title>
+      <link>https://signal.luzovi.com/brief/2026-12-09/01/</link>
+      <guid isPermaLink="false">brief-2026-12-09-01</guid>
+      <pubDate>Wed, 09 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google has released Nano Banana 3, its latest image model, with tools to edit single objects in a picture while leaving the rest untouched. The model can split a flat image into layers, recolour objects with exact hex codes, restyle text by naming a font, and place subjects on transparent backgrounds. It is rolling out in the Gemini app, Google Search and Gemini Notebook, with business and developer access through the Gemini API and Google AI Studio. Why it matters for tech: Image generation is shifting from one-shot pictures to step-by-step editing inside the tools designers already use.</description>
+      <content:encoded><![CDATA[<p>Google has released Nano Banana 3, its latest image model, with tools to edit single objects in a picture while leaving the rest untouched. The model can split a flat image into layers, recolour objects with exact hex codes, restyle text by naming a font, and place subjects on transparent backgrounds. It is rolling out in the Gemini app, Google Search and Gemini Notebook, with business and developer access through the Gemini API and Google AI Studio.</p><p><strong>Why it matters for tech:</strong> Image generation is shifting from one-shot pictures to step-by-step editing inside the tools designers already use.</p><p>Source: </p><ul><li><a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/">Google DeepMind</a></li><li><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/">Google AI Blog</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anthropic bars Claude from research that could break widely used encryption</title>
+      <link>https://signal.luzovi.com/brief/2026-12-09/02/</link>
+      <guid isPermaLink="false">brief-2026-12-09-02</guid>
+      <pubDate>Wed, 09 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Anthropic has updated Claude's usage policy to prohibit developing new or improved methods to break widely used cryptography, or solving the mathematical problems that security relies on. The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and apply to all customers, including researchers in its Cyber Verification Program. Anthropic says the change is not meant to block adding encryption to apps, fixing flaws in cryptographic code, or finding bugs in implementations, and estimates fewer than 0.006% of Claude Opus sessions will be affected. Why it matters for tech: The move draws a line between defensive security work and AI research that could weaken the encryption behind banking, messaging and the web.</description>
+      <content:encoded><![CDATA[<p>Anthropic has updated Claude's usage policy to prohibit developing new or improved methods to break widely used cryptography, or solving the mathematical problems that security relies on. The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and apply to all customers, including researchers in its Cyber Verification Program. Anthropic says the change is not meant to block adding encryption to apps, fixing flaws in cryptographic code, or finding bugs in implementations, and estimates fewer than 0.006% of Claude Opus sessions will be affected.</p><p><strong>Why it matters for tech:</strong> The move draws a line between defensive security work and AI research that could weaken the encryption behind banking, messaging and the web.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/">BleepingComputer</a></li><li><a href="https://www.claude.com/changelog/cyber-safeguards-cryptanalysis">Claude changelog</a></li><li><a href="https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/">Reuters</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Meta brings its Muse AI agent to the European Union</title>
       <link>https://signal.luzovi.com/brief/2026-12-08/01/</link>

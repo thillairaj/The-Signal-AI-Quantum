@@ -6796,6 +6796,223 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "id": "brief-2026-12-09-01",
+     "category": "AI",
+     "company": "Google",
+     "headline": "Google launches Nano Banana 3, an image model built for precise editing",
+     "summary": "Google has released Nano Banana 3, its latest image model, with tools to edit single objects in a picture while leaving the rest untouched. The model can split a flat image into layers, recolour objects with exact hex codes, restyle text by naming a font, and place subjects on transparent backgrounds. It is rolling out in the Gemini app, Google Search and Gemini Notebook, with business and developer access through the Gemini API and Google AI Studio.",
+     "why": "Image generation is shifting from one-shot pictures to step-by-step editing inside the tools designers already use.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "Google DeepMind",
+       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+      },
+      {
+       "label": "Google AI Blog",
+       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-09-02",
+     "category": "AI",
+     "company": "Anthropic",
+     "headline": "Anthropic bars Claude from research that could break widely used encryption",
+     "summary": "Anthropic has updated Claude's usage policy to prohibit developing new or improved methods to break widely used cryptography, or solving the mathematical problems that security relies on. The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, and apply to all customers, including researchers in its Cyber Verification Program. Anthropic says the change is not meant to block adding encryption to apps, fixing flaws in cryptographic code, or finding bugs in implementations, and estimates fewer than 0.006% of Claude Opus sessions will be affected.",
+     "why": "The move draws a line between defensive security work and AI research that could weaken the encryption behind banking, messaging and the web.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+      },
+      {
+       "label": "Claude changelog",
+       "url": "https://www.claude.com/changelog/cyber-safeguards-cryptanalysis"
+      },
+      {
+       "label": "Reuters",
+       "url": "https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-09-03",
+     "category": "Quantum",
+     "company": "Wellcome Leap",
+     "headline": "Wellcome Leap puts $40 million into quantum computing for drug design",
+     "summary": "Wellcome Leap has launched Quantum for Bio 2.0, a $40 million, three-year programme that will use quantum and classical computing to predict how the body metabolises drugs and guide drug design. IBM, Quantinuum and QuEra Computing will provide hardware access and technical expertise, while experts from AstraZeneca and Novartis will set out what drug developers need from the predictions. The programme will test its predictions against independent experiments and leading classical methods, and aims to cut the quantum computing resources needed for key benchmark calculations by a factor of 1,000.",
+     "why": "Drug metabolism decides whether a medicine is safe and what dose a patient needs, so reliable predictions could shorten a process that now takes 10 to 15 years per drug.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/08/wellcome-leap-launches-40-million-quantum-computing-program-to-help-design-safer-and-more-effective-drugs/"
+      },
+      {
+       "label": "Wellcome Leap",
+       "url": "https://www.wellcomeleap.org/programs/q4bio-2"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-09-04",
+     "category": "Quantum",
+     "company": "EeroQ",
+     "headline": "EeroQ tapes out Maple Lake, a chip designed to control more than 16,000 electrons",
+     "summary": "EeroQ has completed the design of Maple Lake, its new quantum chip, with fabrication planned at Sandia National Laboratories using standard CMOS processes. The chip is designed to control more than 16,000 individual electrons and adds the microwave circuitry needed to read out future qubit states. Its predecessor, Wonder Lake, controlled 4,096 electrons, and peer-reviewed tests showed electrons could be moved billions of times across the chip without losing any.",
+     "why": "Scaling is the main obstacle to useful quantum computers, and EeroQ is betting that standard chip fabrication is the way past it.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/08/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-09-05",
+     "category": "Cloud & DevOps",
+     "company": "Microsoft",
+     "headline": "Microsoft opens its Taiwan North Azure region to all customers",
+     "summary": "Microsoft has made its Taiwan North cloud region generally available, so organisations can now select it in the Azure portal. The region is based in Taipei and runs three availability zones, giving local customers lower latency and options for keeping data in Taiwan.",
+     "why": "A local region lets Taiwanese organisations run cloud and AI workloads with data residency at home instead of routing through overseas regions.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "Microsoft Source Asia",
+       "url": "https://news.microsoft.com/source/asia/2026/12/08/general-availability-of-taiwan-north-cloud-region/"
+      },
+      {
+       "label": "Azure Updates",
+       "url": "https://azure.microsoft.com/updates?id=582662"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-09-06",
+     "category": "Cybersecurity",
+     "company": "AGCO",
+     "headline": "AGCO cyberattack halts some precision farming production and delays orders",
+     "summary": "AGCO has disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, after detecting unauthorised access to some PTx business and manufacturing systems on 15 November. Operations at some PTx facilities are temporarily unavailable, and the company's ability to fulfil some PTx orders is currently affected. AGCO says the incident is reasonably likely to materially affect its 2026 financial results, particularly in the fourth quarter, mostly because of delayed order fulfilment, and that no employee, dealer or customer personal data has been identified as affected so far.",
+     "why": "The incident has halted production at some facilities and delayed customer orders, and AGCO itself says the financial impact is likely to be material.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-09-07",
+     "category": "Cybersecurity",
+     "company": "Fortra",
+     "headline": "Fortra revokes every Cobalt Strike licence key after AI-driven cyberattack",
+     "summary": "Fortra has revoked all current Cobalt Strike licence keys after what it described as an AI-driven cybersecurity event, and is reissuing new keys to all customers. The company has released version 4.13.1, which rejects old 4.13 licences and accepts the new ones, and aims to have every customer on a new key by the end of the week. Fortra says it believes customer information and Cobalt Strike download packages were not affected, and it took the Cobalt Strike download server offline last week as a precaution.",
+     "why": "Cobalt Strike is a standard tool for authorised penetration testing, so a compromise of its licensing system puts its customers' own security testing at risk.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-09-08",
+     "category": "Cybersecurity",
+     "company": "WhatsApp",
+     "headline": "WhatsApp rolls out Scam Alert, an on-device warning for messages from strangers",
+     "summary": "WhatsApp is rolling out Scam Alert, an optional feature that warns users when a message from someone they do not know may be a scam. When switched on, the feature pauses the chat and shows extra information, such as where the sender is messaging from and any groups in common, before the user decides whether to block and report or continue. The checks run entirely on the phone, so personal messages stay protected with end-to-end encryption, and the rollout starts in countries where English is widely spoken.",
+     "why": "Scam messages reach users through the same chats as friends and family, and an on-device warning gives people a pause before they reply.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "Meta Newsroom",
+       "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/"
+      },
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-09-09",
+     "category": "Industry",
+     "company": "Atom Computing",
+     "headline": "Atom Computing raises $355 million at a $5.9 billion valuation",
+     "summary": "Atom Computing has raised $355 million in Series D funding at a $5.9 billion post-money valuation, led by USIT with participation from Fidelity International, J.P. Morgan and General Innovation. The company plans to use the capital to deploy its next-generation neutral-atom systems, expand manufacturing capacity and develop its software stack for enterprise and government customers. Atom says it has secured more than $780 million in equity funding and US government contracts in 2026 alone.",
+     "why": "The funding follows a year of government awards and commercial deployments, and Atom plans to spend it on manufacturing and getting systems into customers' hands.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-09-10",
+     "category": "Industry",
+     "company": "D-Wave",
+     "headline": "D-Wave agrees to acquire defence contractor Davidson Technologies",
+     "summary": "D-Wave has agreed to acquire Davidson Technologies, a defence and aerospace contractor, to expand its public-sector business and build quantum computing applications for national security. Davidson is on track to generate more than $100 million in revenue in fiscal 2026 and is EBITDA-positive, and D-Wave expects the deal to add to its adjusted EBITDA. The acquisition builds on a partnership that began in 2022 and is expected to close in the first quarter of 2027, when Davidson will become a wholly owned subsidiary.",
+     "why": "The deal pairs a quantum hardware maker with a contractor that already sells into the US Department of Defense, giving D-Wave a direct route into government work.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/08/d-wave-announces-agreement-to-acquire-davidson-technologies-inc/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-09-11",
+     "category": "Policy",
+     "company": "Megaspeed",
+     "headline": "US charges three men over alleged diversion of Nvidia servers to China",
+     "summary": "The US Department of Justice has unsealed a superseding indictment charging three men with conspiring to divert high-performance computer servers with Nvidia technology to China, in violation of US export control laws. Prosecutors allege Shuwei 'Sam' Shao worked with Yih-Shyan 'Wally' Liaw and Ruei-Tsang 'Steven' Chang to buy the servers through front companies on behalf of Megaspeed and its customers in China, including some with ties to the Chinese military. Liaw, a US citizen, is awaiting trial, while Chang and Shao remain fugitives; Nvidia said it is cooperating with the US government and law enforcement.",
+     "why": "The case tests whether export controls on AI chips can be enforced when orders are routed through front companies and third countries.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "US Department of Justice",
+       "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+      },
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-09-12",
+     "category": "Policy",
+     "company": "Microsoft",
+     "headline": "Microsoft calls for legally binding AI safety rules and limits on encryption-breaking AI",
+     "summary": "Microsoft president Brad Smith has published a blog post and white paper calling for legally binding AI safety rules, warning that AI systems are advancing faster than human oversight. The five-step plan covers legal limits on the most dangerous AI capabilities, government safety evaluations for advanced frontier models, know-your-customer checks for cloud providers that sell access to AI models, stronger incident response, and international cooperation. Smith asked the US Congress to pass comprehensive, bipartisan AI safety legislation in the first half of 2027, and said private parties should face clear limits on deploying AI applications designed to break encryption.",
+     "why": "The call comes from a company building frontier models itself, which gives lawmakers a concrete industry-backed framework to work from.",
+     "source_date": "2026-12-08",
+     "sources": [
+      {
+       "label": "Microsoft Blog",
+       "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      },
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

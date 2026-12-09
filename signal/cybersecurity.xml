@@ -4,8 +4,35 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 01:29:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:34:03 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AGCO cyberattack halts some precision farming production and delays orders</title>
+      <link>https://signal.luzovi.com/brief/2026-12-09/06/</link>
+      <guid isPermaLink="false">brief-2026-12-09-06</guid>
+      <pubDate>Wed, 09 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>AGCO has disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, after detecting unauthorised access to some PTx business and manufacturing systems on 15 November. Operations at some PTx facilities are temporarily unavailable, and the company's ability to fulfil some PTx orders is currently affected. AGCO says the incident is reasonably likely to materially affect its 2026 financial results, particularly in the fourth quarter, mostly because of delayed order fulfilment, and that no employee, dealer or customer personal data has been identified as affected so far. Why it matters for tech: The incident has halted production at some facilities and delayed customer orders, and AGCO itself says the financial impact is likely to be material.</description>
+      <content:encoded><![CDATA[<p>AGCO has disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, after detecting unauthorised access to some PTx business and manufacturing systems on 15 November. Operations at some PTx facilities are temporarily unavailable, and the company's ability to fulfil some PTx orders is currently affected. AGCO says the incident is reasonably likely to materially affect its 2026 financial results, particularly in the fourth quarter, mostly because of delayed order fulfilment, and that no employee, dealer or customer personal data has been identified as affected so far.</p><p><strong>Why it matters for tech:</strong> The incident has halted production at some facilities and delayed customer orders, and AGCO itself says the financial impact is likely to be material.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fortra revokes every Cobalt Strike licence key after AI-driven cyberattack</title>
+      <link>https://signal.luzovi.com/brief/2026-12-09/07/</link>
+      <guid isPermaLink="false">brief-2026-12-09-07</guid>
+      <pubDate>Wed, 09 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Fortra has revoked all current Cobalt Strike licence keys after what it described as an AI-driven cybersecurity event, and is reissuing new keys to all customers. The company has released version 4.13.1, which rejects old 4.13 licences and accepts the new ones, and aims to have every customer on a new key by the end of the week. Fortra says it believes customer information and Cobalt Strike download packages were not affected, and it took the Cobalt Strike download server offline last week as a precaution. Why it matters for tech: Cobalt Strike is a standard tool for authorised penetration testing, so a compromise of its licensing system puts its customers' own security testing at risk.</description>
+      <content:encoded><![CDATA[<p>Fortra has revoked all current Cobalt Strike licence keys after what it described as an AI-driven cybersecurity event, and is reissuing new keys to all customers. The company has released version 4.13.1, which rejects old 4.13 licences and accepts the new ones, and aims to have every customer on a new key by the end of the week. Fortra says it believes customer information and Cobalt Strike download packages were not affected, and it took the Cobalt Strike download server offline last week as a precaution.</p><p><strong>Why it matters for tech:</strong> Cobalt Strike is a standard tool for authorised penetration testing, so a compromise of its licensing system puts its customers' own security testing at risk.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>WhatsApp rolls out Scam Alert, an on-device warning for messages from strangers</title>
+      <link>https://signal.luzovi.com/brief/2026-12-09/08/</link>
+      <guid isPermaLink="false">brief-2026-12-09-08</guid>
+      <pubDate>Wed, 09 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>WhatsApp is rolling out Scam Alert, an optional feature that warns users when a message from someone they do not know may be a scam. When switched on, the feature pauses the chat and shows extra information, such as where the sender is messaging from and any groups in common, before the user decides whether to block and report or continue. The checks run entirely on the phone, so personal messages stay protected with end-to-end encryption, and the rollout starts in countries where English is widely spoken. Why it matters for tech: Scam messages reach users through the same chats as friends and family, and an on-device warning gives people a pause before they reply.</description>
+      <content:encoded><![CDATA[<p>WhatsApp is rolling out Scam Alert, an optional feature that warns users when a message from someone they do not know may be a scam. When switched on, the feature pauses the chat and shows extra information, such as where the sender is messaging from and any groups in common, before the user decides whether to block and report or continue. The checks run entirely on the phone, so personal messages stay protected with end-to-end encryption, and the rollout starts in countries where English is widely spoken.</p><p><strong>Why it matters for tech:</strong> Scam messages reach users through the same chats as friends and family, and an on-device warning gives people a pause before they reply.</p><p>Source: </p><ul><li><a href="https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/">Meta Newsroom</a></li><li><a href="https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Microsoft Exchange zero-day under active attack with no patch yet</title>
       <link>https://signal.luzovi.com/brief/2026-12-08/07/</link>
