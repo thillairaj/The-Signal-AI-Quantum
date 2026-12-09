@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" class="sgp sgp-article">
+<head>
+<meta charset="UTF-8">
+<script src="../../assets/signal-theme.js?v=20261126t"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Did BlueQubit and RIKEN Just Measure a Quantum Advantage? · The Signal</title>
+<meta name="description" content="A butterfly effect test on Helios ran 1,000 times more efficiently, and an AI agent found the trick.">
+<link rel="canonical" href="https://signal.luzovi.com/research/2026-12-09-bluequbit-riken-butterfly-effect/">
+<link rel="alternate" type="application/rss+xml" title="The Signal: Articles" href="https://signal.luzovi.com/articles.xml">
+<link rel="stylesheet" href="../../assets/signal-follow.css?v=20261126g">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal">
+<meta property="og:title" content="Did BlueQubit and RIKEN Just Measure a Quantum Advantage?">
+<meta property="og:description" content="A butterfly effect test on Helios ran 1,000 times more efficiently, and an AI agent found the trick.">
+<meta property="og:url" content="https://signal.luzovi.com/research/2026-12-09-bluequbit-riken-butterfly-effect/">
+<meta property="og:image" content="https://signal.luzovi.com/research/cards/edition-24.png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.ap-weekly{max-width:1060px;margin:18px auto 0;padding:0 20px;font:600 13px var(--font-body)}
+.ap-weekly a{color:var(--muted);text-decoration:none}
+.ap-weekly a:hover{color:var(--ink)}
+.ap-wrap{max-width:1060px;margin:0 auto;padding:28px 20px 8px}
+.ap-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.ap-brand{font-family:var(--font-display);font-weight:800;font-size:26px;color:var(--ink);text-decoration:none}
+.ap-brand em{color:#B8860B;font-style:italic}
+.ap-back{font:600 13px var(--font-body);color:var(--muted);text-decoration:none}
+.ap-back:hover{color:var(--ink)}
+.ap-foot{max-width:1060px;margin:34px auto 0;padding:18px 20px 30px;border-top:1px solid var(--border);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ap-foot a{color:var(--muted)}
+</style>
+<link rel="stylesheet" href="../../assets/signal-shell.css?v=20261126k">
+<link rel="stylesheet" href="../../assets/signal-pages.css">
+<link rel="stylesheet" href="../../assets/signal-brand.css?v=20261125">
+<meta name="sg-stage" content="2">
+<link rel="stylesheet" href="../../assets/signal-themes.css?v=20261126t">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#3F7D20">
+
+<meta name="signal-build" content="2026-11-07.footer1">
+<link rel="stylesheet" href="../../assets/signal-footer.css?v=2026-11-07.footer1">
+</head>
+<body>
+<div class="ap-wrap">
+  <h1 class="research-title">Did BlueQubit and RIKEN Just Measure a <span class="sg-t sg-t-quantum">Quantum Advantage</span>?</h1>
+  <p class="research-sub">A butterfly effect test on Helios ran 1,000 times more efficiently, and an AI agent found the trick.</p>
+  <p class="research-date">9 Dec 2026 · By The Signal</p>
+  <div class="research-share" id="artShare"></div>
+  <div class="research-layout">
+    <div class="research-main">
+      <div class="research-body"><p>On December 8, BlueQubit and the RIKEN Center for Quantum Computing announced a quantum advantage result on Helios, Quantinuum's 98-qubit trapped-ion computer. The experiment measured the quantum butterfly effect, how a many-body system reacts to a local disturbance, using out-of-time-ordered correlators, known as OTOCs. The team says state-of-the-art classical simulation could not match the measurement. The paper was posted to arXiv on December 7, and most discoveries were made by Anthropic's AI agent, Claude.</p>
+
+<h3>The trick is a conservation law</h3>
+
+<p>OTOCs are a leading candidate for a verifiable quantum advantage, but they carry a known problem. Without a conservation law, the butterfly signal decays as the circuit deepens and falls below one hundredth by the time classical simulation becomes intractable. BlueQubit and RIKEN removed the trade-off with a U(1) charge conservation law, the rule that keeps electric charge from being created or destroyed. With it, the signal stays near order one, and the protocol needs about 1,000 times fewer repetitions. That efficiency makes the experiment practical on a trapped-ion machine, where runs are slow.</p>
+
+<h3>What advantage means here</h3>
+
+<p>The claim is modest, and the paper's title says so: heuristic quantum advantage. The team measured the fourth-order OTOC of one circuit as a function of its initial charge on Helios. The circuit is solvable at the dilute and nearly full extremes, which calibrated a one-parameter error mitigation, and classically challenging in between, where the processor beat Pauli-path and tensor-network simulation. This is not a useful computation yet. The value is the method: conservation laws govern the nuclear spins NMR instruments probe and the electrons that carry charge through materials, so the same experiment could help read NMR data and model new materials. An AI agent found most of the discoveries, with the team steering and verifying. The bottleneck is moving from hardware to ideas, and the ideas are now partly machine made.</p>
+</div>
+      <p class="sgp-note">Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</p><h3 class="research-sources-h">Sources</h3><ul class="research-sources"><li><a href="https://arxiv.org/abs/2612.10163" target="_blank" rel="noopener">Gharibyan et al.: Heuristic Quantum Advantage from the Butterfly Effect: OTOCs of Charge-Conserving Circuits on a Trapped-Ion Processor (arXiv:2612.10163, Dec 7, 2026)</a></li><li><a href="https://www.businesswire.com/news/home/20261208053687/en/BlueQubit-and-RIKEN-Achieve-Quantum-Advantage-on-Quantinuums-Helios-using-AI" target="_blank" rel="noopener">Business Wire: BlueQubit and RIKEN Achieve Quantum Advantage on Quantinuum&#x27;s Helios using AI (Dec 8, 2026)</a></li></ul>
+    </div>
+    <aside class="research-rail">
+      <img src="../../research/cards/edition-24.webp" alt="Did BlueQubit and RIKEN Just Measure a Quantum Advantage? cover" style="width:100%;border-radius:12px">
+    </aside>
+  </div>
+</div>
+
+<section class="sg-fsec" id="follow-feeds" aria-labelledby="fsArticle">
+  <div class="sg-fsec-hd"><span class="sg-fsec-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.8" fill="currentColor" stroke="none"/></svg></span><h2 id="fsArticle">Follow in a news reader</h2></div>
+  <p class="sg-fsec-how">Tap to copy, then paste it into your reader app. For example: Feedly or Inoreader (web, iPhone, Android), NetNewsWire (iPhone), Feeder (Android), or any news-reader app.</p>
+  <div class="sg-frow1">
+    <button type="button" class="sg-fchip" data-url="https://signal.luzovi.com/articles.xml" aria-label="Copy the All articles feed link"><span class="sg-fdot" style="--dot:var(--sg-ink)"></span><span class="sg-fname"><span class="l">All articles</span><span class="s">All articles</span></span><span class="sg-fcp"><svg class="cy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span></button>
+  </div>
+</section>
+<footer class="ap-foot">
+  <span>The Signal · Research Notes</span>
+  
+</footer>
+<script src="../../assets/signal-share.js?v=20261127b"></script>
+<script>
+(function () {
+  var A = { id: "2026-12-09-bluequbit-riken-butterfly-effect", title: "Did BlueQubit and RIKEN Just Measure a Quantum Advantage?", subtitle: "A butterfly effect test on Helios ran 1,000 times more efficiently, and an AI agent found the trick." };
+  var url = SignalShare.BASE + "/research/" + A.id + "/";
+  var caption = SignalShare.articleCaption(A.title, A.subtitle, url);
+  window.__articleCaption = caption;
+  window.__articleUrl = url;
+  var spec = { title: A.title, line: A.subtitle, link: url, caption: caption,
+    tags: "#TheSignal " + SignalShare.topicHashtag(A.title + " " + A.subtitle),
+    image: SignalShare.cardImage({ type: "Article \u00b7 Research Notes", tech: "quantum", heading: A.title, body: A.subtitle, source: "Research Notes" }, A.id + ".png") };
+  window.__articleSpec = spec;
+  document.getElementById("artShare").appendChild(SignalShare.shareButton(spec));
+})();
+</script>
+<script src="../../assets/signal-listen.js?v=20261201b"></script>
+<script src="../../assets/signal-follow.js?v=20261126g"></script>
+<script src="../../assets/signal-shell.js?v=20261126k" defer></script>
+<footer class="signal-footer">
+  <div class="sf-follow"><span class="sf-label">Follow along</span><span class="sf-links"><a class="sf-link" href="https://www.linkedin.com/company/luzovi/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Luzovi</a><a class="sf-link" href="https://www.linkedin.com/in/thillairaj" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Thillai Raj</a><a class="sf-link" href="https://www.linkedin.com/showcase/qu-bits/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>QuBits · Quantum &amp; AI</a><a class="sf-link" href="https://www.linkedin.com/showcase/agentic-ai-architect/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Agentic AI Architect</a></span></div>
+  <p class="sf-copy">© 2026 The Signal</p>
+  <p class="sf-tag">Learn it. Then share it.</p>
+</footer>
+<script src="../../assets/version-check.js?v=2026-11-07.footer1"></script>
+</body>
+</html>

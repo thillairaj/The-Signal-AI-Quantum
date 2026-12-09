@@ -1,0 +1,11 @@
+<p><em>Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</em></p>
+
+<p>On December 8, BlueQubit and the RIKEN Center for Quantum Computing announced a quantum advantage result on Helios, Quantinuum's 98-qubit trapped-ion computer. The experiment measured the quantum butterfly effect, how a many-body system reacts to a local disturbance, using out-of-time-ordered correlators, known as OTOCs. The team says state-of-the-art classical simulation could not match the measurement. The paper was posted to arXiv on December 7, and most discoveries were made by Anthropic's AI agent, Claude.</p>
+
+<h3>The trick is a conservation law</h3>
+
+<p>OTOCs are a leading candidate for a verifiable quantum advantage, but they carry a known problem. Without a conservation law, the butterfly signal decays as the circuit deepens and falls below one hundredth by the time classical simulation becomes intractable. BlueQubit and RIKEN removed the trade-off with a U(1) charge conservation law, the rule that keeps electric charge from being created or destroyed. With it, the signal stays near order one, and the protocol needs about 1,000 times fewer repetitions. That efficiency makes the experiment practical on a trapped-ion machine, where runs are slow.</p>
+
+<h3>What advantage means here</h3>
+
+<p>The claim is modest, and the paper's title says so: heuristic quantum advantage. The team measured the fourth-order OTOC of one circuit as a function of its initial charge on Helios. The circuit is solvable at the dilute and nearly full extremes, which calibrated a one-parameter error mitigation, and classically challenging in between, where the processor beat Pauli-path and tensor-network simulation. This is not a useful computation yet. The value is the method: conservation laws govern the nuclear spins NMR instruments probe and the electrons that carry charge through materials, so the same experiment could help read NMR data and model new materials. An AI agent found most of the discoveries, with the team steering and verifying. The bottleneck is moving from hardware to ideas, and the ideas are now partly machine made.</p>
