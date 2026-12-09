@@ -1,44 +1,8 @@
 {
-  "updated": "2026-12-09T13:59:00+05:30",
-  "next_update": "2026-12-09T16:00:00+05:30",
+  "updated": "2026-12-09T15:59:00+05:30",
+  "next_update": "2026-12-09T18:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-08-02",
-      "published": "2026-12-08T14:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "NHN Payco",
-      "headline": "NHN Payco breach exposes data of about 6 million members",
-      "what": "NHN Payco, the South Korean payment service, said on Tuesday that a breach exposed personal data belonging to about 5.7 million individual members and about 360,000 merchant members. The data included names, addresses, mobile phone numbers and bank account numbers, with identity numbers and ID document copies also exposed for some members. The attack ran from 29 November to 5 December and used a flaw in an infrastructure service provided by NHN Cloud, which disclosed its own breach a day earlier. Payco said login and payment passwords and card details were not taken, and police have opened an investigation.",
-      "why": "Payco is one of South Korea's widely used payment services, and the breach reached bank account numbers and identity documents for millions of people. It followed a breach at its cloud provider that used a flaw in Nvidia graphics drivers, showing how one cloud incident can spread to the services running on it.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "CNA",
-          "url": "https://www.channelnewsasia.com/business/south-korea-nhn-payco-data-breach-6627271"
-        },
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-08-03",
-      "published": "2026-12-08T14:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Woolworths",
-      "headline": "Woolworths shuts down website and online shopping after second breach",
-      "what": "Woolworths, which runs Australia's largest supermarket chain, has shut down its website and online shopping after detecting a second cybersecurity incident. The company told the Australian Securities Exchange it took services offline to isolate affected systems, and said stores remain open with in-store shopping unaffected. The shutdown covers Woolworths supermarkets in Australia and New Zealand, BIG W and Milkrun, plus its Everyday Rewards service. It follows a breach disclosed last week that reached personal data of up to 14 million customers. A threat actor has claimed the latest attack and is offering what it says is data on more than 10 million people for sale.",
-      "why": "Woolworths serves about 24 million customers a week, so taking its website and online shopping offline is a major disruption for Australian shoppers. It is the second incident at the retailer in a week, and the company is working with the Australian Signals Directorate and other agencies to establish the full impact.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-08-04",
       "published": "2026-12-08T16:00:00+05:30",
