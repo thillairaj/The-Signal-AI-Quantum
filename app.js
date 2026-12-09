@@ -179,7 +179,29 @@ function renderTracks(eps) {
   requestAnimationFrame(refreshTrackRail);
 }
 
+/* Episode text pages (Dec 7, 2026): data/transcripts.json maps an episode
+   id to its reading page. Episodes in the map get a Text button; episodes
+   without a saved script get none. A missing map simply means no buttons. */
+let transcriptsMap = null;
+let transcriptsPromise = null;
+function ensureTranscripts() {
+  if (transcriptsPromise) return;
+  transcriptsPromise = fetch("data/transcripts.json", { cache: "no-store" })
+    .then(r => (r.ok ? r.json() : {}))
+    .catch(() => ({}))
+    .then(m => {
+      transcriptsMap = m || {};
+      if (podcastViewEl && !podcastViewEl.hidden) renderPodcast();
+    });
+}
+function textBtn(a) {
+  return transcriptsMap && transcriptsMap[a.id]
+    ? `<a class="pod-text-btn" href="${transcriptsMap[a.id]}">Text</a>`
+    : "";
+}
+
 function renderPodcast() {
+  ensureTranscripts();
   const eps = allArticles
     .filter(a => a.category === "Podcast" && a.audio_url)
     .sort((a, b) => new Date(b.published) - new Date(a.published));
@@ -228,6 +250,7 @@ function renderPodcast() {
       <h3>${escapeHtml(episodeParts(latest).heading)}</h3>
       <p class="pod-meta">${escapeHtml(episodeParts(latest).facts)}</p>
       <audio controls preload="none" src="${AUDIO_PROXY + encodeURIComponent(latest.audio_url)}"></audio>
+      ${textBtn(latest)}
       <div class="pod-share-slot" data-share-for="${latest.id}"></div>
     </div>`;
   }
@@ -240,6 +263,7 @@ function renderPodcast() {
         <p class="pod-row-meta">${escapeHtml(episodeParts(a).facts)}</p>
       </div>
       <audio controls preload="none" src="${AUDIO_PROXY + encodeURIComponent(a.audio_url)}"></audio>
+      ${textBtn(a)}
       <div class="pod-share-slot" data-share-for="${a.id}"></div>
     </div>`).join("") + `
     <div class="pager">
@@ -257,7 +281,7 @@ function episodeSpec(a) {
   return { title: parts.heading, line: parts.facts, link,
     caption: SignalShare.podcastCaption(parts.heading, parts.facts, link),
     tags: "#TheSignal #Podcast",
-    image: SignalShare.cardImage({ type: parts.cardType, tech: SignalShare.techForSeries(a.source), pill: a.source, heading: parts.heading, body: SignalShare.episodeBody(a.summary, a.title), source: a.source }, a.id + ".png") };
+    image: SignalShare.cardImage({ type: parts.cardType, tech: SignalShare.techForSeries(a.source), pill: a.source, heading: parts.heading, body: SignalShare.episodeBody(a.summary, a.title), source: a.source, cover: SignalShare.coverForSeries(a.source) }, a.id + ".png") };
 }
 
 function mountPodShares(eps) {

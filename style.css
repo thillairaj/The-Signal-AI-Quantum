@@ -542,10 +542,22 @@ body[data-view="research"] .feed-only { display: none; }
 .pod-row-title { font-weight: 600; margin: 0 0 0.25rem; font-size: 0.95rem; }
 .pod-row-meta { color: var(--muted); font-size: 0.8rem; margin: 0; }
 .pod-row audio { width: 220px; flex-shrink: 0; }
+.pod-text-btn {
+  flex-shrink: 0;
+  padding: 7px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.pod-featured .pod-text-btn { display: inline-block; margin-top: 0.8rem; }
 
 @media (max-width: 780px) {
   .pod-row { flex-direction: column; align-items: stretch; }
   .pod-row audio { width: 100%; }
+  .pod-text-btn { align-self: flex-start; }
 }
 
 /* ---------- Research Notes ---------- */

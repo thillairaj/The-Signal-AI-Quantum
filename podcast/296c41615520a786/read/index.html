@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quantinuum&#x27;s GPU-guided fault tolerance, Riverlane&#x27;s $140M error-correction round, and eight tech giants back faster post-quantum migration · The Signal</title>
+<meta name="description" content="Read the full text of Quantum Intelligence · Episode 8 · 7 Dec 2026 · 6:11 on The Signal.">
+<link rel="canonical" href="https://signal.luzovi.com/podcast/296c41615520a786/read/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal">
+<meta property="og:title" content="Quantinuum&#x27;s GPU-guided fault tolerance, Riverlane&#x27;s $140M error-correction round, and eight tech giants back faster post-quantum migration">
+<meta property="og:description" content="Read the full text of Quantum Intelligence · Episode 8 · 7 Dec 2026 · 6:11 on The Signal.">
+<meta property="og:url" content="https://signal.luzovi.com/podcast/296c41615520a786/read/">
+<meta property="og:image" content="https://signal.luzovi.com/assets/podcast-covers/quantum-intelligence.png">
+<link rel="stylesheet" href="../../../style.css">
+<style>
+.ap-wrap{max-width:1060px;margin:0 auto;padding:28px 18px 40px}
+.ap-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+.ap-brand{font-family:Georgia,'Times New Roman',serif;font-size:22px;font-weight:700;color:var(--text,#171b24);text-decoration:none}
+.ap-brand em{color:var(--gold-deep,#a8842f);font-style:italic}
+.ap-back{font-size:13.5px;color:var(--gold-deep,#a8842f);text-decoration:none}
+.ap-foot{max-width:1060px;margin:0 auto;padding:18px;border-top:1px solid var(--line,rgba(127,140,160,.3));display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted,#6b7280)}
+.ap-foot a{color:var(--muted)}
+.ep-player{width:100%;margin:14px 0 6px}
+.ep-text-head{font-family:Georgia,'Times New Roman',serif;font-size:21px;margin:26px 0 6px;color:var(--text,#171b24)}
+.ep-text p{font-size:16.5px;line-height:1.7;color:var(--text,#171b24);margin:0 0 14px}
+.ep-text p strong{color:var(--gold-deep,#a8842f)}
+</style>
+</head>
+<body>
+<div class="ap-wrap">
+  <header class="ap-head">
+    <a class="ap-brand" href="../../../">The <em>Signal</em></a>
+    <a class="ap-back" href="../">← Back to the episode</a>
+  </header>
+  <p class="research-kicker">THE SIGNAL · PODCAST · QUANTUM INTELLIGENCE · EPISODE TEXT</p>
+  <h1 class="research-title">Quantinuum&#x27;s GPU-guided fault tolerance, Riverlane&#x27;s $140M error-correction round, and eight tech giants back faster post-quantum migration</h1>
+  <p class="research-date"><span class="sg-t sg-t-quantum">Quantum Intelligence</span> · Episode 8 · 7 Dec 2026 · 6:11</p>
+  <div class="research-share" id="epShare"></div>
+  <div class="research-layout">
+    <div class="research-main">
+      <audio class="ep-player" controls preload="none" src="https://signal-audio-proxy.raj-thillai.workers.dev/?u=https%3A%2F%2Fmuse.ai%2Fpodcasts%2Fmedia%2F1248297608376725%2Fe94514d7-438c-4486-b16c-5a6c5b6bd1cd%2Fep-9602d805-02f2-49c0-b797-47e7d597d687.mp3"></audio>
+      <h2 class="ep-text-head">Episode text</h2>
+      <div class="ep-text">
+        <p><strong>Alex:</strong> Welcome to Quantum Intelligence, your weekly quantum briefing. Today is Monday, December seventh, two thousand twenty-six. I&#x27;m Alex. This week, Quantinuum ran a fault-tolerant quantum calculation steered live by a graphics processor, and eight of the world&#x27;s biggest technology companies jointly called for a faster move to post-quantum encryption.</p>
+        <p><strong>Alex:</strong> Our lead story is Quantinuum&#x27;s fault-tolerance milestone. On December second, the company reported what it calls the industry&#x27;s first universal fault-tolerant quantum computation guided by real-time graphics-processor decoding. The experiment ran on its ninety-eight-qubit Helios processor, with error-correction decisions made on an NVIDIA Grace Hopper graphics processor. The computation used a code called Bring&#x27;s code, which packs eight logical qubits into thirty physical qubits, and it required seven measurement-based decisions during the run, creating a hundred and twenty-eight possible paths. At each decision point, the decoder analysed the error data and returned its answer in time for the machine to choose its next step, with a median response of one point one seven milliseconds. In a separate test, graphics-processor decoding cut the logical error rate from about ten point eight percent to about zero point seven two percent per layer of operations, roughly fifteen times lower.</p>
+        <p><strong>Alex:</strong> Why it matters: a fault-tolerant quantum computer must spot and fix errors while the calculation is still running, and the decoding work grows steeply as machines get bigger. This result shows a graphics processor can keep up with one of the most demanding error-correction workflows demonstrated so far. The honest caveats: this is a company paper, not yet peer reviewed, and the accuracy in the most complex test was modest, about sixty-five percent for the three target logical qubits. Still, it is a real hardware result, and it strengthens Quantinuum&#x27;s path to Apollo, its fully fault-tolerant machine planned for twenty twenty-nine.</p>
+        <p><strong>Alex:</strong> Our second story is about money flowing into error correction. On November thirtieth, Cambridge-based Riverlane raised a hundred and forty million dollars in a Series D funding round, valuing the company above one point two billion dollars. The round was led by Planet First Partners, and the investor list is a telling mix: NVIDIA and AMD Ventures on the classical-computing side, and Rigetti Computing, which put in fifteen million dollars of its own. Rigetti plans to connect Riverlane&#x27;s Deltaflow error-correction system to its hundred-and-eight-qubit Cepheus machine. Riverlane&#x27;s decoder works in under a microsecond per correction round, and the company says its system can deliver up to ten thousand times more error-free operations from the same qubits, a company figure that has not been independently verified.</p>
+        <p><strong>Alex:</strong> Why it matters: error correction is becoming a business in its own right, not just a research problem. When chip makers like NVIDIA and AMD invest alongside a quantum hardware company, it signals that the industry&#x27;s bottleneck has moved from building qubits to keeping them honest.</p>
+        <p><strong>Alex:</strong> And a brief note on post-quantum cryptography. On December second, eight major technology companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, issued a rare joint statement backing United States government guidance to move to the National Institute of Standards and Technology&#x27;s post-quantum cryptography standards, and to accelerate the migration as soon as possible. The same day, the National Security Agency urged operators of national security systems to speed up the transition immediately. The statement sets no new deadline and names no product, but the context matters: the government said frontier AI models have shown they can solve some previously unsolved maths problems, and AI companies have disclosed discoveries affecting some cryptography in use today. Cloudflare, for its part, moved its target for being fully post-quantum from twenty twenty-nine to twenty twenty-seven. The Institute&#x27;s own timeline deprecates today&#x27;s quantum-vulnerable algorithms after twenty thirty and disallows them after twenty thirty-five.</p>
+        <p><strong>Alex:</strong> Our concept of the week is the quantum low-density parity-check code, the kind of code at the heart of our lead story. To understand it, start with the old way. The surface code, the workhorse of error correction, protects one logical qubit with roughly a thousand physical qubits, like hiring a thousand bodyguards for one person. A low-density parity-check code, known as an L D P C code, shares the protection across many logical qubits at once. Bring&#x27;s code, the one Quantinuum used this week, stores eight logical qubits in just thirty physical qubits. Each check looks at only a few qubits, so the checks stay cheap, but they overlap in a clever pattern, so an error in any one qubit shows up in several checks at once, and the decoder can pinpoint it. Think of it as a neighbourhood watch where every house is watched by several neighbours, and a broken window is reported by more than one of them. The payoff is enormous if it works at scale: far fewer physical qubits per logical qubit, which means smaller, cheaper fault-tolerant machines. The catch is that these codes are harder to build and decode, which is exactly why a graphics processor steering the decoding in real time is such a big deal.</p>
+        <p><strong>Alex:</strong> That&#x27;s your quantum week. See you next Monday.</p>
+      </div>
+    </div>
+    <aside class="research-rail">
+      <img src="../../../assets/podcast-covers/quantum-intelligence.png" alt="Quantum Intelligence cover" style="width:100%;border-radius:12px">
+    </aside>
+  </div>
+</div>
+<footer class="ap-foot">
+  <span>The Signal · Podcasts</span>
+  <a href="../../../#podcast">All episodes</a>
+</footer>
+<script src="../../../assets/signal-share.js?v=20261209a"></script>
+<script>
+(function () {
+  var E = { id: "296c41615520a786", title: "Quantinuum's GPU-guided fault tolerance, Riverlane's $140M error-correction round, and eight tech giants back faster post-quantum migration", line: "Episode 8 \u00b7 7 Dec 2026", series: "Quantum Intelligence", ep: "Episode 8 \u00b7 7 Dec 2026" };
+  var url = SignalShare.BASE + "/podcast/" + E.id + "/read/";
+  var caption = SignalShare.podcastCaption(E.title, E.line, url);
+  var spec = { title: E.title, line: E.line, link: url, caption: caption,
+    tags: "#TheSignal #Podcast",
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: "Read the full episode text on The Signal.", source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + "-read.png") };
+  document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
+})();
+</script>
+</body>
+</html>

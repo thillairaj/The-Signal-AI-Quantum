@@ -38,6 +38,16 @@ window.SignalShare = (function () {
       "Technology Learnings": "signal" };
     return map[series] || "signal";
   }
+  /* The series cover (podcast logo) for an episode's share card, drawn at
+     the card's top right when the spec carries one (Thillai, Dec 7, 2026:
+     a shared podcast image should show which series it belongs to). */
+  function coverForSeries(series) {
+    var map = { "Daily AI Intelligence": "daily-ai-intelligence",
+      "Quantum Intelligence": "quantum-intelligence",
+      "Technology Learnings": "technology-learnings" };
+    var slug = map[series];
+    return slug ? BASE + "/assets/podcast-covers/" + slug + ".png" : "";
+  }
   /* The body text for an episode's share card: the episode's published
      summary, with the feed's trailing "AI Generated" label removed (it is
      an attribution tag, not description prose, and must never print on a
@@ -84,9 +94,25 @@ window.SignalShare = (function () {
     x.arcTo(px, py, px + w, py, r);
     x.closePath();
   }
+  var coverCache = {};
+  function loadCover(url) {
+    if (coverCache[url]) return coverCache[url];
+    coverCache[url] = new Promise(function (resolve) {
+      var img = new Image();
+      var done = false;
+      var to = setTimeout(function () { if (!done) { done = true; resolve(null); } }, 4000);
+      img.onload = function () { if (!done) { done = true; clearTimeout(to); resolve(img); } };
+      img.onerror = function () { if (!done) { done = true; clearTimeout(to); resolve(null); } };
+      img.crossOrigin = "anonymous";
+      img.src = url;
+    });
+    return coverCache[url];
+  }
   function renderCard(card, size, theme) {
     var ready = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
-    return ready.then(function () {
+    var coverReady = card.cover ? loadCover(card.cover) : Promise.resolve(null);
+    return Promise.all([ready, coverReady]).then(function (res) {
+      var coverImg = res[1];
       var W = 1080, H = size === "1080x1080" ? 1080 : 1350;
       var square = H === 1080;
       var v = themeVars(theme, card.tech);
@@ -122,10 +148,25 @@ window.SignalShare = (function () {
         }
         typeText = typeText.replace(/[\s,.;:]+$/, "") + "\u2026";
       }
-      x.fillText(typeText, right, y + 38);
+      var coverSize = coverImg ? 168 : 0;
+      x.fillText(typeText, right, y + 38 + (coverImg ? coverSize + 34 : 0));
       x.textAlign = "left";
       try { x.letterSpacing = "0px"; } catch (e) {}
-      y += 44 + 70;
+      if (coverImg) {
+        var cx0 = right - coverSize, cy0 = y;
+        x.save();
+        roundRectPath(x, cx0, cy0, coverSize, coverSize, 20);
+        x.clip();
+        var iw = coverImg.naturalWidth || coverImg.width;
+        var ih = coverImg.naturalHeight || coverImg.height;
+        var sc = Math.max(coverSize / iw, coverSize / ih);
+        var dw = iw * sc, dh = ih * sc;
+        x.drawImage(coverImg, cx0 + (coverSize - dw) / 2, cy0 + (coverSize - dh) / 2, dw, dh);
+        x.restore();
+        roundRectPath(x, cx0, cy0, coverSize, coverSize, 20);
+        x.strokeStyle = v.line; x.lineWidth = 2; x.stroke();
+      }
+      y += 44 + 70 + (coverImg ? coverSize + 10 : 0);
       /* colour pill: the technology name */
       var pillText = card.pill || T.n;
       x.font = "700 24px Figtree, system-ui, sans-serif";
@@ -812,7 +853,7 @@ window.SignalShare = (function () {
   return {
     BASE: BASE, NOTICE: NOTICE, SIZES: SIZES, THEME_OPTIONS: THEME_OPTIONS,
     TECH: TECH, themeVars: themeVars, techForCategory: techForCategory,
-    techForSeries: techForSeries, episodeBody: episodeBody, renderCard: renderCard, cardImage: cardImage,
+    techForSeries: techForSeries, coverForSeries: coverForSeries, episodeBody: episodeBody, renderCard: renderCard, cardImage: cardImage,
     isMobile: isMobile, copy: copy, download: download,
     buildCaption: buildCaption, shareImage: shareImage,
     shareTextFlow: shareTextFlow, fillOptions: fillOptions,

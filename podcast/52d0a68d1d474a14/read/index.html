@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-found critical PHP flaws, Claude Duet launch, Nvidia container AI factories · The Signal</title>
+<meta name="description" content="Read the full text of Daily AI Intelligence · Episode 21 · 22 Oct 2026 · 4:53 on The Signal.">
+<link rel="canonical" href="https://signal.luzovi.com/podcast/52d0a68d1d474a14/read/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal">
+<meta property="og:title" content="AI-found critical PHP flaws, Claude Duet launch, Nvidia container AI factories">
+<meta property="og:description" content="Read the full text of Daily AI Intelligence · Episode 21 · 22 Oct 2026 · 4:53 on The Signal.">
+<meta property="og:url" content="https://signal.luzovi.com/podcast/52d0a68d1d474a14/read/">
+<meta property="og:image" content="https://signal.luzovi.com/assets/podcast-covers/daily-ai-intelligence.png">
+<link rel="stylesheet" href="../../../style.css">
+<style>
+.ap-wrap{max-width:1060px;margin:0 auto;padding:28px 18px 40px}
+.ap-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+.ap-brand{font-family:Georgia,'Times New Roman',serif;font-size:22px;font-weight:700;color:var(--text,#171b24);text-decoration:none}
+.ap-brand em{color:var(--gold-deep,#a8842f);font-style:italic}
+.ap-back{font-size:13.5px;color:var(--gold-deep,#a8842f);text-decoration:none}
+.ap-foot{max-width:1060px;margin:0 auto;padding:18px;border-top:1px solid var(--line,rgba(127,140,160,.3));display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted,#6b7280)}
+.ap-foot a{color:var(--muted)}
+.ep-player{width:100%;margin:14px 0 6px}
+.ep-text-head{font-family:Georgia,'Times New Roman',serif;font-size:21px;margin:26px 0 6px;color:var(--text,#171b24)}
+.ep-text p{font-size:16.5px;line-height:1.7;color:var(--text,#171b24);margin:0 0 14px}
+.ep-text p strong{color:var(--gold-deep,#a8842f)}
+</style>
+</head>
+<body>
+<div class="ap-wrap">
+  <header class="ap-head">
+    <a class="ap-brand" href="../../../">The <em>Signal</em></a>
+    <a class="ap-back" href="../">← Back to the episode</a>
+  </header>
+  <p class="research-kicker">THE SIGNAL · PODCAST · DAILY AI INTELLIGENCE · EPISODE TEXT</p>
+  <h1 class="research-title"><span class="sg-t sg-t-ai">AI-found critical PHP flaws, Claude Duet launch, Nvidia container AI factories</span></h1>
+  <p class="research-date"><span class="sg-t sg-t-ai">Daily AI Intelligence</span> · Episode 21 · 22 Oct 2026 · 4:53</p>
+  <div class="research-share" id="epShare"></div>
+  <div class="research-layout">
+    <div class="research-main">
+      <audio class="ep-player" controls preload="none" src="https://signal-audio-proxy.raj-thillai.workers.dev/?u=https%3A%2F%2Fmuse.ai%2Fpodcasts%2Fmedia%2F1248297608376725%2F94f09345-ad4a-4981-83dd-e3206bbf5c4e%2Fep-00c36dbf-7c22-4095-901d-67fb7a9c320d.mp3"></audio>
+      <h2 class="ep-text-head">Episode text</h2>
+      <div class="ep-text">
+        <p><strong>Luna:</strong> Today is Thursday, October twenty-second, twenty twenty-six. This podcast is brought to you by Thillai Raj Thanam Jeya Veera Raj. I&#x27;m Luna.</p>
+        <p><strong>Bhavesh:</strong> And I&#x27;m Bhavesh. Five minutes, starting now. The lead story: A I just caught one of the internet&#x27;s most dangerous bugs. OpenAI and Google disclosed yesterday that two critical P H P flaws — severity nine point two out of ten — allow unauthenticated remote code execution, and they have been hiding in P H P since two thousand four. That puts roughly seventy percent of the world&#x27;s websites at risk, twenty-four to thirty-three million sites. OpenAI&#x27;s Patch-the-Planet program found one with G P T five point six Sol; Google&#x27;s Wiz found the other with Gemini four Argon. Patches landed yesterday, and the N S A told organizations to patch immediately or take sites offline.</p>
+        <p><strong>Luna:</strong> The sharpest proof yet of A I as an autonomous vulnerability researcher — and note, this is new: last week&#x27;s Sol story was testnet spending; this time the agent is on the defensive side.</p>
+        <p><strong>Bhavesh:</strong> Anthropic launched Claude Duet yesterday — a standalone proactive agent app. Morning briefs from your connected apps, admin tasks handled, financial forecasts and even web apps built, working even when your devices are off. It runs on Opus five point five, supports six thousand-plus Marketplace connectors, and pays via Stripe Link and Shopify Shop Pay, with your approval for sensitive actions. A waitlisted research preview, U S only, for Pro and Max subscribers — Anthropic&#x27;s direct answer to OpenAI&#x27;s Dots and Meta&#x27;s Muse.</p>
+        <p><strong>Luna:</strong> Also from Anthropic: its Frontier Red Team had Claude scan twenty-five open-source projects and surface four hundred ninety-three attack-surface weaknesses. Mostly not confirmed exploits — but in OpenSSH the fixes removed about twenty percent of the code reachable by unauthenticated clients.</p>
+        <p><strong>Bhavesh:</strong> OpenAI is pushing ads hard. ChatGPT advertising expanded yesterday to twenty-six more countries, eighty-nine total, with a one-billion-dollar annualized run rate and over a hundred thousand advertisers. Free and Go plans see ads; Plus, Pro and Enterprise stay ad-free.</p>
+        <p><strong>Luna:</strong> Google&#x27;s land grab: its Cloud Model Garden added OpenAI&#x27;s G P T six models — Astra, six point one Sol, six Luna — in private preview for enterprise customers. Google is now the only hyperscaler hosting Gemini, Claude, and OpenAI models on one platform. Also new: Gemini Personal Intelligence on Android Auto — opt-in, wired into Gmail, Calendar, Photos, Maps, YouTube and Search.</p>
+        <p><strong>Bhavesh:</strong> xAI — no significant new development today. Meta — no new Muse product news; but in earnings, Muse moved to the heart of Meta&#x27;s A I strategy, and Meta will issue a new Class C share class in January twenty twenty-seven to fund A I capital spending while keeping Zuckerberg&#x27;s control.</p>
+        <p><strong>Luna:</strong> Microsoft&#x27;s big one: Volkswagen Group is rolling Copilot out to over three hundred thirty thousand employees — three hundred thousand-plus monthly Copilot Chat users and twenty-six thousand employee-built agents in the past month.</p>
+        <p><strong>Bhavesh:</strong> Beyond the big six: N V I D I A at G T C Berlin unveiled the D S X Pod — shipping-container-sized, factory-built A I data centers with seven Vera Rubin racks, fully cabled and liquid-cooled at the factory, cutting deployment from about six months to fourteen days once site utilities are ready. Deliveries start early twenty twenty-seven. In the same week, Google open-sourced Torch T P U, a native PyTorch backend for T P Us, while Amazon open-sourced Torch Neuron for Trainium — both challenging N V I D I A&#x27;s C U D A software lock-in.</p>
+        <p><strong>Luna:</strong> Watch next: MiniMax&#x27;s M three point one Flash open weights land tomorrow — and a correction from yesterday&#x27;s list, N V I D I A&#x27;s Bolt E four B actually shipped October fifteenth. Also ahead: Mistral&#x27;s Large four open weights around October twenty-seventh, and the F C C vote on October twenty-ninth on Chinese labs&#x27; device testing.</p>
+        <p><strong>Bhavesh:</strong> That&#x27;s your five minutes. See you tomorrow morning.</p>
+      </div>
+    </div>
+    <aside class="research-rail">
+      <img src="../../../assets/podcast-covers/daily-ai-intelligence.png" alt="Daily AI Intelligence cover" style="width:100%;border-radius:12px">
+    </aside>
+  </div>
+</div>
+<footer class="ap-foot">
+  <span>The Signal · Podcasts</span>
+  <a href="../../../#podcast">All episodes</a>
+</footer>
+<script src="../../../assets/signal-share.js?v=20261209a"></script>
+<script>
+(function () {
+  var E = { id: "52d0a68d1d474a14", title: "AI-found critical PHP flaws, Claude Duet launch, Nvidia container AI factories", line: "Episode 21 \u00b7 22 Oct 2026", series: "Daily AI Intelligence", ep: "Episode 21 \u00b7 22 Oct 2026" };
+  var url = SignalShare.BASE + "/podcast/" + E.id + "/read/";
+  var caption = SignalShare.podcastCaption(E.title, E.line, url);
+  var spec = { title: E.title, line: E.line, link: url, caption: caption,
+    tags: "#TheSignal #Podcast",
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: "Read the full episode text on The Signal.", source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + "-read.png") };
+  document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
+})();
+</script>
+</body>
+</html>
