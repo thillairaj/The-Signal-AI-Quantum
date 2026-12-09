@@ -1,6 +1,95 @@
 {
-  "updated": "2026-12-09T21:59:05+05:30",
-  "next_update": "2026-12-10T00:00:00+05:30",
+  "updated": "2026-12-10T00:02:10+05:30",
+  "next_update": "2026-12-10T02:00:00+05:30",
   "delay_hours": 2,
-  "items": []
+  "items": [
+    {
+      "id": "live-2026-12-09-01",
+      "published": "2026-12-09T00:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Microsoft",
+      "headline": "Microsoft fixes a record 1,541 flaws in its December security update",
+      "what": "The December Patch Tuesday update addresses 1,541 vulnerabilities, the largest monthly total Microsoft has released. It includes 105 flaws rated Critical, two flaws that were publicly disclosed before a fix was ready, and two zero-day flaws already being used in attacks.",
+      "why": "The update covers Windows, Office, Azure services and developer tools, so systems that stay unpatched remain open to attacks that are already active. The exploited zero-days and the Critical remote code flaws are the ones to install first.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-09-02",
+      "published": "2026-12-09T04:00:00+05:30",
+      "category": "Industry",
+      "company": "Samsung",
+      "headline": "Samsung agrees to buy Modexus Solutions for 14.46 billion dollars",
+      "what": "Samsung Electronics has agreed to acquire Modexus Solutions, a United States heating, ventilation and air conditioning company, for 14.46 billion dollars in cash. Samsung will buy a 100 percent stake in Modexus, which supplies cooling equipment to large data centers, and aims to complete the deal in the third quarter of 2027 after shareholder and regulatory approvals.",
+      "why": "It is the largest acquisition Samsung has made, passing its 8 billion dollar purchase of Harman in 2017, and it gives Samsung a direct position in cooling systems for AI data centers, a market Samsung expects to reach 59 billion dollars by 2030.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Yonhap",
+          "url": "https://m-en.yna.co.kr/view/AEN20261209001451320"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-09-03",
+      "published": "2026-12-09T06:00:00+05:30",
+      "category": "Industry",
+      "company": "Apple",
+      "headline": "Apple App Store, Music and TV hit by service outage",
+      "what": "Apple services including the App Store, Apple Music, Apple TV and the iTunes Store were disrupted on December 9, with users reporting connection errors and trouble downloading apps, playing music and streaming video. Apple listed the affected services as having problems on its System Status page and said it was investigating. The disruption began at 7:37 pm Eastern Time on December 8.",
+      "why": "The outage hit several of Apple's most used consumer services at the same time, and Downdetector recorded more than 2,000 user reports, so customers could not reach purchases, subscriptions and media they had already paid for.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "NDTV",
+          "url": "https://www.ndtv.com/business-news/apple-outage-app-store-apple-music-tv-services-down-december-9-what-went-wrong-12437249"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-09-04",
+      "published": "2026-12-09T16:00:00+05:30",
+      "category": "Quantum",
+      "company": "Google",
+      "headline": "Google to place its first commercial quantum computer at MIT",
+      "what": "Google Quantum AI has signed its first commercial agreement to install a quantum computer on a customer site, at the Massachusetts Institute of Technology. Under the multi-year agreement, MIT will buy dedicated, on-premises access to a Google quantum computing system, which Google will build, deploy and operate at MIT's new Quantum Systems Laboratory. Installation is set to begin in 2027, ahead of the lab opening in 2028.",
+      "why": "It moves Google's quantum systems from experimental prototypes inside its own labs to a working scientific instrument at a university, giving researchers outside Google direct access to the hardware for experiments in physics, chemistry, materials and the life sciences.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Google blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/google-install-quantum-computer-mit-first-on-premises-deployment-2026-12-09/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-09-05",
+      "published": "2026-12-09T20:00:00+05:30",
+      "category": "AI",
+      "company": "Google",
+      "headline": "Google rolls out its Gemini agent to Workspace customers",
+      "what": "Google has started a global rollout of Gemini agent, its enterprise AI agent, to Google Workspace, where it is embedded in Gmail, Chat, Docs, Sheets and Slides to take on multi-step tasks from a high-level goal. Google also launched minis, smaller custom agents that users create with a natural-language prompt for recurring work such as onboarding and weekly reports, and added an admin console for IT teams to manage agents, models and spending.",
+      "why": "The rollout puts an AI agent that works across company data and tools such as Microsoft 365, Salesforce and Slack in front of Workspace business users, and the new minis let teams build focused agents without writing code.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "9to5Google",
+          "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+        }
+      ]
+    }
+  ]
 }
