@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T09:58:57+05:30",
-  "next_update": "2026-12-10T10:00:00+05:30",
+  "updated": "2026-12-10T12:04:46+05:30",
+  "next_update": "2026-12-10T14:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -36,6 +36,82 @@
         {
           "label": "9to5Google",
           "url": "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-09-06",
+      "published": "2026-12-09T22:00:00+05:30",
+      "category": "Policy",
+      "company": "Meta",
+      "headline": "UK regulator opens investigation into Meta over rival AI agents on WhatsApp",
+      "what": "The UK Competition and Markets Authority has opened an investigation into whether Meta is limiting rival AI agents on WhatsApp while giving its own agent, Muse, prominent placement in the app. The regulator said Meta launched Muse in the UK on 23 November and at the same time moved to restrict or withdraw WhatsApp access for several competing agents. It has told Meta it is minded to impose interim measures that would restore rival agents' access while the investigation runs.",
+      "why": "The case tests whether the biggest messaging app in the UK can favour its owner's AI agent over rivals at the moment AI agents are first reaching users, and the interim measures under consideration could force WhatsApp to reopen to competing agents during the investigation.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-2026-12-09/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-09-07",
+      "published": "2026-12-09T22:00:00+05:30",
+      "category": "AI",
+      "company": "OpenAI",
+      "headline": "ChatGPT gains new safeguards for conversations about violence",
+      "what": "OpenAI has added safeguards to ChatGPT for conversations that show persistent and concerning interest in violence toward other people, developed with the safety organisation Moonshot. ChatGPT can now show in-chat warnings, end a conversation, or pause a user's account, with the aim of intervening earlier when a conversation suggests a risk of real-world harm.",
+      "why": "The change adds active intervention to ChatGPT's safety tools at a time when regulators and the public are asking how AI chatbots should respond to users who discuss harming others, and it sets a pattern other chatbot makers may follow.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "OpenAI blog",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-10-01",
+      "published": "2026-12-10T06:00:00+05:30",
+      "category": "AI",
+      "company": "Canva",
+      "headline": "Canva launches Cora, an AI agent that designs across its whole platform",
+      "what": "Canva has launched Cora, an AI agent that works across its design platform, including presentations, documents, spreadsheets and websites. The agent understands Canva's formats and tools and can build and edit designs from a prompt, going further than the company's earlier AI features, which worked inside single design types.",
+      "why": "It brings an agent that can carry a task across different kinds of documents to one of the world's largest design platforms, and it shows how design software is moving from AI features inside tools toward agents that do the work across them.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-10-02",
+      "published": "2026-12-10T10:00:00+05:30",
+      "category": "Industry",
+      "company": "Nscale",
+      "headline": "Nscale pauses work on its $45 billion Anthropic data centre as financing stalls",
+      "what": "Nscale, the UK AI infrastructure company backed by Nvidia, has begun a managed wind-down of construction at its Monarch Compute Campus in West Virginia, the site built to supply computing power to Anthropic under a contract worth about $45 billion over six years. The company said full financing for the project is not yet secured and current market conditions are making it take longer, and it expects financing to close in the first quarter of 2027. On the same day, Nscale and software startup Anyscale agreed to end their $1.65 billion acquisition deal and work together on a joint service instead.",
+      "why": "The pause is the clearest sign yet that financing, rather than demand, is becoming the bottleneck for parts of the AI build-out, and it puts pressure on a flagship project that Anthropic can walk away from if funding or delivery slips.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Wall Street Journal",
+          "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c"
+        },
+        {
+          "label": "Morningstar",
+          "url": "https://www.morningstar.com/news/dow-jones/2026120910761/nscale-pauses-anthropic-data-center-project-amid-cash-crunch"
         }
       ]
     }
