@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 01:34:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:36:35 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ServiceNow releases an open protocol for sharing what AI agents learn</title>
+      <link>https://signal.luzovi.com/brief/2026-12-10/07/</link>
+      <guid isPermaLink="false">brief-2026-12-10-07</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>ServiceNow has released the Craft Sharing Protocol, an open protocol that records the fixes people and AI agents work out on the job so other teams and agents can reuse them. Each record, called a craft, captures what worked, why it worked and when it applies, and a named person must approve every step of creating, sharing and updating one. Twenty nine launch partners including Accenture, Deloitte, Google Cloud and IBM will pilot the protocol, which ships with a Claude Code plugin and a command line client. Why it matters for tech: Agent know-how usually vanishes when a chat session ends, so a shared and governed record means the next agent facing the same problem starts from the fix instead of from scratch.</description>
+      <content:encoded><![CDATA[<p>ServiceNow has released the Craft Sharing Protocol, an open protocol that records the fixes people and AI agents work out on the job so other teams and agents can reuse them. Each record, called a craft, captures what worked, why it worked and when it applies, and a named person must approve every step of creating, sharing and updating one. Twenty nine launch partners including Accenture, Deloitte, Google Cloud and IBM will pilot the protocol, which ships with a Claude Code plugin and a command line client.</p><p><strong>Why it matters for tech:</strong> Agent know-how usually vanishes when a chat session ends, so a shared and governed record means the next agent facing the same problem starts from the fix instead of from scratch.</p><p>Source: </p><ul><li><a href="https://www.servicenow.com/community/developer-blog/introducing-the-craft-sharing-protocol-an-open-protocol-for/ba-p/3628415">ServiceNow</a></li><li><a href="https://thenewstack.io/servicenow-craft-sharing-protocol/">The New Stack</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cloudflare open sources a rebuilt security audit skill for AI coding agents</title>
+      <link>https://signal.luzovi.com/brief/2026-12-10/08/</link>
+      <guid isPermaLink="false">brief-2026-12-10-08</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Cloudflare has released a new open source version of its security audit skill, a tool that uses AI models to review code for vulnerabilities. The rebuilt version moves most of the work into code rather than leaving it to the model, splits code into small units for review, and checks every finding back against the source. Cloudflare says the first version became the most starred security skill on GitHub with over 80,000 stars, and a full audit of a typical service costs about 15 to 100 dollars in model spend. Why it matters for tech: AI agents are writing code faster than humans can review it, so an audit tool that runs on any frontier model gives small teams a way to check that code before it ships.</description>
+      <content:encoded><![CDATA[<p>Cloudflare has released a new open source version of its security audit skill, a tool that uses AI models to review code for vulnerabilities. The rebuilt version moves most of the work into code rather than leaving it to the model, splits code into small units for review, and checks every finding back against the source. Cloudflare says the first version became the most starred security skill on GitHub with over 80,000 stars, and a full audit of a typical service costs about 15 to 100 dollars in model spend.</p><p><strong>Why it matters for tech:</strong> AI agents are writing code faster than humans can review it, so an audit tool that runs on any frontier model gives small teams a way to check that code before it ships.</p><p>Source: </p><ul><li><a href="https://blog.cloudflare.com/new-security-audit-skill/">Cloudflare Blog</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Microsoft opens its Taiwan North Azure region to all customers</title>
       <link>https://signal.luzovi.com/brief/2026-12-09/05/</link>

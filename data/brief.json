@@ -7013,6 +7013,219 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "id": "brief-2026-12-10-01",
+     "category": "AI",
+     "company": "Google",
+     "headline": "Google rolls out its Gemini agent to every Workspace customer",
+     "summary": "Google has started a global rollout of Gemini agent, its enterprise AI agent, to organisations of all sizes, with the agent built into Google Workspace apps including Gmail, Docs and Sheets. The agent takes on multi-step work from a high-level goal, and users can also build smaller specialised agents called minis. It is tuned for the Gemini 4 Neon model and can also work with third-party models including Anthropic Claude, with OpenAI models to follow in preview.",
+     "why": "It puts a general-purpose agent inside the tools office workers already open every day, so the test now is whether people hand it real multi-step work instead of single prompts.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "Google Cloud Blog",
+       "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/"
+      },
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-10-02",
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI publishes measured water and power use for a typical ChatGPT query",
+     "summary": "OpenAI has published its first measured estimate of the water and electricity used to answer ChatGPT and Codex queries, based on real requests and data centre records from July 2026. A typical query used 0.33 watt-hours of electricity and 0.002 millilitres of water at the data centre, while the average query used 2.9 watt-hours and 0.97 millilitres because a small number of long tasks use far more. The figures cover just over a quarter of OpenAI's inference capacity for one month and leave out training, API traffic and chip manufacturing.",
+     "why": "Measured numbers replace the widely repeated guesses about AI's resource use, and they give regulators and customers a baseline to judge data centre plans against.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "OpenAI",
+       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-10-03",
+     "category": "AI",
+     "company": "Anthropic",
+     "headline": "Claude can now keep working while a slow tool call finishes",
+     "summary": "Anthropic has launched async tools for Claude, generally available in the Messages API and in public beta in Claude Managed Agents. An application can now mark a tool result as still running, so Claude moves on to other work and picks up the result when it arrives, instead of waiting on every call. The feature works with Claude Opus 4.8 and newer models across the Claude Platform, AWS, Google Cloud and Microsoft Foundry.",
+     "why": "Long tool calls no longer freeze an agent mid-task, which matters for agents that run builds, tests and searches that take minutes.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "Claude by Anthropic",
+       "url": "https://claude.com/resources/articles/async-tools"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-10-04",
+     "category": "Quantum",
+     "company": "IonQ",
+     "headline": "IonQ and Honeywell Aerospace push quantum navigation toward real flights",
+     "summary": "IonQ and Honeywell Aerospace have signed a memorandum of understanding to advance quantum navigation systems that help aircraft navigate where GPS is unavailable or disrupted. The work builds on earlier test flights of quantum sensors on Honeywell's Embraer 170 test aircraft and a quantum gyroscope sent to space on Boeing's X-37B. The companies are now exploring a second flight test of the sensor unit and a test aboard military aircraft.",
+     "why": "GPS jamming and spoofing are a live problem for aviation, and quantum inertial sensors offer a way to navigate without any satellite signal at all.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "IonQ",
+       "url": "https://ionq.com/news/ionq-and-honeywell-aerospace-expand-partnership-to-advance-next-generation-quantum-navigation-for-national-security"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-10-05",
+     "category": "Quantum",
+     "company": "Google",
+     "headline": "Google to install its first commercial quantum computer at MIT",
+     "summary": "Google Quantum AI has signed its first commercial agreement to place a quantum computer on a customer site, at MIT's new Quantum Systems Laboratory. Under the multi-year agreement MIT is buying dedicated on-premises access to a Google quantum system, which Google will build, deploy and operate. Installation begins in 2027, and researchers will use the machine for work in physics, chemistry, materials and the life sciences.",
+     "why": "Google's quantum systems move from prototypes inside its own labs to a working instrument at a university, giving researchers outside Google direct access to the hardware.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "Google blog",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/"
+      },
+      {
+       "label": "Reuters",
+       "url": "https://www.reuters.com/technology/google-install-quantum-computer-mit-first-on-premises-deployment-2026-12-09/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-10-06",
+     "category": "Quantum",
+     "company": "Ethereum Foundation",
+     "headline": "Ethereum Foundation puts quantum defence first with a 2027 upgrade in view",
+     "summary": "The Ethereum Foundation has made defence against quantum and AI-related cryptographic threats its top priority and is backing a network upgrade in the first quarter of 2027. The proposed Hegota upgrade would let users adopt quantum-resistant digital signatures, and developers are already testing them on the Daisugi experimental network. The foundation described the shift as war mode and said staff across the organisation would be redirected to the work even if other projects slow down.",
+     "why": "Ethereum's account signatures rest on maths a powerful quantum computer could one day break, so the network is moving to new signatures before that becomes practical.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "Ethereum Foundation blog",
+       "url": "https://blog.ethereum.org/2026/12/08/pqai-2"
+      },
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/09/ethereum-foundation-enters-war-mode-backs-q1-2027-quantum-security-upgrade/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-10-07",
+     "category": "Cloud & DevOps",
+     "company": "ServiceNow",
+     "headline": "ServiceNow releases an open protocol for sharing what AI agents learn",
+     "summary": "ServiceNow has released the Craft Sharing Protocol, an open protocol that records the fixes people and AI agents work out on the job so other teams and agents can reuse them. Each record, called a craft, captures what worked, why it worked and when it applies, and a named person must approve every step of creating, sharing and updating one. Twenty nine launch partners including Accenture, Deloitte, Google Cloud and IBM will pilot the protocol, which ships with a Claude Code plugin and a command line client.",
+     "why": "Agent know-how usually vanishes when a chat session ends, so a shared and governed record means the next agent facing the same problem starts from the fix instead of from scratch.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "ServiceNow",
+       "url": "https://www.servicenow.com/community/developer-blog/introducing-the-craft-sharing-protocol-an-open-protocol-for/ba-p/3628415"
+      },
+      {
+       "label": "The New Stack",
+       "url": "https://thenewstack.io/servicenow-craft-sharing-protocol/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-10-08",
+     "category": "Cloud & DevOps",
+     "company": "Cloudflare",
+     "headline": "Cloudflare open sources a rebuilt security audit skill for AI coding agents",
+     "summary": "Cloudflare has released a new open source version of its security audit skill, a tool that uses AI models to review code for vulnerabilities. The rebuilt version moves most of the work into code rather than leaving it to the model, splits code into small units for review, and checks every finding back against the source. Cloudflare says the first version became the most starred security skill on GitHub with over 80,000 stars, and a full audit of a typical service costs about 15 to 100 dollars in model spend.",
+     "why": "AI agents are writing code faster than humans can review it, so an audit tool that runs on any frontier model gives small teams a way to check that code before it ships.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "Cloudflare Blog",
+       "url": "https://blog.cloudflare.com/new-security-audit-skill/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-10-09",
+     "category": "Cybersecurity",
+     "company": "HashiCorp",
+     "headline": "HashiCorp suspends its Terraform cloud service after finding unauthorised access",
+     "summary": "HashiCorp has suspended its HCP Terraform cloud service after finding unauthorised access inside the environment, in an update to the security bulletin covering the earlier compromise of its build systems. The company has not said when attackers got in, whether customer data was accessed, or whether the cloud access is connected to the stolen release-signing credentials reported earlier in the week. Self-managed versions of HashiCorp products are not affected, and the company says it has found no evidence that published releases were compromised.",
+     "why": "Terraform state files often hold passwords, keys and network maps in plain text, so a breach of the hosted service puts customer infrastructure details at risk until HashiCorp says otherwise.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+      },
+      {
+       "label": "HashiCorp bulletin",
+       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-10-10",
+     "category": "Cybersecurity",
+     "company": "Microsoft",
+     "headline": "Critical IIS flaw under active attack days after Microsoft patched it",
+     "summary": "A critical flaw in Microsoft Internet Information Services and ASP.NET, dubbed NemesIIS, is being exploited in the wild days after Microsoft patched it in its December updates. The flaw, tracked as CVE-2026-142748 and rated 9.8 out of 10, lets an unauthenticated attacker run code with a single web request, gaining system privileges on Exchange servers. GreyNoise recorded nearly 220 attack events starting late on December 8, and researchers at Huntress say attackers hit about 400 IIS servers across 200 organisations.",
+     "why": "The flaw sits in the default setup of a web server that runs millions of sites and corporate apps, and exploitation began within hours of the technical details going public.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+      },
+      {
+       "label": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-10-11",
+     "category": "Cybersecurity",
+     "company": "CISA",
+     "headline": "CISA adds six exploited flaws to its must-fix list, including WhatsApp and IIS",
+     "summary": "CISA has added six vulnerabilities to its Known Exploited Vulnerabilities catalog after finding evidence of active exploitation. The six cover WhatsApp, the Linux kernel, Cisco Secure Email Gateway, Microsoft .NET Framework, and two F5 products, including the NemesIIS flaw in IIS. Federal civilian agencies must fix catalogued flaws on exposed systems under the binding directive on risk-based patching, and CISA urges all organisations to treat the list the same way.",
+     "why": "A catalog entry means attackers are already using the flaw, so it moves the vulnerability from a patch to prioritise to a patch to apply now.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-10-12",
+     "category": "Policy",
+     "company": "New York",
+     "headline": "New York used AI to find 516 rules to rewrite, and published the list",
+     "summary": "New York Governor Kathy Hochul has announced 516 proposed changes to state rules across 42 agencies, after officials used AI tools to screen about 18 million words of state law and regulation. The package covers 371 regulation updates and 145 fee changes, including rules that still require physical photos, mailed copies and in-person appearances. Agency experts reviewed the AI findings and added their own candidates, and the state has opened a public site listing every proposed change.",
+     "why": "It is a working example of a government using AI to review its own rulebook, with human experts checking the machine's suggestions before anything changes.",
+     "source_date": "2026-12-09",
+     "sources": [
+      {
+       "label": "Governor of New York",
+       "url": "https://www.governor.ny.gov/news/cutting-red-tape-governor-hochul-announces-over-500-reforms-part-nation-leading-regulatory"
+      },
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

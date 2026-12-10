@@ -4,8 +4,35 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 01:34:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:36:35 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google rolls out its Gemini agent to every Workspace customer</title>
+      <link>https://signal.luzovi.com/brief/2026-12-10/01/</link>
+      <guid isPermaLink="false">brief-2026-12-10-01</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google has started a global rollout of Gemini agent, its enterprise AI agent, to organisations of all sizes, with the agent built into Google Workspace apps including Gmail, Docs and Sheets. The agent takes on multi-step work from a high-level goal, and users can also build smaller specialised agents called minis. It is tuned for the Gemini 4 Neon model and can also work with third-party models including Anthropic Claude, with OpenAI models to follow in preview. Why it matters for tech: It puts a general-purpose agent inside the tools office workers already open every day, so the test now is whether people hand it real multi-step work instead of single prompts.</description>
+      <content:encoded><![CDATA[<p>Google has started a global rollout of Gemini agent, its enterprise AI agent, to organisations of all sizes, with the agent built into Google Workspace apps including Gmail, Docs and Sheets. The agent takes on multi-step work from a high-level goal, and users can also build smaller specialised agents called minis. It is tuned for the Gemini 4 Neon model and can also work with third-party models including Anthropic Claude, with OpenAI models to follow in preview.</p><p><strong>Why it matters for tech:</strong> It puts a general-purpose agent inside the tools office workers already open every day, so the test now is whether people hand it real multi-step work instead of single prompts.</p><p>Source: </p><ul><li><a href="https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/">Google Cloud Blog</a></li><li><a href="https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis">The Verge</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI publishes measured water and power use for a typical ChatGPT query</title>
+      <link>https://signal.luzovi.com/brief/2026-12-10/02/</link>
+      <guid isPermaLink="false">brief-2026-12-10-02</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>OpenAI has published its first measured estimate of the water and electricity used to answer ChatGPT and Codex queries, based on real requests and data centre records from July 2026. A typical query used 0.33 watt-hours of electricity and 0.002 millilitres of water at the data centre, while the average query used 2.9 watt-hours and 0.97 millilitres because a small number of long tasks use far more. The figures cover just over a quarter of OpenAI's inference capacity for one month and leave out training, API traffic and chip manufacturing. Why it matters for tech: Measured numbers replace the widely repeated guesses about AI's resource use, and they give regulators and customers a baseline to judge data centre plans against.</description>
+      <content:encoded><![CDATA[<p>OpenAI has published its first measured estimate of the water and electricity used to answer ChatGPT and Codex queries, based on real requests and data centre records from July 2026. A typical query used 0.33 watt-hours of electricity and 0.002 millilitres of water at the data centre, while the average query used 2.9 watt-hours and 0.97 millilitres because a small number of long tasks use far more. The figures cover just over a quarter of OpenAI's inference capacity for one month and leave out training, API traffic and chip manufacturing.</p><p><strong>Why it matters for tech:</strong> Measured numbers replace the widely repeated guesses about AI's resource use, and they give regulators and customers a baseline to judge data centre plans against.</p><p>Source: </p><ul><li><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">OpenAI</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude can now keep working while a slow tool call finishes</title>
+      <link>https://signal.luzovi.com/brief/2026-12-10/03/</link>
+      <guid isPermaLink="false">brief-2026-12-10-03</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Anthropic has launched async tools for Claude, generally available in the Messages API and in public beta in Claude Managed Agents. An application can now mark a tool result as still running, so Claude moves on to other work and picks up the result when it arrives, instead of waiting on every call. The feature works with Claude Opus 4.8 and newer models across the Claude Platform, AWS, Google Cloud and Microsoft Foundry. Why it matters for tech: Long tool calls no longer freeze an agent mid-task, which matters for agents that run builds, tests and searches that take minutes.</description>
+      <content:encoded><![CDATA[<p>Anthropic has launched async tools for Claude, generally available in the Messages API and in public beta in Claude Managed Agents. An application can now mark a tool result as still running, so Claude moves on to other work and picks up the result when it arrives, instead of waiting on every call. The feature works with Claude Opus 4.8 and newer models across the Claude Platform, AWS, Google Cloud and Microsoft Foundry.</p><p><strong>Why it matters for tech:</strong> Long tool calls no longer freeze an agent mid-task, which matters for agents that run builds, tests and searches that take minutes.</p><p>Source: </p><ul><li><a href="https://claude.com/resources/articles/async-tools">Claude by Anthropic</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Google launches Nano Banana 3, an image model built for precise editing</title>
       <link>https://signal.luzovi.com/brief/2026-12-09/01/</link>

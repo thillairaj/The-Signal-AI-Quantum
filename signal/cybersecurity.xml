@@ -4,8 +4,35 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 01:34:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:36:35 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>HashiCorp suspends its Terraform cloud service after finding unauthorised access</title>
+      <link>https://signal.luzovi.com/brief/2026-12-10/09/</link>
+      <guid isPermaLink="false">brief-2026-12-10-09</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>HashiCorp has suspended its HCP Terraform cloud service after finding unauthorised access inside the environment, in an update to the security bulletin covering the earlier compromise of its build systems. The company has not said when attackers got in, whether customer data was accessed, or whether the cloud access is connected to the stolen release-signing credentials reported earlier in the week. Self-managed versions of HashiCorp products are not affected, and the company says it has found no evidence that published releases were compromised. Why it matters for tech: Terraform state files often hold passwords, keys and network maps in plain text, so a breach of the hosted service puts customer infrastructure details at risk until HashiCorp says otherwise.</description>
+      <content:encoded><![CDATA[<p>HashiCorp has suspended its HCP Terraform cloud service after finding unauthorised access inside the environment, in an update to the security bulletin covering the earlier compromise of its build systems. The company has not said when attackers got in, whether customer data was accessed, or whether the cloud access is connected to the stolen release-signing credentials reported earlier in the week. Self-managed versions of HashiCorp products are not affected, and the company says it has found no evidence that published releases were compromised.</p><p><strong>Why it matters for tech:</strong> Terraform state files often hold passwords, keys and network maps in plain text, so a breach of the hosted service puts customer infrastructure details at risk until HashiCorp says otherwise.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/">BleepingComputer</a></li><li><a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844">HashiCorp bulletin</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Critical IIS flaw under active attack days after Microsoft patched it</title>
+      <link>https://signal.luzovi.com/brief/2026-12-10/10/</link>
+      <guid isPermaLink="false">brief-2026-12-10-10</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>A critical flaw in Microsoft Internet Information Services and ASP.NET, dubbed NemesIIS, is being exploited in the wild days after Microsoft patched it in its December updates. The flaw, tracked as CVE-2026-142748 and rated 9.8 out of 10, lets an unauthenticated attacker run code with a single web request, gaining system privileges on Exchange servers. GreyNoise recorded nearly 220 attack events starting late on December 8, and researchers at Huntress say attackers hit about 400 IIS servers across 200 organisations. Why it matters for tech: The flaw sits in the default setup of a web server that runs millions of sites and corporate apps, and exploitation began within hours of the technical details going public.</description>
+      <content:encoded><![CDATA[<p>A critical flaw in Microsoft Internet Information Services and ASP.NET, dubbed NemesIIS, is being exploited in the wild days after Microsoft patched it in its December updates. The flaw, tracked as CVE-2026-142748 and rated 9.8 out of 10, lets an unauthenticated attacker run code with a single web request, gaining system privileges on Exchange servers. GreyNoise recorded nearly 220 attack events starting late on December 8, and researchers at Huntress say attackers hit about 400 IIS servers across 200 organisations.</p><p><strong>Why it matters for tech:</strong> The flaw sits in the default setup of a web server that runs millions of sites and corporate apps, and exploitation began within hours of the technical details going public.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/">BleepingComputer</a></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog">CISA</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>CISA adds six exploited flaws to its must-fix list, including WhatsApp and IIS</title>
+      <link>https://signal.luzovi.com/brief/2026-12-10/11/</link>
+      <guid isPermaLink="false">brief-2026-12-10-11</guid>
+      <pubDate>Thu, 10 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>CISA has added six vulnerabilities to its Known Exploited Vulnerabilities catalog after finding evidence of active exploitation. The six cover WhatsApp, the Linux kernel, Cisco Secure Email Gateway, Microsoft .NET Framework, and two F5 products, including the NemesIIS flaw in IIS. Federal civilian agencies must fix catalogued flaws on exposed systems under the binding directive on risk-based patching, and CISA urges all organisations to treat the list the same way. Why it matters for tech: A catalog entry means attackers are already using the flaw, so it moves the vulnerability from a patch to prioritise to a patch to apply now.</description>
+      <content:encoded><![CDATA[<p>CISA has added six vulnerabilities to its Known Exploited Vulnerabilities catalog after finding evidence of active exploitation. The six cover WhatsApp, the Linux kernel, Cisco Secure Email Gateway, Microsoft .NET Framework, and two F5 products, including the NemesIIS flaw in IIS. Federal civilian agencies must fix catalogued flaws on exposed systems under the binding directive on risk-based patching, and CISA urges all organisations to treat the list the same way.</p><p><strong>Why it matters for tech:</strong> A catalog entry means attackers are already using the flaw, so it moves the vulnerability from a patch to prioritise to a patch to apply now.</p><p>Source: </p><ul><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog">CISA</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>AGCO cyberattack halts some precision farming production and delays orders</title>
       <link>https://signal.luzovi.com/brief/2026-12-09/06/</link>
