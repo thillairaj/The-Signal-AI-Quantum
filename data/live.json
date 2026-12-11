@@ -1,27 +1,6 @@
 {
-  "updated": "2026-12-11T20:00:00+05:30",
-  "next_update": "2026-12-11T22:00:00+05:30",
+  "updated": "2026-12-11T22:00:00+05:30",
+  "next_update": "2026-12-12T00:00:00+05:30",
   "delay_hours": 2,
-  "items": [
-    {
-      "id": "live-2026-12-10-08",
-      "published": "2026-12-10T20:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Fortinet",
-      "headline": "Critical Fortinet management flaw under active attack joins CISA must fix list",
-      "what": "CISA added CVE-2026-147577 to its Known Exploited Vulnerabilities catalogue on 10 December, with a 13 December deadline for United States federal agencies. Fortinet says the improper authentication flaw in the FortiManager and FortiAnalyzer administrative interface, rated 9.6, was found being exploited in the wild, and fixes are available in versions 8.0.3 and 7.6.9.",
-      "why": "FortiManager is the console many organisations use to manage their firewalls, so an unauthenticated path to run commands on it puts the wider network defence at risk until patched.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Fortinet advisory FG-IR-26-290",
-          "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290"
-        },
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
-        }
-      ]
-    }
-  ]
+  "items": []
 }
