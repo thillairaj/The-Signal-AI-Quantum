@@ -4,8 +4,26 @@
     <title>Signal Brief · Quantum</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 01:36:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:28:05 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/quantum.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>JPMorganChase and Infleqtion group simulated mortgage loans with 30 logical qubits</title>
+      <link>https://signal.luzovi.com/brief/2026-12-11/04/</link>
+      <guid isPermaLink="false">brief-2026-12-11-04</guid>
+      <pubDate>Fri, 11 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Infleqtion and JPMorganChase used all 30 logical qubits of Infleqtion's Sqale computer to group nine simulated home loans into three mortgage pools that meet set balance requirements. The best valid grouping reached 89.7 percent of the highest total value possible in the model. An error-detection method that reconstructs missing measurements raised the number of fully valid results from 13 to 22 across 9,105 runs. Why it matters for tech: The test is small and simulated, but it measures logical qubits on a finance-shaped optimisation problem with a known best answer to compare against.</description>
+      <content:encoded><![CDATA[<p>Infleqtion and JPMorganChase used all 30 logical qubits of Infleqtion's Sqale computer to group nine simulated home loans into three mortgage pools that meet set balance requirements. The best valid grouping reached 89.7 percent of the highest total value possible in the model. An error-detection method that reconstructs missing measurements raised the number of fully valid results from 13 to 22 across 9,105 runs.</p><p><strong>Why it matters for tech:</strong> The test is small and simulated, but it measures logical qubits on a finance-shaped optimisation problem with a known best answer to compare against.</p><p>Source: </p><ul><li><a href="https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/">The Quantum Insider</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Classiq and ParityQC cut quantum circuit depth by designing for the chip layout</title>
+      <link>https://signal.luzovi.com/brief/2026-12-11/05/</link>
+      <guid isPermaLink="false">brief-2026-12-11-05</guid>
+      <pubDate>Fri, 11 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Classiq and ParityQC have completed the first phase of their EUREKA project, testing ParityQC's connectivity-aware quantum Fourier transform inside Classiq's synthesis engine. On an eight-qubit benchmark arranged on a 3 by 3 grid with nearest-neighbour connections, circuit depth fell from 94 layers to 36 and two-qubit gates from 76 to 63. The companies say the gains also carried over to a quantum adder circuit, and the next phase covers diagonal operators used in optimisation and simulation. Why it matters for tech: Qubit layout is a hard constraint on real hardware, so compilers that design around it from the start can run the same algorithm in far fewer steps.</description>
+      <content:encoded><![CDATA[<p>Classiq and ParityQC have completed the first phase of their EUREKA project, testing ParityQC's connectivity-aware quantum Fourier transform inside Classiq's synthesis engine. On an eight-qubit benchmark arranged on a 3 by 3 grid with nearest-neighbour connections, circuit depth fell from 94 layers to 36 and two-qubit gates from 76 to 63. The companies say the gains also carried over to a quantum adder circuit, and the next phase covers diagonal operators used in optimisation and simulation.</p><p><strong>Why it matters for tech:</strong> Qubit layout is a hard constraint on real hardware, so compilers that design around it from the start can run the same algorithm in far fewer steps.</p><p>Source: </p><ul><li><a href="https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/">The Quantum Insider</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>IonQ and Honeywell Aerospace push quantum navigation toward real flights</title>
       <link>https://signal.luzovi.com/brief/2026-12-10/04/</link>

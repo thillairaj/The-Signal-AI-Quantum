@@ -7226,6 +7226,203 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "id": "brief-2026-12-11-01",
+     "category": "AI",
+     "company": "Google",
+     "headline": "Google releases Gemini Transcribe models for voice agents and long recordings",
+     "summary": "Google has released Gemini Transcribe Live 1 for real-time streaming and Gemini Transcribe 1 for batch audio up to eight hours long, with word-level timestamps. The live model supports 88 languages and the batch model 93, and both accept up to 1,000 custom terms so names, account codes and specialist vocabulary are recognised correctly. Google reports a 2.6 percent streaming word error rate for the live model and 2.2 percent for batch transcription on Artificial Analysis benchmarks.",
+     "why": "Transcription accuracy on noisy phone lines decides whether voice agents can handle real calls, and custom vocabulary is what makes names and codes survive the trip.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "Google DeepMind",
+       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-11-02",
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI tests its model on rebuilding molecular structures from microscope data",
+     "summary": "OpenAI and Ligo Biosciences have published CryoAnalysisBench, a set of 100 tasks covering map reconstruction, atomic model building and local resolution improvement from cryo-electron microscopy data. GPT-6.2 Astra approached or matched expert results on some simpler structures, in some runs writing its own analysis software instead of using specialist packages, and finished some analyses in a few hours. OpenAI notes the model still made early decisions that hurt later stages on harder complexes.",
+     "why": "Cryo-EM analysis can take weeks of expert time, so an agent that reliably carries part of that workflow changes how many structures a lab can work through.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "OpenAI",
+       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-11-03",
+     "category": "AI",
+     "company": "Google",
+     "headline": "Google's SynthID Detector now checks content credentials as well as watermarks",
+     "summary": "Google's SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside SynthID watermarks from Google and partners including OpenAI, NVIDIA, Kakao, Apple and HeyGen. Google Cloud has also made its Verify AI API generally available for images, combining content credentials and broader AI image detection in one API. The change puts two different provenance signals in a single check instead of separate tools.",
+     "why": "Provenance checks only help if they are easy to run, and combining watermark and credential checks in one place lowers that barrier for newsrooms and platforms.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "Google AI Blog",
+       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-11-04",
+     "category": "Quantum",
+     "company": "Infleqtion",
+     "headline": "JPMorganChase and Infleqtion group simulated mortgage loans with 30 logical qubits",
+     "summary": "Infleqtion and JPMorganChase used all 30 logical qubits of Infleqtion's Sqale computer to group nine simulated home loans into three mortgage pools that meet set balance requirements. The best valid grouping reached 89.7 percent of the highest total value possible in the model. An error-detection method that reconstructs missing measurements raised the number of fully valid results from 13 to 22 across 9,105 runs.",
+     "why": "The test is small and simulated, but it measures logical qubits on a finance-shaped optimisation problem with a known best answer to compare against.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-11-05",
+     "category": "Quantum",
+     "company": "Classiq",
+     "headline": "Classiq and ParityQC cut quantum circuit depth by designing for the chip layout",
+     "summary": "Classiq and ParityQC have completed the first phase of their EUREKA project, testing ParityQC's connectivity-aware quantum Fourier transform inside Classiq's synthesis engine. On an eight-qubit benchmark arranged on a 3 by 3 grid with nearest-neighbour connections, circuit depth fell from 94 layers to 36 and two-qubit gates from 76 to 63. The companies say the gains also carried over to a quantum adder circuit, and the next phase covers diagonal operators used in optimisation and simulation.",
+     "why": "Qubit layout is a hard constraint on real hardware, so compilers that design around it from the start can run the same algorithm in far fewer steps.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-11-06",
+     "category": "Cloud & DevOps",
+     "company": "Cloudflare",
+     "headline": "Cloudflare Artifacts reaches general availability at 40 million Git repositories",
+     "summary": "Cloudflare has made Artifacts, its Git repository platform, generally available to all customers including the free tier. The service has grown to more than 40 million repositories in about 90 days, with over 500,000 new repositories created a day, driven largely by platforms and agents spinning up a repository per project or task. Each repository runs in its own Durable Object with embedded SQLite storage, and Cloudflare says it rewrote its Git engine from Zig to TypeScript during the growth.",
+     "why": "Agent-driven development is changing Git usage from a few large repositories to millions of small short-lived ones, and the infrastructure has to match that pattern.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "Cloudflare Blog",
+       "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-11-07",
+     "category": "Cybersecurity",
+     "company": "Fortinet",
+     "headline": "Critical FortiManager flaw is being exploited, CISA sets a December 13 deadline",
+     "summary": "Fortinet has warned that attackers are exploiting CVE-2026-147577, a critical authentication bypass scored 9.6 in FortiManager and FortiAnalyzer that lets an unauthenticated attacker run code through crafted HTTP or HTTPS requests. CISA added the flaw to its Known Exploited Vulnerabilities catalog and gave federal agencies until December 13 to address it. Fixes are available in versions 8.0.3 and 7.6.9, and Fortinet lists a file dropped on compromised devices as an indicator to check for.",
+     "why": "FortiManager sits at the centre of many firewall estates, so a bypass in its admin interface puts the management plane itself in attackers' hands.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+      },
+      {
+       "label": "CISA",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-11-08",
+     "category": "Cybersecurity",
+     "company": "Dragos",
+     "headline": "TurnTag malware changed controller settings at more than 100 US water utilities",
+     "summary": "Dragos has detailed TurnTag, malware used in a July campaign against internet-exposed Rockwell Automation controllers that impacted more than 100 water utilities in the United States. The tool needs no credentials or vulnerability exploit: it uses legitimate industrial protocol commands to overwrite controller tag values, and Dragos says attackers altered values in 97 percent of targeted controllers. Observed changes included starting pumps and valves, extending or disabling alarms and moving operating limits, and one utility went offline while others switched to manual operation.",
+     "why": "The campaign shows exposed industrial controllers can be manipulated with ordinary protocol commands, which makes network exposure itself the vulnerability to fix.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-11-09",
+     "category": "Industry",
+     "company": "Meta",
+     "headline": "Meta launches Muse for Small Business in Australia with new business connectors",
+     "summary": "Meta has launched Muse for Small Business in Australia, adding connectors for Xero, Hootsuite, HubSpot, Adobe, Gusto and Zendesk alongside existing tools such as Shopify, Canva and Google Workspace. The agent keeps working after the app is closed and asks for approval before it publishes, sends or spends on the owner's behalf. Owners can also connect Instagram professional accounts, Facebook Pages and Meta ad accounts through Meta Business Manager in one step.",
+     "why": "Small business agents live or die on the tools they connect to, and accounting, marketing and support connectors in one place is the practical test of usefulness.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "Meta Newsroom",
+       "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-11-10",
+     "category": "Industry",
+     "company": "IBM",
+     "headline": "IBM projects nearly $5 billion in annual quantum business by 2030",
+     "summary": "At its Quantum Day investor event in New York, IBM said it projects nearly $5 billion in annual quantum book of business by 2030 and $30 billion in annual quantum revenue potential within a decade. The company says about 350 organisations run workloads on its quantum systems, and it plans to link two Nighthawk processors into a system of more than 1,000 qubits in 2027. IBM also restated its plan to invest more than $10 billion in quantum computing over five years.",
+     "why": "IBM has put dated revenue figures on its quantum roadmap, which gives customers and competitors a concrete claim to track against delivery.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "IBM via PR Newswire",
+       "url": "https://www.prnewswire.com/news-releases/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade-302963544.html"
+      },
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-11-11",
+     "category": "Policy",
+     "company": "Cloudflare",
+     "headline": "Cloudflare says it will withdraw its 1.1.1.1 DNS resolver from Belgium on January 2",
+     "summary": "Cloudflare has announced that on January 2, 2027 it will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. The company cites a Brussels commercial court order, sought by rightsholders DAZN and The 12th Player, directing Cloudflare, Google and Cisco to block allegedly infringing websites through their public resolvers, with penalties of 100,000 euros per day of noncompliance. Cloudflare says it has appealed the order and has contacted the Centre for Cybersecurity Belgium about the change.",
+     "why": "A court order aimed at piracy sites has led a global DNS provider to withdraw a core internet service from one country, and users there need to change resolvers before the date.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "Cloudflare Blog",
+       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-11-12",
+     "category": "Policy",
+     "company": "European Investment Bank Group",
+     "headline": "EIB Group approves 12.5 billion euros in financing, including 4 billion for technology",
+     "summary": "The European Investment Bank Group has approved 12.5 billion euros in new financing, including a 4 billion euro package under its TechEU programme for artificial intelligence, quantum and semiconductor technologies, robotics and space. The approvals include up to 300 million euros for the European Commission's Scaleup Europe Fund and 1.5 billion euros in venture debt for companies in strategic technology sectors. The boards also approved an investment in Innovation Industries IV, a fund focused on semiconductors, photonics and advanced computing.",
+     "why": "The approvals put public European capital behind scale-up financing for AI, quantum and chips, the stage where European technology firms often raise abroad instead.",
+     "source_date": "2026-12-10",
+     "sources": [
+      {
+       "label": "European Investment Fund",
+       "url": "https://www.eif.org/press/all/eib-group-approves-first-investment-under-expanded-european-tech-champions-initiative-as-part-of-eur12-5-billion-financing-package"
+      },
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/10/eib-group-approves-up-to-e300-million-for-scaleup-europe-fund/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

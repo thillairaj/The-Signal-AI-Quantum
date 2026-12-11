@@ -4,8 +4,35 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 01:36:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:28:05 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google releases Gemini Transcribe models for voice agents and long recordings</title>
+      <link>https://signal.luzovi.com/brief/2026-12-11/01/</link>
+      <guid isPermaLink="false">brief-2026-12-11-01</guid>
+      <pubDate>Fri, 11 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google has released Gemini Transcribe Live 1 for real-time streaming and Gemini Transcribe 1 for batch audio up to eight hours long, with word-level timestamps. The live model supports 88 languages and the batch model 93, and both accept up to 1,000 custom terms so names, account codes and specialist vocabulary are recognised correctly. Google reports a 2.6 percent streaming word error rate for the live model and 2.2 percent for batch transcription on Artificial Analysis benchmarks. Why it matters for tech: Transcription accuracy on noisy phone lines decides whether voice agents can handle real calls, and custom vocabulary is what makes names and codes survive the trip.</description>
+      <content:encoded><![CDATA[<p>Google has released Gemini Transcribe Live 1 for real-time streaming and Gemini Transcribe 1 for batch audio up to eight hours long, with word-level timestamps. The live model supports 88 languages and the batch model 93, and both accept up to 1,000 custom terms so names, account codes and specialist vocabulary are recognised correctly. Google reports a 2.6 percent streaming word error rate for the live model and 2.2 percent for batch transcription on Artificial Analysis benchmarks.</p><p><strong>Why it matters for tech:</strong> Transcription accuracy on noisy phone lines decides whether voice agents can handle real calls, and custom vocabulary is what makes names and codes survive the trip.</p><p>Source: </p><ul><li><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">Google DeepMind</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI tests its model on rebuilding molecular structures from microscope data</title>
+      <link>https://signal.luzovi.com/brief/2026-12-11/02/</link>
+      <guid isPermaLink="false">brief-2026-12-11-02</guid>
+      <pubDate>Fri, 11 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>OpenAI and Ligo Biosciences have published CryoAnalysisBench, a set of 100 tasks covering map reconstruction, atomic model building and local resolution improvement from cryo-electron microscopy data. GPT-6.2 Astra approached or matched expert results on some simpler structures, in some runs writing its own analysis software instead of using specialist packages, and finished some analyses in a few hours. OpenAI notes the model still made early decisions that hurt later stages on harder complexes. Why it matters for tech: Cryo-EM analysis can take weeks of expert time, so an agent that reliably carries part of that workflow changes how many structures a lab can work through.</description>
+      <content:encoded><![CDATA[<p>OpenAI and Ligo Biosciences have published CryoAnalysisBench, a set of 100 tasks covering map reconstruction, atomic model building and local resolution improvement from cryo-electron microscopy data. GPT-6.2 Astra approached or matched expert results on some simpler structures, in some runs writing its own analysis software instead of using specialist packages, and finished some analyses in a few hours. OpenAI notes the model still made early decisions that hurt later stages on harder complexes.</p><p><strong>Why it matters for tech:</strong> Cryo-EM analysis can take weeks of expert time, so an agent that reliably carries part of that workflow changes how many structures a lab can work through.</p><p>Source: </p><ul><li><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai">OpenAI</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google's SynthID Detector now checks content credentials as well as watermarks</title>
+      <link>https://signal.luzovi.com/brief/2026-12-11/03/</link>
+      <guid isPermaLink="false">brief-2026-12-11-03</guid>
+      <pubDate>Fri, 11 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google's SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside SynthID watermarks from Google and partners including OpenAI, NVIDIA, Kakao, Apple and HeyGen. Google Cloud has also made its Verify AI API generally available for images, combining content credentials and broader AI image detection in one API. The change puts two different provenance signals in a single check instead of separate tools. Why it matters for tech: Provenance checks only help if they are easy to run, and combining watermark and credential checks in one place lowers that barrier for newsrooms and platforms.</description>
+      <content:encoded><![CDATA[<p>Google's SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside SynthID watermarks from Google and partners including OpenAI, NVIDIA, Kakao, Apple and HeyGen. Google Cloud has also made its Verify AI API generally available for images, combining content credentials and broader AI image detection in one API. The change puts two different provenance signals in a single check instead of separate tools.</p><p><strong>Why it matters for tech:</strong> Provenance checks only help if they are easy to run, and combining watermark and credential checks in one place lowers that barrier for newsrooms and platforms.</p><p>Source: </p><ul><li><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google AI Blog</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Google rolls out its Gemini agent to every Workspace customer</title>
       <link>https://signal.luzovi.com/brief/2026-12-10/01/</link>

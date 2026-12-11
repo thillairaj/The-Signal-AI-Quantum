@@ -4,8 +4,26 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 01:36:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:28:05 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Critical FortiManager flaw is being exploited, CISA sets a December 13 deadline</title>
+      <link>https://signal.luzovi.com/brief/2026-12-11/07/</link>
+      <guid isPermaLink="false">brief-2026-12-11-07</guid>
+      <pubDate>Fri, 11 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Fortinet has warned that attackers are exploiting CVE-2026-147577, a critical authentication bypass scored 9.6 in FortiManager and FortiAnalyzer that lets an unauthenticated attacker run code through crafted HTTP or HTTPS requests. CISA added the flaw to its Known Exploited Vulnerabilities catalog and gave federal agencies until December 13 to address it. Fixes are available in versions 8.0.3 and 7.6.9, and Fortinet lists a file dropped on compromised devices as an indicator to check for. Why it matters for tech: FortiManager sits at the centre of many firewall estates, so a bypass in its admin interface puts the management plane itself in attackers' hands.</description>
+      <content:encoded><![CDATA[<p>Fortinet has warned that attackers are exploiting CVE-2026-147577, a critical authentication bypass scored 9.6 in FortiManager and FortiAnalyzer that lets an unauthenticated attacker run code through crafted HTTP or HTTPS requests. CISA added the flaw to its Known Exploited Vulnerabilities catalog and gave federal agencies until December 13 to address it. Fixes are available in versions 8.0.3 and 7.6.9, and Fortinet lists a file dropped on compromised devices as an indicator to check for.</p><p><strong>Why it matters for tech:</strong> FortiManager sits at the centre of many firewall estates, so a bypass in its admin interface puts the management plane itself in attackers' hands.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/">BleepingComputer</a></li><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>TurnTag malware changed controller settings at more than 100 US water utilities</title>
+      <link>https://signal.luzovi.com/brief/2026-12-11/08/</link>
+      <guid isPermaLink="false">brief-2026-12-11-08</guid>
+      <pubDate>Fri, 11 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Dragos has detailed TurnTag, malware used in a July campaign against internet-exposed Rockwell Automation controllers that impacted more than 100 water utilities in the United States. The tool needs no credentials or vulnerability exploit: it uses legitimate industrial protocol commands to overwrite controller tag values, and Dragos says attackers altered values in 97 percent of targeted controllers. Observed changes included starting pumps and valves, extending or disabling alarms and moving operating limits, and one utility went offline while others switched to manual operation. Why it matters for tech: The campaign shows exposed industrial controllers can be manipulated with ordinary protocol commands, which makes network exposure itself the vulnerability to fix.</description>
+      <content:encoded><![CDATA[<p>Dragos has detailed TurnTag, malware used in a July campaign against internet-exposed Rockwell Automation controllers that impacted more than 100 water utilities in the United States. The tool needs no credentials or vulnerability exploit: it uses legitimate industrial protocol commands to overwrite controller tag values, and Dragos says attackers altered values in 97 percent of targeted controllers. Observed changes included starting pumps and valves, extending or disabling alarms and moving operating limits, and one utility went offline while others switched to manual operation.</p><p><strong>Why it matters for tech:</strong> The campaign shows exposed industrial controllers can be manipulated with ordinary protocol commands, which makes network exposure itself the vulnerability to fix.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>HashiCorp suspends its Terraform cloud service after finding unauthorised access</title>
       <link>https://signal.luzovi.com/brief/2026-12-10/09/</link>

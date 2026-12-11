@@ -4,8 +4,17 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 01:36:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:28:05 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cloudflare Artifacts reaches general availability at 40 million Git repositories</title>
+      <link>https://signal.luzovi.com/brief/2026-12-11/06/</link>
+      <guid isPermaLink="false">brief-2026-12-11-06</guid>
+      <pubDate>Fri, 11 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Cloudflare has made Artifacts, its Git repository platform, generally available to all customers including the free tier. The service has grown to more than 40 million repositories in about 90 days, with over 500,000 new repositories created a day, driven largely by platforms and agents spinning up a repository per project or task. Each repository runs in its own Durable Object with embedded SQLite storage, and Cloudflare says it rewrote its Git engine from Zig to TypeScript during the growth. Why it matters for tech: Agent-driven development is changing Git usage from a few large repositories to millions of small short-lived ones, and the infrastructure has to match that pattern.</description>
+      <content:encoded><![CDATA[<p>Cloudflare has made Artifacts, its Git repository platform, generally available to all customers including the free tier. The service has grown to more than 40 million repositories in about 90 days, with over 500,000 new repositories created a day, driven largely by platforms and agents spinning up a repository per project or task. Each repository runs in its own Durable Object with embedded SQLite storage, and Cloudflare says it rewrote its Git engine from Zig to TypeScript during the growth.</p><p><strong>Why it matters for tech:</strong> Agent-driven development is changing Git usage from a few large repositories to millions of small short-lived ones, and the infrastructure has to match that pattern.</p><p>Source: </p><ul><li><a href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/">Cloudflare Blog</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>ServiceNow releases an open protocol for sharing what AI agents learn</title>
       <link>https://signal.luzovi.com/brief/2026-12-10/07/</link>
