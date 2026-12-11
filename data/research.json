@@ -1,6 +1,29 @@
 {
   "articles": [
     {
+      "id": "2026-12-11-kv-cache-ssd",
+      "title": "What Is a KV Cache, and Why Is It Moving Onto SSDs?",
+      "subtitle": "Memory, not maths, now limits AI serving.",
+      "date": "2026-12-11",
+      "kind": "Brief",
+      "card": "research/cards/edition-25.webp",
+      "body": "research/articles/2026-12-11-kv-cache-ssd.html",
+      "sources": [
+        {
+          "label": "MiniMax: MFlashKV, accelerator kernels reading and writing 4 KiB NVMe blocks (GitHub, Dec 2026)",
+          "url": "https://github.com/MiniMax-AI/MFlashKV"
+        },
+        {
+          "label": "Business Wire: Tensormesh Expands its Platform with Enhanced KV Cache Features (Dec 10, 2026)",
+          "url": "https://www.businesswire.com/news/home/20261210778210/en/Tensormesh-Expands-its-Platform-with-Enhanced-KV-Cache-Features-Integrations-with-Red-Hat-OpenShift-SUSE-Rancher-Prime-and-Datadog"
+        },
+        {
+          "label": "LMCache: Architecture Overview, multi-tier KV cache storage",
+          "url": "https://docs.lmcache.ai/developer_guide/architecture.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-bluequbit-riken-butterfly-effect",
       "title": "Did BlueQubit and RIKEN Just Measure a Quantum Advantage?",
       "subtitle": "A butterfly effect test on Helios ran 1,000 times more efficiently, and an AI agent found the trick.",
@@ -705,5 +728,5 @@
       "title": "Where Does Value Accrue in the AI Stack?"
     }
   ],
-  "generated_at": "2026-12-09T04:16:23.773382+00:00"
+  "generated_at": "2026-12-11T04:15:52.917194+00:00"
 }

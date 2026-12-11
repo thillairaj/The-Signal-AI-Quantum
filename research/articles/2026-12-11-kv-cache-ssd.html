@@ -1,0 +1,17 @@
+<p><em>Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</em></p>
+
+<p>MiniMax this week open sourced MFlashKV, letting kernels read and write 4 KiB blocks directly on NVMe SSDs. On December 10, Tensormesh shipped Platform V1.1 to manage placement across memory tiers. Both concern the KV cache.</p>
+
+<h3>What the cache holds</h3>
+
+<p>In a transformer, every token produces a key and a value vector at every layer. For the next token, the model compares its query against earlier keys and blends the matching values. Recomputing them for the whole conversation at every step would waste effort, so the engine stores them: that store is the KV cache.</p>
+
+<p>It grows with context and concurrent sessions: two vectors, times layers, KV heads, head dimension and bytes per value. At 80 layers, 8 KV heads, dimension 128 and 16-bit precision, that is about 320 KiB per token. A 100,000-token session carries 31 GiB, so across hundreds of agent sessions the cache, not the weights, decides how many users a GPU can serve.</p>
+
+<h3>Why it is moving to cheaper memory</h3>
+
+<p>The cache lives in HBM, the fast, scarce memory beside the GPU. Tiering breaks that link: the active set stays on the GPU, recent chunks sit in CPU memory, colder chunks go to SSD or remote storage for prefetch or reuse across requests sharing a prompt prefix. LMCache documents this; Tensormesh sells tooling for it.</p>
+
+<p>MiniMax goes further, the GPU driving the SSD queues itself. It estimates HBM at $220 per GB against $1.25 for SSD, and says a 768-session M4 replay matched all-HBM at 14.2 milliseconds median per output token. Those are MiniMax figures, not independently reproduced, and the code released is the transport engine only: the model must be trained to predict which blocks to fetch early, or SSD latency stalls decoding.</p>
+
+<p>As contexts lengthen, scarcity shifts from arithmetic to cache placement, and whoever manages it well serves more tokens from the same hardware.</p>
