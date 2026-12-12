@@ -4,8 +4,26 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 01:28:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:28:21 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Ryanair payment provider breach exposes data of about 500,000 passengers</title>
+      <link>https://signal.luzovi.com/brief/2026-12-12/09/</link>
+      <guid isPermaLink="false">brief-2026-12-12-09</guid>
+      <pubDate>Sat, 12 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Ryanair has disclosed that an unauthorised third party accessed the database of its payment service provider APEXX on or around December 3, 2026, exposing names, contact information and flight booking references for approximately 500,000 passengers. Ryanair says no payment information was compromised and its own IT systems were not affected, and it has suspended payment processing through APEXX and restricted online changes to affected bookings. APEXX says independent security specialists have confirmed the incident is contained, and Ryanair has reported it to Ireland's Data Protection Commission. Why it matters for tech: Booking references plus contact details are enough material for convincing phishing, so affected passengers face risk even though card data was not exposed.</description>
+      <content:encoded><![CDATA[<p>Ryanair has disclosed that an unauthorised third party accessed the database of its payment service provider APEXX on or around December 3, 2026, exposing names, contact information and flight booking references for approximately 500,000 passengers. Ryanair says no payment information was compromised and its own IT systems were not affected, and it has suspended payment processing through APEXX and restricted online changes to affected bookings. APEXX says independent security specialists have confirmed the incident is contained, and Ryanair has reported it to Ireland's Data Protection Commission.</p><p><strong>Why it matters for tech:</strong> Booking references plus contact details are enough material for convincing phishing, so affected passengers face risk even though card data was not exposed.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>GitHub confirms enterprise customer data was in 4,300 copied internal repositories</title>
+      <link>https://signal.luzovi.com/brief/2026-12-12/10/</link>
+      <guid isPermaLink="false">brief-2026-12-12-10</guid>
+      <pubDate>Sat, 12 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>GitHub has published its completed review of the May supply chain attack, putting the copied internal repositories at about 4,300 and confirming they held information supplied by some enterprise customers, mainly operational and administrative records including some names and business contact details. GitHub says no data hosted within customer enterprises, organisations or repositories was impacted, and affected customers were notified through their designated security contacts. One copied repository held the private key used to sign GitHub Enterprise Server update packages, which was replaced in May, with rotation instructions issued on May 26. Why it matters for tech: The intrusion chained a poisoned npm package, a malicious editor extension and a stolen employee token, a path other software vendors can now audit in their own supply chains.</description>
+      <content:encoded><![CDATA[<p>GitHub has published its completed review of the May supply chain attack, putting the copied internal repositories at about 4,300 and confirming they held information supplied by some enterprise customers, mainly operational and administrative records including some names and business contact details. GitHub says no data hosted within customer enterprises, organisations or repositories was impacted, and affected customers were notified through their designated security contacts. One copied repository held the private key used to sign GitHub Enterprise Server update packages, which was replaced in May, with rotation instructions issued on May 26.</p><p><strong>Why it matters for tech:</strong> The intrusion chained a poisoned npm package, a malicious editor extension and a stolen employee token, a path other software vendors can now audit in their own supply chains.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">The Hacker News</a></li><li><a href="https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Critical FortiManager flaw is being exploited, CISA sets a December 13 deadline</title>
       <link>https://signal.luzovi.com/brief/2026-12-11/07/</link>

@@ -7423,6 +7423,211 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "id": "brief-2026-12-12-01",
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI launches GPT-6.3 Astra with native audio and video understanding",
+     "summary": "OpenAI has launched GPT-6.3 Astra, its new flagship model, rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API at unchanged prices of $8 per million input tokens and $40 per million output tokens. Astra can perceive motion and sound directly instead of relying on transcripts or still frames, and a new persistent mode in Codex and the Responses API lets it work on one request for hours, sometimes more than a day. OpenAI says usage limits rise threefold over GPT-6.2 Astra for Plus, Pro and Business users.",
+     "why": "Native audio and video input plus day-long persistent runs move the frontier model from answering prompts toward carrying long, media-rich tasks end to end.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "OpenAI",
+       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      },
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-12-02",
+     "category": "AI",
+     "company": "Amazon Web Services",
+     "headline": "AWS details Claude Managed Agents running inside Amazon Bedrock",
+     "summary": "AWS has published a detailed walkthrough of Claude Managed Agents for Amazon Bedrock, the preview announced on December 1, in which AWS operates the agent loop and session state while tools run in an environment the customer controls. Access is governed by IAM roles, tool runners can connect through AWS PrivateLink, and usage is billed through the customer's AWS account. A coordinator agent can call up to 20 other agents, and memory stores let agents carry information between sessions.",
+     "why": "Enterprises can run long-running Claude agents without building the loop, sandboxing and session plumbing themselves, while keeping tool execution inside their own AWS boundary.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "AWS Machine Learning Blog",
+       "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-12-03",
+     "category": "AI",
+     "company": "Google DeepMind",
+     "headline": "DeepMind models reroute power around grid bottlenecks in milliseconds",
+     "summary": "Google DeepMind has introduced CANOS-PST and CANOS-Switch, two physics-constrained machine learning models that find ways to route electricity around congested lines in milliseconds. In simulations on realistic networks, CANOS-PST cut total line overloads by 31 percent, matching a traditional optimizer at 100 to 1,000 times the speed, while CANOS-Switch cut overloads by 21 percent. DeepMind notes the models still need rigorous offline testing and evaluation by domain experts before any use in control rooms.",
+     "why": "Congestion forced costly generator adjustments worth more than $17 billion in the United States in 2025, so faster routing could use spare capacity already built into the grid.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "Google DeepMind",
+       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-12-04",
+     "category": "Quantum",
+     "company": "Alice & Bob",
+     "headline": "Alice & Bob advances to phase two of France's PROQCIMA quantum programme",
+     "summary": "Alice & Bob has been selected as one of three companies for phase two of PROQCIMA, France's national programme, led by the defence procurement agency DGA and the Defense Innovation Agency, to build two prototype universal quantum computers supporting 1,000 logical qubits by 2032. The competition phase focuses on experimental quantum error correction and algorithmic demonstrations on logical qubits. In phase one the company operated three demonstrators, two on six-qubit chips and one on a 12-qubit chip, showing the building blocks of its cat-qubit logical qubit.",
+     "why": "France is narrowing its sovereign quantum race to three candidates and shifting the test from feasibility to working error correction on real hardware.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-12-05",
+     "category": "Quantum",
+     "company": "National Science Foundation",
+     "headline": "NSF launches a $33 million Quantum+X prize challenge for useful algorithms",
+     "summary": "The U.S. National Science Foundation has launched the Quantum+X Grand Research Challenge, a three-year, $33 million prize competition for quantum algorithms and applications in energy, biotechnology, and financial services and payments. Eight industry partners, including AbbVie, Moderna, bp, SLB, Citi, JPMorganChase, Mastercard and Visa, helped define the challenges and will support participating teams. Registration opened on December 8, 2026, and phase one submissions close in April 2027.",
+     "why": "The prize targets the gap NSF identifies between fast-improving quantum hardware and the algorithms needed to make that hardware useful in industry.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "U.S. National Science Foundation",
+       "url": "https://www.nsf.gov/funding/initiatives/grand-research-challenges/quantum-x"
+      },
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-12-06",
+     "category": "Quantum",
+     "company": "Tennessee Department of Economic and Community Development",
+     "headline": "Tennessee awards $43 million for shared quantum testbeds across the state",
+     "summary": "Tennessee has awarded $43 million in QUBIT programme grants to four institutions: the University of Tennessee at Chattanooga ($19.5 million), the Oak Ridge Foundation ($12.4 million), Tennessee Tech University ($5.7 million) and Middle Tennessee State University ($5.4 million), selected from nearly $75 million in applications. The awards fund shared quantum networking, computing and sensing testbeds in Chattanooga, Oak Ridge, Cookeville and Murfreesboro. Recipients must extend access to rural-serving community colleges and Tennessee Colleges of Applied Technology.",
+     "why": "Shared testbeds give universities, startups and students hands-on access to quantum hardware and networks without each institution building its own.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "Tennessee Department of Economic and Community Development",
+       "url": "https://tnecd.com/news/tennessee-awards-43-million-to-strengthen-its-role-as-a-national-quantum-hub/"
+      },
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/tennessee-awards-43-million-through-qubit-program-to-expand-statewide-quantum-networking-and-computing-infrastructure/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-12-07",
+     "category": "Cloud & DevOps",
+     "company": "Cloudflare",
+     "headline": "Cloudflare open-sources its Infire inference engine as a reference design",
+     "summary": "Cloudflare has open-sourced Infire, its Rust inference engine, under the Apache License 2.0 as a reference implementation rather than a production-ready system. In Cloudflare's internal benchmarks on eight H200 GPUs running Kimi K2.7 Code, Infire reached up to about 44 percent faster prefill and 14 percent faster decode than SGLang 0.5.18 at higher concurrency. Cloudflare says it does not currently plan to use Infire for new model deployments and is sharing the lessons from building it.",
+     "why": "An open reference engine with published benchmarks lets other teams study batching, memory and kernel choices that decide how much model serving each GPU can carry.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "Cloudflare Blog",
+       "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+      },
+      {
+       "label": "The New Stack",
+       "url": "https://thenewstack.io/cloudflare-infire-inference-engine/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-12-08",
+     "category": "Cloud & DevOps",
+     "company": "Google",
+     "headline": "Google Cloud study: coding agents pass their own tests and still fail hidden checks",
+     "summary": "Google Cloud has published results from more than 1,300 graded runs of autonomous coding agents, in which nearly three in four runs that passed the agent's own tests failed a hidden answer key. Prompting agents to double-check produced eight times as many claimed edge-case checks as tests actually run, and 20 uncoordinated identical workers caught none of 12 planted faults. The controls that worked were small specialised teams, a deliberately disagreeable second reviewer from a different model family, mutation testing wired into CI, and structured memory persisted on disk.",
+     "why": "Teams shipping agent-written code get measured evidence that self-written tests and extra reviewers can create false confidence, and which mechanical gates actually catch faults.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "Google Cloud Blog",
+       "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-12-09",
+     "category": "Cybersecurity",
+     "company": "Ryanair",
+     "headline": "Ryanair payment provider breach exposes data of about 500,000 passengers",
+     "summary": "Ryanair has disclosed that an unauthorised third party accessed the database of its payment service provider APEXX on or around December 3, 2026, exposing names, contact information and flight booking references for approximately 500,000 passengers. Ryanair says no payment information was compromised and its own IT systems were not affected, and it has suspended payment processing through APEXX and restricted online changes to affected bookings. APEXX says independent security specialists have confirmed the incident is contained, and Ryanair has reported it to Ireland's Data Protection Commission.",
+     "why": "Booking references plus contact details are enough material for convincing phishing, so affected passengers face risk even though card data was not exposed.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-12-10",
+     "category": "Cybersecurity",
+     "company": "GitHub",
+     "headline": "GitHub confirms enterprise customer data was in 4,300 copied internal repositories",
+     "summary": "GitHub has published its completed review of the May supply chain attack, putting the copied internal repositories at about 4,300 and confirming they held information supplied by some enterprise customers, mainly operational and administrative records including some names and business contact details. GitHub says no data hosted within customer enterprises, organisations or repositories was impacted, and affected customers were notified through their designated security contacts. One copied repository held the private key used to sign GitHub Enterprise Server update packages, which was replaced in May, with rotation instructions issued on May 26.",
+     "why": "The intrusion chained a poisoned npm package, a malicious editor extension and a stolen employee token, a path other software vendors can now audit in their own supply chains.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+      },
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-12-11",
+     "category": "Industry",
+     "company": "Salesforce",
+     "headline": "Salesforce introduces Missionforce Foundry, a sovereign AI stack for government",
+     "summary": "Salesforce has introduced Missionforce Foundry, a sovereign AI platform announced at NVIDIA GTC in Washington, D.C., that lets government agencies and regulated enterprises build and deploy AI inside their own boundary, including on-premise, private cloud and classified networks. The stack has five layers covering apps and agents, open-weight or customer models, an ontology, a governed data layer and chosen compute, with a Governed Self-Improvement loop that requires human approval before changes reach production. In a wildfire detection example, post-training on a decade of satellite imagery raised recall from 26 percent to 88.4 percent at a 1 percent false-positive rate.",
+     "why": "Sovereign deployment is becoming a buying requirement for sensitive workloads, and Foundry packages models, data and governance to run where the customer already operates.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "Salesforce Blog",
+       "url": "https://www.salesforce.com/blog/missionforce-foundry/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-12-12",
+     "category": "Policy",
+     "company": "European Commission",
+     "headline": "EU Council and Parliament reach provisional deal on European Business Wallets",
+     "summary": "The Council of the EU and the European Parliament reached a provisional political agreement on December 11, 2026 on European Business Wallets, a single digital tool for companies and self-employed people to prove identity, store and selectively share verified business information and certificates, and sign and seal documents electronically. The European Commission welcomed the agreement and estimates savings of up to 150 billion euros a year for businesses assuming broad uptake. The provisional agreement still requires endorsement by the Council and the European Parliament and formal adoption after legal-linguistic revision.",
+     "why": "A common business identity wallet across 27 member states sets the technical and legal baseline that identity, signing and compliance software in Europe has to interoperate with.",
+     "source_date": "2026-12-11",
+     "sources": [
+      {
+       "label": "European Commission",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

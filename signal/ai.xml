@@ -4,8 +4,35 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 01:28:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:28:21 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI launches GPT-6.3 Astra with native audio and video understanding</title>
+      <link>https://signal.luzovi.com/brief/2026-12-12/01/</link>
+      <guid isPermaLink="false">brief-2026-12-12-01</guid>
+      <pubDate>Sat, 12 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>OpenAI has launched GPT-6.3 Astra, its new flagship model, rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API at unchanged prices of $8 per million input tokens and $40 per million output tokens. Astra can perceive motion and sound directly instead of relying on transcripts or still frames, and a new persistent mode in Codex and the Responses API lets it work on one request for hours, sometimes more than a day. OpenAI says usage limits rise threefold over GPT-6.2 Astra for Plus, Pro and Business users. Why it matters for tech: Native audio and video input plus day-long persistent runs move the frontier model from answering prompts toward carrying long, media-rich tasks end to end.</description>
+      <content:encoded><![CDATA[<p>OpenAI has launched GPT-6.3 Astra, its new flagship model, rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API at unchanged prices of $8 per million input tokens and $40 per million output tokens. Astra can perceive motion and sound directly instead of relying on transcripts or still frames, and a new persistent mode in Codex and the Responses API lets it work on one request for hours, sometimes more than a day. OpenAI says usage limits rise threefold over GPT-6.2 Astra for Plus, Pro and Business users.</p><p><strong>Why it matters for tech:</strong> Native audio and video input plus day-long persistent runs move the frontier model from answering prompts toward carrying long, media-rich tasks end to end.</p><p>Source: </p><ul><li><a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI</a></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra">The Verge</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>AWS details Claude Managed Agents running inside Amazon Bedrock</title>
+      <link>https://signal.luzovi.com/brief/2026-12-12/02/</link>
+      <guid isPermaLink="false">brief-2026-12-12-02</guid>
+      <pubDate>Sat, 12 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>AWS has published a detailed walkthrough of Claude Managed Agents for Amazon Bedrock, the preview announced on December 1, in which AWS operates the agent loop and session state while tools run in an environment the customer controls. Access is governed by IAM roles, tool runners can connect through AWS PrivateLink, and usage is billed through the customer's AWS account. A coordinator agent can call up to 20 other agents, and memory stores let agents carry information between sessions. Why it matters for tech: Enterprises can run long-running Claude agents without building the loop, sandboxing and session plumbing themselves, while keeping tool execution inside their own AWS boundary.</description>
+      <content:encoded><![CDATA[<p>AWS has published a detailed walkthrough of Claude Managed Agents for Amazon Bedrock, the preview announced on December 1, in which AWS operates the agent loop and session state while tools run in an environment the customer controls. Access is governed by IAM roles, tool runners can connect through AWS PrivateLink, and usage is billed through the customer's AWS account. A coordinator agent can call up to 20 other agents, and memory stores let agents carry information between sessions.</p><p><strong>Why it matters for tech:</strong> Enterprises can run long-running Claude agents without building the loop, sandboxing and session plumbing themselves, while keeping tool execution inside their own AWS boundary.</p><p>Source: </p><ul><li><a href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/">AWS Machine Learning Blog</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>DeepMind models reroute power around grid bottlenecks in milliseconds</title>
+      <link>https://signal.luzovi.com/brief/2026-12-12/03/</link>
+      <guid isPermaLink="false">brief-2026-12-12-03</guid>
+      <pubDate>Sat, 12 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google DeepMind has introduced CANOS-PST and CANOS-Switch, two physics-constrained machine learning models that find ways to route electricity around congested lines in milliseconds. In simulations on realistic networks, CANOS-PST cut total line overloads by 31 percent, matching a traditional optimizer at 100 to 1,000 times the speed, while CANOS-Switch cut overloads by 21 percent. DeepMind notes the models still need rigorous offline testing and evaluation by domain experts before any use in control rooms. Why it matters for tech: Congestion forced costly generator adjustments worth more than $17 billion in the United States in 2025, so faster routing could use spare capacity already built into the grid.</description>
+      <content:encoded><![CDATA[<p>Google DeepMind has introduced CANOS-PST and CANOS-Switch, two physics-constrained machine learning models that find ways to route electricity around congested lines in milliseconds. In simulations on realistic networks, CANOS-PST cut total line overloads by 31 percent, matching a traditional optimizer at 100 to 1,000 times the speed, while CANOS-Switch cut overloads by 21 percent. DeepMind notes the models still need rigorous offline testing and evaluation by domain experts before any use in control rooms.</p><p><strong>Why it matters for tech:</strong> Congestion forced costly generator adjustments worth more than $17 billion in the United States in 2025, so faster routing could use spare capacity already built into the grid.</p><p>Source: </p><ul><li><a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/">Google DeepMind</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Google releases Gemini Transcribe models for voice agents and long recordings</title>
       <link>https://signal.luzovi.com/brief/2026-12-11/01/</link>

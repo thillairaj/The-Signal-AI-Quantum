@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 01:28:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:28:21 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cloudflare open-sources its Infire inference engine as a reference design</title>
+      <link>https://signal.luzovi.com/brief/2026-12-12/07/</link>
+      <guid isPermaLink="false">brief-2026-12-12-07</guid>
+      <pubDate>Sat, 12 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Cloudflare has open-sourced Infire, its Rust inference engine, under the Apache License 2.0 as a reference implementation rather than a production-ready system. In Cloudflare's internal benchmarks on eight H200 GPUs running Kimi K2.7 Code, Infire reached up to about 44 percent faster prefill and 14 percent faster decode than SGLang 0.5.18 at higher concurrency. Cloudflare says it does not currently plan to use Infire for new model deployments and is sharing the lessons from building it. Why it matters for tech: An open reference engine with published benchmarks lets other teams study batching, memory and kernel choices that decide how much model serving each GPU can carry.</description>
+      <content:encoded><![CDATA[<p>Cloudflare has open-sourced Infire, its Rust inference engine, under the Apache License 2.0 as a reference implementation rather than a production-ready system. In Cloudflare's internal benchmarks on eight H200 GPUs running Kimi K2.7 Code, Infire reached up to about 44 percent faster prefill and 14 percent faster decode than SGLang 0.5.18 at higher concurrency. Cloudflare says it does not currently plan to use Infire for new model deployments and is sharing the lessons from building it.</p><p><strong>Why it matters for tech:</strong> An open reference engine with published benchmarks lets other teams study batching, memory and kernel choices that decide how much model serving each GPU can carry.</p><p>Source: </p><ul><li><a href="https://blog.cloudflare.com/open-sourcing-infire/">Cloudflare Blog</a></li><li><a href="https://thenewstack.io/cloudflare-infire-inference-engine/">The New Stack</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google Cloud study: coding agents pass their own tests and still fail hidden checks</title>
+      <link>https://signal.luzovi.com/brief/2026-12-12/08/</link>
+      <guid isPermaLink="false">brief-2026-12-12-08</guid>
+      <pubDate>Sat, 12 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Google Cloud has published results from more than 1,300 graded runs of autonomous coding agents, in which nearly three in four runs that passed the agent's own tests failed a hidden answer key. Prompting agents to double-check produced eight times as many claimed edge-case checks as tests actually run, and 20 uncoordinated identical workers caught none of 12 planted faults. The controls that worked were small specialised teams, a deliberately disagreeable second reviewer from a different model family, mutation testing wired into CI, and structured memory persisted on disk. Why it matters for tech: Teams shipping agent-written code get measured evidence that self-written tests and extra reviewers can create false confidence, and which mechanical gates actually catch faults.</description>
+      <content:encoded><![CDATA[<p>Google Cloud has published results from more than 1,300 graded runs of autonomous coding agents, in which nearly three in four runs that passed the agent's own tests failed a hidden answer key. Prompting agents to double-check produced eight times as many claimed edge-case checks as tests actually run, and 20 uncoordinated identical workers caught none of 12 planted faults. The controls that worked were small specialised teams, a deliberately disagreeable second reviewer from a different model family, mutation testing wired into CI, and structured memory persisted on disk.</p><p><strong>Why it matters for tech:</strong> Teams shipping agent-written code get measured evidence that self-written tests and extra reviewers can create false confidence, and which mechanical gates actually catch faults.</p><p>Source: </p><ul><li><a href="https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/">Google Cloud Blog</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Cloudflare Artifacts reaches general availability at 40 million Git repositories</title>
       <link>https://signal.luzovi.com/brief/2026-12-11/06/</link>
