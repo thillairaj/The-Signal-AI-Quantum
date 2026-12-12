@@ -12,6 +12,10 @@ each item carrying its own source links) and generates:
   brief/<date>/<nn>/         one static story page per story, with its own
                              preview tags and a rendered og.png news card
                              (Obsidian Gold, 1200x630), for link previews
+  brief/<date>/index.html    one redirect per edition date (Dec 12, 2026):
+                             a dated address without a story number opens
+                             that day's edition on the Brief page
+                             (../?date=<date>), instead of a 404
   sitemap.xml                gains the /brief/ page and every story page
   index.html                 the homepage Signal Brief room's latest
                              edition cards, between the BRIEF-LATEST markers
@@ -56,7 +60,7 @@ DATA_FILE = ROOT / "data" / "brief.json"
 # tag, exactly as the live page has them. The template below interpolates
 # this constant and the postprocess gate asserts it, so the two cannot
 # drift apart. When the follow assets are next re-tagged, change it here.
-BRIEF_ASSET_TAG = "20261126g"
+BRIEF_ASSET_TAG = "20261212a"
 PAGE_DIR = ROOT / "brief"
 HOME_FILE = ROOT / "index.html"
 SITEMAP_FILE = ROOT / "sitemap.xml"
@@ -594,6 +598,42 @@ def build_story_pages(data, base):
     return count
 
 
+def build_date_indexes(data):
+    """One redirect per edition date (Dec 12, 2026): a dated Brief address
+    without a story number (brief/<date>/) opens that day's edition on the
+    Brief page instead of a 404. The redirect is relative, so the same file
+    serves on the preview and the live site; assets/brief.js reads the
+    ?date= parameter and opens that edition. Dates with no edition get no
+    file, so they still 404."""
+    months = ["January", "February", "March", "April", "May", "June", "July",
+              "August", "September", "October", "November", "December"]
+    count = 0
+    for iso in sorted({ed["date"] for ed in data["editions"]}):
+        y, m, d = map(int, iso.split("-"))
+        readable = f"{months[m - 1]} {d}, {y}"
+        d = PAGE_DIR / iso
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(
+            "<!doctype html>\n"
+            "<html lang=\"en\">\n"
+            "<head>\n"
+            "<meta charset=\"utf-8\">\n"
+            "<meta name=\"robots\" content=\"noindex, nofollow\">\n"
+            f"<meta http-equiv=\"refresh\" content=\"0; url=../?date={iso}\">\n"
+            f"<link rel=\"canonical\" href=\"../?date={iso}\">\n"
+            f"<title>Signal Brief — {readable}</title>\n"
+            "</head>\n"
+            "<body>\n"
+            f"<p>This edition has moved. <a href=\"../?date={iso}\">Continue to "
+            f"the Signal Brief for {readable}</a>.</p>\n"
+            "</body>\n"
+            "</html>\n",
+            encoding="utf-8")
+        count += 1
+    print(f"date redirects: {count}")
+    return count
+
+
 def update_sitemap(data, base):
     if not SITEMAP_FILE.exists():
         print("sitemap.xml not found, skipping")
@@ -807,6 +847,7 @@ def main():
     (PAGE_DIR / "index.html").write_text(build_page(data, base), encoding="utf-8")
     print("brief/index.html written")
     build_story_pages(data, base)
+    build_date_indexes(data)
     urls = [f"{base}brief/", f"{base}signal.xml"]
     # Newest first (all_items is sorted newest edition first): indexnow_ping.py
     # submits only the first 200 URLs, so oldest-first ordering used to drop

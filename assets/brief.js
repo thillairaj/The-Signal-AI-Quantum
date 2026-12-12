@@ -526,6 +526,17 @@ window.SignalBriefUI = (function () {
           return String(b.published || "") < String(a.published || "")
             ? -1 : 1;
         });
+        /* Dated link (?date=YYYY-MM-DD, Dec 12, 2026): a dated Brief
+           address redirects here, so open that day's edition when it
+           exists instead of always opening the latest. An unknown or
+           missing date keeps the latest edition. */
+        try {
+          var q = new URLSearchParams(window.location.search).get("date");
+          if (q) {
+            var byDate = editionsByDate(state);
+            if (q in byDate) state.edIdx = byDate[q];
+          }
+        } catch (e) {}
         render(state);
       })
       .catch(function () {
