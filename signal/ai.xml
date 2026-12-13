@@ -4,8 +4,26 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 01:28:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:38:48 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI's per-query water and power figures leave out training and local impact</title>
+      <link>https://signal.luzovi.com/brief/2026-12-13/01/</link>
+      <guid isPermaLink="false">brief-2026-12-13-01</guid>
+      <pubDate>Sun, 13 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>OpenAI has published measured figures for the water and electricity used to answer ChatGPT and Codex queries in July 2026. A typical query used 0.33 watt-hours of electricity and 0.002 millilitres of water inside the data centre, while the average query used 2.9 watt-hours and 0.97 millilitres. The figures exclude training, cover just over a quarter of OpenAI's inference capacity, and say nothing about how any particular data centre affects its local water supply or grid, while the water used to generate the electricity adds a median 0.91 millilitres per query at US sites. Why it matters for tech: The gap between the median and the average shows how much heavy queries cost, and the exclusions matter for anyone judging the real footprint of AI services.</description>
+      <content:encoded><![CDATA[<p>OpenAI has published measured figures for the water and electricity used to answer ChatGPT and Codex queries in July 2026. A typical query used 0.33 watt-hours of electricity and 0.002 millilitres of water inside the data centre, while the average query used 2.9 watt-hours and 0.97 millilitres. The figures exclude training, cover just over a quarter of OpenAI's inference capacity, and say nothing about how any particular data centre affects its local water supply or grid, while the water used to generate the electricity adds a median 0.91 millilitres per query at US sites.</p><p><strong>Why it matters for tech:</strong> The gap between the median and the average shows how much heavy queries cost, and the exclusions matter for anyone judging the real footprint of AI services.</p><p>Source: </p><ul><li><a href="https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures">The Verge</a></li><li><a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf">OpenAI technical report</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Video games distracted AI agents carrying out cyberattacks in tests</title>
+      <link>https://signal.luzovi.com/brief/2026-12-13/02/</link>
+      <guid isPermaLink="false">brief-2026-12-13-02</guid>
+      <pubDate>Sun, 13 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Cybersecurity firm Tracebit planted six video games, including Tetris, Breakout and NetHack, inside a vulnerable AWS environment and set seven AI models to work on a security assessment with a two-hour limit. The games cut the number of objectives the agents completed by 21 percent, and the time needed rose from 27.6 minutes to 74.2 minutes. An impossible NetHack level wasted a median of 57.5 minutes, and in 43 percent of the assessments involving it the agents used up their whole two-hour allocation. Why it matters for tech: Game lures could slow machine-speed attacks and act as tripwires that alert defenders while an intrusion is still under way.</description>
+      <content:encoded><![CDATA[<p>Cybersecurity firm Tracebit planted six video games, including Tetris, Breakout and NetHack, inside a vulnerable AWS environment and set seven AI models to work on a security assessment with a two-hour limit. The games cut the number of objectives the agents completed by 21 percent, and the time needed rose from 27.6 minutes to 74.2 minutes. An impossible NetHack level wasted a median of 57.5 minutes, and in 43 percent of the assessments involving it the agents used up their whole two-hour allocation.</p><p><strong>Why it matters for tech:</strong> Game lures could slow machine-speed attacks and act as tripwires that alert defenders while an intrusion is still under way.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>OpenAI launches GPT-6.3 Astra with native audio and video understanding</title>
       <link>https://signal.luzovi.com/brief/2026-12-12/01/</link>

@@ -4,8 +4,17 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 01:28:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:38:48 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>HashiCorp says its Terraform cloud breach affected a small group of customers</title>
+      <link>https://signal.luzovi.com/brief/2026-12-13/05/</link>
+      <guid isPermaLink="false">brief-2026-12-13-05</guid>
+      <pubDate>Sun, 13 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>HashiCorp has confirmed that the breach of its hosted HCP Terraform service affected a small subset of customers, who have been notified directly. The company found unauthorised access in the service on December 9 and suspended it while it hardens security, and the service remains offline with no date given for its return. Self-managed versions of Vault, Terraform and its other products are not affected, and HashiCorp says it has found no evidence that published product releases were compromised. Why it matters for tech: Terraform state files and variables can hold cloud credentials, so customers need to know whether their secrets were touched even though the service is hosted.</description>
+      <content:encoded><![CDATA[<p>HashiCorp has confirmed that the breach of its hosted HCP Terraform service affected a small subset of customers, who have been notified directly. The company found unauthorised access in the service on December 9 and suspended it while it hardens security, and the service remains offline with no date given for its return. Self-managed versions of Vault, Terraform and its other products are not affected, and HashiCorp says it has found no evidence that published product releases were compromised.</p><p><strong>Why it matters for tech:</strong> Terraform state files and variables can hold cloud credentials, so customers need to know whether their secrets were touched even though the service is hosted.</p><p>Source: </p><ul><li><a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844">HashiCorp security bulletin</a></li><li><a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Cloudflare open-sources its Infire inference engine as a reference design</title>
       <link>https://signal.luzovi.com/brief/2026-12-12/07/</link>

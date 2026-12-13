@@ -4,8 +4,35 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 01:28:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:38:48 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Attackers used an AI agent framework to hunt for keys on breached web servers</title>
+      <link>https://signal.luzovi.com/brief/2026-12-13/06/</link>
+      <guid isPermaLink="false">brief-2026-12-13-06</guid>
+      <pubDate>Sun, 13 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Microsoft says attackers used ARTEX, an open-source agentic framework, to search breached servers for machine keys, database credentials and other secrets after exploiting the NemesIIS flaw in classic ASP.NET. In one campaign, attackers went from initial targeting to highly privileged cloud access in under three hours, and security firm Huntress counted 3,374 servers at about 3,051 organisations hit. Microsoft has issued updates for the ASP.NET flaw and a second IIS flaw, and says patching alone is not enough because stolen machine keys let attackers back in, so keys must be replaced. Why it matters for tech: A stolen machine key lets an attacker run code on a fully patched server, so recovery needs new keys and a search for intruders as well as the updates.</description>
+      <content:encoded><![CDATA[<p>Microsoft says attackers used ARTEX, an open-source agentic framework, to search breached servers for machine keys, database credentials and other secrets after exploiting the NemesIIS flaw in classic ASP.NET. In one campaign, attackers went from initial targeting to highly privileged cloud access in under three hours, and security firm Huntress counted 3,374 servers at about 3,051 organisations hit. Microsoft has issued updates for the ASP.NET flaw and a second IIS flaw, and says patching alone is not enough because stolen machine keys let attackers back in, so keys must be replaced.</p><p><strong>Why it matters for tech:</strong> A stolen machine key lets an attacker run code on a fully patched server, so recovery needs new keys and a search for intruders as well as the updates.</p><p>Source: </p><ul><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/">Microsoft Security Blog</a></li><li><a href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ledger tells Taproot users to update and move funds after a signing flaw risks private keys</title>
+      <link>https://signal.luzovi.com/brief/2026-12-13/07/</link>
+      <guid isPermaLink="false">brief-2026-12-13-07</guid>
+      <pubDate>Sun, 13 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Ledger has told users to update their Bitcoin app to version 2.6.0 and then move funds from Taproot accounts that sent bitcoin with an older version, after a flaw in its software development kit made private keys recoverable. The flaw affects Taproot accounts and seven other apps, including Kaspa, Qtum and Core, because the random values used in signing were not spread evenly. Ledger says it found about 1 bitcoin in transactions consistent with potential exploitation, while recovery phrases are not affected. Why it matters for tech: Updating alone does not protect an account that already signed, because past signatures stay public on the blockchain.</description>
+      <content:encoded><![CDATA[<p>Ledger has told users to update their Bitcoin app to version 2.6.0 and then move funds from Taproot accounts that sent bitcoin with an older version, after a flaw in its software development kit made private keys recoverable. The flaw affects Taproot accounts and seven other apps, including Kaspa, Qtum and Core, because the random values used in signing were not spread evenly. Ledger says it found about 1 bitcoin in transactions consistent with potential exploitation, while recovery phrases are not affected.</p><p><strong>Why it matters for tech:</strong> Updating alone does not protect an account that already signed, because past signatures stay public on the blockchain.</p><p>Source: </p><ul><li><a href="https://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot">Ledger support</a></li><li><a href="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>EVE Online breach links players' game characters to their real identities</title>
+      <link>https://signal.luzovi.com/brief/2026-12-13/08/</link>
+      <guid isPermaLink="false">brief-2026-12-13-08</guid>
+      <pubDate>Sun, 13 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Fenris Creations, the developer of EVE Online, has told players that an attacker stole an internal credential for its login service from one of its websites on December 5 and collected account information. The exposed data includes email addresses, account usernames, character names, full names and dates of birth, though passwords and payment information were not exposed. The company found the breach on December 9, has notified Iceland's Data Protection Authority, and has not said how many players are affected. Why it matters for tech: In a game where secret alternate characters are used for spying and infiltration, exposing the link between characters and real people can undo years of play and invite harassment.</description>
+      <content:encoded><![CDATA[<p>Fenris Creations, the developer of EVE Online, has told players that an attacker stole an internal credential for its login service from one of its websites on December 5 and collected account information. The exposed data includes email addresses, account usernames, character names, full names and dates of birth, though passwords and payment information were not exposed. The company found the breach on December 9, has notified Iceland's Data Protection Authority, and has not said how many players are affected.</p><p><strong>Why it matters for tech:</strong> In a game where secret alternate characters are used for spying and infiltration, exposing the link between characters and real people can undo years of play and invite harassment.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Ryanair payment provider breach exposes data of about 500,000 passengers</title>
       <link>https://signal.luzovi.com/brief/2026-12-12/09/</link>
