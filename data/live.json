@@ -1,6 +1,1 @@
-{
-  "updated": "2026-12-14T01:58:37+05:30",
-  "next_update": "2026-12-14T02:00:00+05:30",
-  "delay_hours": 2,
-  "items": []
-}
+{"delay_hours":2,"items":[{"category":"Cloud & DevOps","company":"Microsoft","financial":false,"headline":"Azure Storage outage affects multiple regions and dependent services","id":"live-2026-12-13-01","published":"2026-12-13T22:00:00+05:30","sources":[{"label":"Azure status page","url":"https://azure.status.microsoft/en-us/status/"},{"label":"Developers Codex","url":"https://developerscodex.com/azure-outage-storage-host-agent/"}],"what":"Microsoft reported that a fault in Azure Storage left some storage resources unavailable across multiple regions from Sunday evening, with customers seeing failures when reaching affected resources. Dependent services including virtual machines, Key Vault, SQL Database and Cosmos DB were also affected. Microsoft traced the fault to a software component that manages the servers behind Azure Storage and said it had no reliable estimate for full restoration.","why":"Azure Storage sits underneath a large part of Microsoft's cloud, so a fault there reaches the databases, applications and developer tools that depend on it. The fault hit many regions at once, so customers in different parts of the world were affected at the same time."}],"next_update":"2026-12-14T04:00:00+05:30","updated":"2026-12-14T03:59:30+05:30"}
