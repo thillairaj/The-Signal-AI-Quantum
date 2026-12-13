@@ -46,7 +46,7 @@ button{font-family:inherit;color:inherit}
 .gh>div{max-width:560px;margin:0 auto;padding:0 12px;height:56px;display:flex;align-items:center;gap:8px}
 .back,.help{width:40px;height:40px;display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--ink);font-size:22px;background:transparent;border:0;cursor:pointer;border-radius:10px}
 .help{border:1.5px solid var(--ink);border-radius:50%;font:700 16px Inter,sans-serif;width:36px;height:36px}
-.gt{flex:1;text-align:center;font-family:Fraunces,serif;font-size:25px;line-height:1}
+.gt{flex:1;min-width:0;overflow-wrap:break-word;text-align:center;font-family:Fraunces,serif;font-size:25px;line-height:1}
 .gm{max-width:560px;margin:0 auto;padding:12px 16px 36px}
 .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
 .chips button{flex:0 0 auto;padding:8px 14px;border:1.5px solid var(--line);background:var(--card)}
@@ -431,6 +431,22 @@ body.sg-play .qb,body.sg-play .sg,body.sg-play .mb,body.sg-play .tb,body.sg-play
 .gh-meta{font:600 13px Inter,sans-serif;color:var(--muted);white-space:nowrap}
 .gh-ic{width:38px;height:38px;flex:0 0 auto;border-radius:11px;background:color-mix(in srgb,var(--tilec) var(--tilep,100%),var(--card));display:flex;align-items:center;justify-content:center}
 .gh-ic img{width:30px;height:30px;display:block}
+/* Compact game header on phones: every control must stay inside the screen.
+   At 320px the title, timer, sound, help and share buttons only fit when the
+   gaps and buttons shrink and the "Anytime / Daily #" label hides. */
+@media (max-width:480px){
+  .gh>div{gap:5px;padding:0 8px;height:auto;min-height:56px}
+  .gt{font-size:20px;line-height:1.05}
+  .back,.snd{width:32px;height:32px;flex:0 0 auto}
+  .help{width:32px;height:32px;font-size:15px;flex:0 0 auto}
+  .gh-ic{width:32px;height:32px;flex:0 0 auto}
+  .gh-ic img{width:26px;height:26px}
+  .gh-meta{font-size:12px;flex:0 1 auto;overflow:hidden;text-overflow:ellipsis}
+  .gh-share{flex:0 0 auto;display:inline-flex}
+}
+@media (max-width:360px){
+  .gh-mode{display:none}
+}
 .hgi{background:color-mix(in srgb,var(--tilec) var(--tilep,100%),var(--card))}
 .hgi img{width:62px;height:62px;display:block}
 .tile.sel,.rung.sel{outline:3px solid var(--brand);outline-offset:1px}

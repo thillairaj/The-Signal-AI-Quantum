@@ -204,7 +204,7 @@ function shell(key,title,withFam,mount,mode){
   window.scrollTo(0,0);
 }
 const famOf=f=>f==='all'?FK[((DAYN%4)+4)%4]:f;      // "Everything" edition rotates families by day
-function metaHead(run,famLabel,extra){const gh=$('#ghmeta');if(gh)gh.innerHTML=(run.mode==='daily'?'Daily #'+PUZNO:'Anytime')+' \u00b7 <span class="tm" id="tm">0:00</span>';return '<div class="meta"><span><span class="badge'+(run.mode==='daily'?'':' pr')+'">'+(run.mode==='daily'?'DAILY #'+PUZNO:'PLAY ANYTIME')+'</span> <span style="color:'+ACC[run.fam==='all'?'all':run.fam]+'">'+famLabel+(extra||'')+'</span></span><span class="mrow"><button class="hintb" id="hint">Hint</button></span></div>'}
+function metaHead(run,famLabel,extra){const gh=$('#ghmeta');if(gh)gh.innerHTML=(run.mode==='daily'?'<span class="gh-mode">Daily #'+PUZNO+' \u00b7 </span>':'<span class="gh-mode">Anytime \u00b7 </span>')+'<span class="tm" id="tm">0:00</span>';return '<div class="meta"><span><span class="badge'+(run.mode==='daily'?'':' pr')+'">'+(run.mode==='daily'?'DAILY #'+PUZNO:'PLAY ANYTIME')+'</span> <span style="color:'+ACC[run.fam==='all'?'all':run.fam]+'">'+famLabel+(extra||'')+'</span></span><span class="mrow"><button class="hintb" id="hint">Hint</button></span></div>'}
 function doneCard(game,fam,mode,title,mount){
   const d=mode==='daily'?doneInfo(game,fam):null;if(!d)return false;
   const gh=$('#ghmeta');if(gh)gh.textContent='Daily #'+PUZNO;
