@@ -1,28 +1,8 @@
 {
-  "updated": "2026-12-13T14:00:00+05:30",
-  "next_update": "2026-12-13T16:00:00+05:30",
+  "updated": "2026-12-13T18:00:00+05:30",
+  "next_update": "2026-12-13T20:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "category": "Cloud & DevOps",
-      "company": "Microsoft",
-      "financial": false,
-      "headline": "Microsoft 365 desktop sign-in failed for some users for eight hours",
-      "id": "live-2026-12-12-05",
-      "published": "2026-12-12T14:00:00+05:30",
-      "sources": [
-        {
-          "label": "Microsoft service health status",
-          "url": "https://status.cloud.microsoft"
-        },
-        {
-          "label": "Windows Report",
-          "url": "https://windowsreport.com/a-brief-microsoft-365-outage-triggered-desktop-sign-in-issues-but-its-finally-fixed/"
-        }
-      ],
-      "what": "Some users of the Microsoft 365 desktop apps, including Word, Excel, PowerPoint and Outlook, could not sign in for about eight hours on Saturday 12 December. The sign-in page failed to load because of a script error, and some users also saw warnings that their software was unlicensed. Microsoft tracked the fault as incident OP1589375 and said its Office Discovery service was the preliminary cause. Web versions of the apps kept working for many users, and Microsoft confirmed the impact was resolved by the evening.",
-      "why": "Microsoft 365 is one of the most widely used productivity suites, so an eight hour sign-in failure across its desktop apps disrupted work for the users affected. It also came a month after a longer Microsoft outage in November, which makes repeated faults in the same service worth watching."
-    },
     {
       "id": "live-2026-12-12-06",
       "published": "2026-12-12T20:00:00+05:30",
