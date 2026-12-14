@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T15:58:11+05:30",
-  "next_update": "2026-12-14T18:00:00+05:30",
+  "updated": "2026-12-14T17:58:00+05:30",
+  "next_update": "2026-12-14T20:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -9,7 +9,7 @@
       "category": "Cloud & DevOps",
       "company": "Microsoft",
       "headline": "Azure Storage outage affects multiple regions and dependent services",
-      "what": "Microsoft reported that a fault in Azure Storage left some storage resources unavailable across multiple regions from Sunday evening, with customers seeing failures when reaching affected resources. Dependent services including virtual machines, Key Vault, SQL Database and Cosmos DB were also affected. Microsoft traced the fault to a software component that manages the servers behind Azure Storage and said it had found no evidence of a security incident. By Monday afternoon Microsoft said services had been restored, with more than 99.99 percent of the affected virtual machines back and its database services recovered or close to it, while engineers kept working on remaining impact. The outage also disrupted airline systems in India, with IndiGo cancelling more than 250 flights on Monday.",
+      "what": "Microsoft reported that a fault in Azure Storage left some storage resources unavailable across multiple regions from Sunday evening, with customers seeing failures when reaching affected resources. Dependent services including virtual machines, Key Vault, SQL Database and Cosmos DB were also affected. Microsoft traced the fault to a software component that manages the servers behind Azure Storage and said it had found no evidence of a security incident. By Monday afternoon Microsoft said services had been restored, with more than 99.99 percent of the affected virtual machines back and its database services recovered or close to it, while engineers kept working on remaining impact. The outage also disrupted airline systems in India, with IndiGo cancelling nearly 300 flights on Monday and about 51,000 passengers affected.",
       "why": "Azure Storage sits underneath a large part of Microsoft's cloud, so a fault there reaches the databases, applications and developer tools that depend on it. The fault hit many regions at once, so customers in different parts of the world were affected at the same time.",
       "financial": false,
       "sources": [
