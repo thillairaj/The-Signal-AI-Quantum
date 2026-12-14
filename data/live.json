@@ -1,32 +1,8 @@
 {
-  "updated": "2026-12-14T21:58:00+05:30",
-  "next_update": "2026-12-15T00:00:00+05:30",
+  "updated": "2026-12-14T23:58:49+05:30",
+  "next_update": "2026-12-15T02:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-13-01",
-      "published": "2026-12-13T22:00:00+05:30",
-      "category": "Cloud & DevOps",
-      "company": "Microsoft",
-      "headline": "Azure Storage outage affects multiple regions and dependent services",
-      "what": "Microsoft reported that a fault in Azure Storage left some storage resources unavailable across multiple regions from Sunday evening, with customers seeing failures when reaching affected resources. Dependent services including virtual machines, Key Vault, SQL Database and Cosmos DB were also affected. Microsoft traced the fault to a software component that manages the servers behind Azure Storage and said it had found no evidence of a security incident. By Monday afternoon Microsoft said services had been restored, with more than 99.99 percent of the affected virtual machines back and its database services recovered or close to it, while engineers kept working on remaining impact. The outage also disrupted airline systems in India, with IndiGo cancelling nearly 300 flights on Monday and about 51,000 passengers affected.",
-      "why": "Azure Storage sits underneath a large part of Microsoft's cloud, so a fault there reaches the databases, applications and developer tools that depend on it. The fault hit many regions at once, so customers in different parts of the world were affected at the same time.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Azure status page",
-          "url": "https://azure.status.microsoft/en-us/status/"
-        },
-        {
-          "label": "NDTV",
-          "url": "https://www.ndtv.com/business-news/microsoft-azure-global-outage-over-250-indigo-flights-cancelled-businesses-hit-all-you-need-to-know-12459698"
-        },
-        {
-          "label": "CNBC-TV18",
-          "url": "https://www.cnbctv18.com/technology/microsoft-azure-outage-hits-37-regions-worldwide-virtual-machines-databases-affected-19810441.htm"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-14-01",
       "published": "2026-12-14T02:00:00+05:30",
