@@ -7822,6 +7822,189 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "items": [
+    {
+     "id": "brief-2026-12-14-01",
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI's GPT-6.3 Astra turns out to be strong at video and 3D work",
+     "summary": "Two days after GPT-6.3 Astra became generally available, hands-on tests by Simon Willison show the model building a 30-second animated video from six generated images plus a custom animation engine it wrote itself, using 1,635 lines of C++, 660 lines of Python and 158 lines of JavaScript. The same tests had Astra drive Blender to model a kakapo parrot and upgrade a browser game, with other users sharing Three.js and Blender projects built the same way. With OpenAI's video model Sora retired earlier this year, Astra makes video from code and generated images instead, and the model itself launched on December 11 with native audio and video understanding and a persistent mode for long tasks.",
+     "why": "It shows flagship models shifting from answering questions to producing finished media and code, with video now assembled from generated images and a program the model writes.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      },
+      {
+       "label": "OpenAI newsroom",
+       "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-02",
+     "category": "Quantum",
+     "company": "JPMorganChase",
+     "headline": "JPMorganChase and Infleqtion run a mortgage problem on 30 logical qubits",
+     "summary": "JPMorganChase and Infleqtion used Infleqtion's Sqale neutral-atom quantum computer to group simulated home loans into mortgage pools, running the test on all 30 of the machine's logical qubits, encoded in 80 physical cesium atoms. The circuits were tuned with classical simulation using NVIDIA CUDA-Q before running on Sqale, and the best valid sample reached 89.7 percent of the highest total value possible in the nine-loan, three-pool model. An error-recovery method that rebuilds a measurement when one atom goes missing raised the number of valid results from 13 to 22 across 9,105 runs, and Infleqtion aims for 100 logical qubits by 2028.",
+     "why": "A finance workload with a measured gap to the exact optimum shows logical qubits being tested on a real decision problem rather than an abstract benchmark.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem/"
+      },
+      {
+       "label": "Infleqtion press release",
+       "url": "https://infleqtion.com/newsroom/announcements/jpmorganchase-and-infleqtion-test-logical-qubits-on-a-mortgage-pooling-problem/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-03",
+     "category": "Quantum",
+     "company": "Donostia International Physics Center",
+     "headline": "Google's 65-qubit Quantum Echoes benchmark reproduced on an ordinary CPU",
+     "summary": "Researchers from the Donostia International Physics Center and Los Alamos National Laboratory built a classical simulation method called Coherent-Core Simulation that reproduces the out-of-time-order correlator benchmarks from Google's 2025 Willow Quantum Echoes experiment. The 65-qubit case ran in 151 seconds per circuit on four CPU threads, against an estimate of 3.2 years per circuit on the Frontier supercomputer for exact tensor-network methods, and matched Willow's measured data above Google's signal threshold. The method tracks only the small group of strongly correlated qubits and treats the rest as a sampled background, rather than reconstructing the full quantum state.",
+     "why": "It challenges how quantum advantage claims are checked, since the correlations in these benchmarks can be simulated classically far more cheaply than the full state.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-04",
+     "category": "Policy",
+     "company": "Egypt Ministry of Communications and Information Technology",
+     "headline": "Egypt publishes a national quantum strategy running to 2030",
+     "summary": "Egypt's Ministry of Communications and Information Technology released the country's first National Quantum Technology Strategy, covering 2027 to 2030 with five strategic pillars and 13 national initiatives. The plan covers governance, talent, pilot applications in sectors including energy, finance, healthcare and transport, shared laboratories and quantum communications testbeds, and a post-quantum cryptography migration running to 2035. Its targets include quantum courses at 10 universities, 300 students and professionals trained, and 30 percent of designated government and critical infrastructure systems moved to post-quantum cryptography by 2030, with no central budget figure disclosed.",
+     "why": "National strategies set where public money and training go, and Egypt's plan ties quantum work to its own sectors and to a dated post-quantum migration.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "Quantum Computing Report",
+       "url": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/"
+      },
+      {
+       "label": "Egypt National Quantum Technology Strategy (PDF)",
+       "url": "https://ai.gov.eg/SynchedFiles/en/Resources/Egypt_National_Quantum_Technology_Strategy_En.pdf"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-05",
+     "category": "Policy",
+     "company": "Meta",
+     "headline": "Meta removes rival AI assistants from WhatsApp in most countries from December 14",
+     "summary": "Personal AI agent Instinct said Meta told it that from Monday, December 14, its assistant would stop working on WhatsApp in the United States, India and most other countries, while Europe, Brazil and Türkiye stay exempt after regulators there acted to keep access open. Meta confirmed that general-purpose AI assistants are not permitted to use the WhatsApp Business API, while its own Meta AI and Muse agent stay in the app, and businesses using AI to answer their own customers are not affected. The UK Competition and Markets Authority opened an investigation on December 9 into whether Meta is abusing a dominant position, and said it is minded to impose interim measures, while stating that no assumption should be made that competition law has been infringed.",
+     "why": "The cutoff removes a major channel for independent AI assistants while Meta's own agent keeps its place in the app, and regulators in the UK and Europe are now examining the move.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "UK CMA case page",
+       "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+      },
+      {
+       "label": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/technology/tech-news/ai-agent-instinct-gets-its-own-app-ahead-of-whatsapp-ban-ceo-noah-shinn-says-its-so-important-for-us-to-be-able-to-allow-users-to-choose-/articleshow/136708123.cms"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-06",
+     "category": "Cybersecurity",
+     "company": "StormBamboo",
+     "headline": "China-linked hackers used Nepal flood lures to target Tibetan groups",
+     "summary": "Volexity reported that the group it tracks as StormBamboo sent spear-phishing emails to more than 200 targets, mostly Tibetan and Nepalese organisations, a week after the August 26 Nepal-Tibet floods, asking for help verifying casualties and missing persons. The emails came from a compromised account belonging to Nepal's Bagmati provincial government and linked to files hosted on compromised Indian websites, including government domains. The files delivered a loader called HEADACHE that installs the Sliver backdoor, and Volexity assesses the group has operated since at least 2012.",
+     "why": "Disaster-themed lures sent from a trusted government account show how attackers borrow credibility to reach specific communities, and the same compromised infrastructure has been reused across campaigns since March.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+      },
+      {
+       "label": "Volexity",
+       "url": "https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-07",
+     "category": "Cybersecurity",
+     "company": "Cloudflare",
+     "headline": "Cloudflare pulls its 1.1.1.1 DNS resolver out of Belgium on January 2",
+     "summary": "Cloudflare will stop answering 1.1.1.1 queries from Belgian IP addresses on January 2, 2027, rather than comply with a Brussels court order to block copyright-infringing sites through the resolver. The order, sought by rights holders DAZN and The 12th Player, carries penalties of up to 100,000 euros per day, and Cloudflare says it has challenged the order for over a year while its appeal has not yet been heard. The company warned that users and devices with hard-coded DNS settings, including routers and sensors, could lose connectivity, and it has notified Belgium's Centre for Cybersecurity Belgium.",
+     "why": "A court order aimed at piracy blocking is taking a public privacy-focused resolver offline for a whole country, showing how DNS-level enforcement can remove infrastructure that legitimate users rely on.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-08",
+     "category": "Cloud & DevOps",
+     "company": "Microsoft",
+     "headline": "Azure Storage fault takes down services across multiple regions",
+     "summary": "A fault in Azure Storage that began at about 17:30 UTC on December 13 left storage resources unavailable across multiple regions, with dependent services including virtual machines, Key Vault, SQL Database and Cosmos DB affected. Microsoft traced the fault to the Host Agent software that manages the servers behind Azure Storage, which was terminating or failing to start, with indications of memory corruption and no evidence of a cybersecurity event. Microsoft validated a recovery procedure and said full recovery would take at least three hours, while warning that unplanned regional failovers could risk data loss.",
+     "why": "Storage sits underneath much of Azure, so one faulty component reached databases, applications and developer tools in many regions at once.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "Azure status page",
+       "url": "https://azure.status.microsoft/en-us/status/"
+      },
+      {
+       "label": "Developers Codex",
+       "url": "https://developerscodex.com/azure-outage-storage-host-agent/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-09",
+     "category": "Cloud & DevOps",
+     "company": "GitHub",
+     "headline": "GitHub webhooks degraded, then recovered after a failover",
+     "summary": "GitHub investigated degraded performance for webhooks from 19:13 UTC on December 13, mitigated the problem with a system failover by 19:47 UTC, and marked the incident resolved at 21:00 UTC. The status page says a detailed root cause analysis will follow.",
+     "why": "Webhooks carry the events that trigger continuous integration and automation, so degraded delivery stalls pipelines that depend on GitHub events.",
+     "source_date": "2026-12-13",
+     "sources": [
+      {
+       "label": "GitHub Status",
+       "url": "https://www.githubstatus.com/incidents/3frb6d8ttxj6"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-14-10",
+     "category": "Industry",
+     "company": "Black Box",
+     "headline": "Black Box wins a $500 million AI data centre order from a global hyperscaler",
+     "summary": "Black Box said it has won its largest single project order, worth more than $500 million (about 5,000 crore rupees), from a leading global hyperscaler for a data centre project in the United States. The work covers fibre connectivity infrastructure and network services for high-density AI and cloud workloads, and runs over 24 to 36 months. About $200 million converts interim authorisations already in the order backlog into a firm order, and over $300 million is new business, while the company ended the first half of FY27 with an order backlog of $1.04 billion, up 88 percent year on year.",
+     "why": "The order is worth close to half of the $1.04 billion backlog Black Box reported at the end of H1 FY27, and shows how much AI data centre construction is now worth to the suppliers building the infrastructure behind it.",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "CNBC-TV18",
+       "url": "https://www.tradingview.com/news/cnbctv:da7f703f8094b:0/"
+      },
+      {
+       "label": "News Associate",
+       "url": "https://newsassociate.com/2026/12/13/black-box-wins-data-centre-order-worth-500-million-from-global-hyperscaler/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

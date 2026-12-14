@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 01:38:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:31:37 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Azure Storage fault takes down services across multiple regions</title>
+      <link>https://signal.luzovi.com/brief/2026-12-14/08/</link>
+      <guid isPermaLink="false">brief-2026-12-14-08</guid>
+      <pubDate>Mon, 14 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>A fault in Azure Storage that began at about 17:30 UTC on December 13 left storage resources unavailable across multiple regions, with dependent services including virtual machines, Key Vault, SQL Database and Cosmos DB affected. Microsoft traced the fault to the Host Agent software that manages the servers behind Azure Storage, which was terminating or failing to start, with indications of memory corruption and no evidence of a cybersecurity event. Microsoft validated a recovery procedure and said full recovery would take at least three hours, while warning that unplanned regional failovers could risk data loss. Why it matters for tech: Storage sits underneath much of Azure, so one faulty component reached databases, applications and developer tools in many regions at once.</description>
+      <content:encoded><![CDATA[<p>A fault in Azure Storage that began at about 17:30 UTC on December 13 left storage resources unavailable across multiple regions, with dependent services including virtual machines, Key Vault, SQL Database and Cosmos DB affected. Microsoft traced the fault to the Host Agent software that manages the servers behind Azure Storage, which was terminating or failing to start, with indications of memory corruption and no evidence of a cybersecurity event. Microsoft validated a recovery procedure and said full recovery would take at least three hours, while warning that unplanned regional failovers could risk data loss.</p><p><strong>Why it matters for tech:</strong> Storage sits underneath much of Azure, so one faulty component reached databases, applications and developer tools in many regions at once.</p><p>Source: </p><ul><li><a href="https://azure.status.microsoft/en-us/status/">Azure status page</a></li><li><a href="https://developerscodex.com/azure-outage-storage-host-agent/">Developers Codex</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>GitHub webhooks degraded, then recovered after a failover</title>
+      <link>https://signal.luzovi.com/brief/2026-12-14/09/</link>
+      <guid isPermaLink="false">brief-2026-12-14-09</guid>
+      <pubDate>Mon, 14 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>GitHub investigated degraded performance for webhooks from 19:13 UTC on December 13, mitigated the problem with a system failover by 19:47 UTC, and marked the incident resolved at 21:00 UTC. The status page says a detailed root cause analysis will follow. Why it matters for tech: Webhooks carry the events that trigger continuous integration and automation, so degraded delivery stalls pipelines that depend on GitHub events.</description>
+      <content:encoded><![CDATA[<p>GitHub investigated degraded performance for webhooks from 19:13 UTC on December 13, mitigated the problem with a system failover by 19:47 UTC, and marked the incident resolved at 21:00 UTC. The status page says a detailed root cause analysis will follow.</p><p><strong>Why it matters for tech:</strong> Webhooks carry the events that trigger continuous integration and automation, so degraded delivery stalls pipelines that depend on GitHub events.</p><p>Source: </p><ul><li><a href="https://www.githubstatus.com/incidents/3frb6d8ttxj6">GitHub Status</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>HashiCorp says its Terraform cloud breach affected a small group of customers</title>
       <link>https://signal.luzovi.com/brief/2026-12-13/05/</link>

@@ -4,8 +4,26 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 01:38:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:31:37 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>China-linked hackers used Nepal flood lures to target Tibetan groups</title>
+      <link>https://signal.luzovi.com/brief/2026-12-14/06/</link>
+      <guid isPermaLink="false">brief-2026-12-14-06</guid>
+      <pubDate>Mon, 14 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Volexity reported that the group it tracks as StormBamboo sent spear-phishing emails to more than 200 targets, mostly Tibetan and Nepalese organisations, a week after the August 26 Nepal-Tibet floods, asking for help verifying casualties and missing persons. The emails came from a compromised account belonging to Nepal's Bagmati provincial government and linked to files hosted on compromised Indian websites, including government domains. The files delivered a loader called HEADACHE that installs the Sliver backdoor, and Volexity assesses the group has operated since at least 2012. Why it matters for tech: Disaster-themed lures sent from a trusted government account show how attackers borrow credibility to reach specific communities, and the same compromised infrastructure has been reused across campaigns since March.</description>
+      <content:encoded><![CDATA[<p>Volexity reported that the group it tracks as StormBamboo sent spear-phishing emails to more than 200 targets, mostly Tibetan and Nepalese organisations, a week after the August 26 Nepal-Tibet floods, asking for help verifying casualties and missing persons. The emails came from a compromised account belonging to Nepal's Bagmati provincial government and linked to files hosted on compromised Indian websites, including government domains. The files delivered a loader called HEADACHE that installs the Sliver backdoor, and Volexity assesses the group has operated since at least 2012.</p><p><strong>Why it matters for tech:</strong> Disaster-themed lures sent from a trusted government account show how attackers borrow credibility to reach specific communities, and the same compromised infrastructure has been reused across campaigns since March.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html">The Hacker News</a></li><li><a href="https://www.volexity.com/blog/2026/12/10/stormbamboo-exploits-a-disaster-in-nepal-for-targeted-spear-phishing/">Volexity</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cloudflare pulls its 1.1.1.1 DNS resolver out of Belgium on January 2</title>
+      <link>https://signal.luzovi.com/brief/2026-12-14/07/</link>
+      <guid isPermaLink="false">brief-2026-12-14-07</guid>
+      <pubDate>Mon, 14 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Cloudflare will stop answering 1.1.1.1 queries from Belgian IP addresses on January 2, 2027, rather than comply with a Brussels court order to block copyright-infringing sites through the resolver. The order, sought by rights holders DAZN and The 12th Player, carries penalties of up to 100,000 euros per day, and Cloudflare says it has challenged the order for over a year while its appeal has not yet been heard. The company warned that users and devices with hard-coded DNS settings, including routers and sensors, could lose connectivity, and it has notified Belgium's Centre for Cybersecurity Belgium. Why it matters for tech: A court order aimed at piracy blocking is taking a public privacy-focused resolver offline for a whole country, showing how DNS-level enforcement can remove infrastructure that legitimate users rely on.</description>
+      <content:encoded><![CDATA[<p>Cloudflare will stop answering 1.1.1.1 queries from Belgian IP addresses on January 2, 2027, rather than comply with a Brussels court order to block copyright-infringing sites through the resolver. The order, sought by rights holders DAZN and The 12th Player, carries penalties of up to 100,000 euros per day, and Cloudflare says it has challenged the order for over a year while its appeal has not yet been heard. The company warned that users and devices with hard-coded DNS settings, including routers and sensors, could lose connectivity, and it has notified Belgium's Centre for Cybersecurity Belgium.</p><p><strong>Why it matters for tech:</strong> A court order aimed at piracy blocking is taking a public privacy-focused resolver offline for a whole country, showing how DNS-level enforcement can remove infrastructure that legitimate users rely on.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Attackers used an AI agent framework to hunt for keys on breached web servers</title>
       <link>https://signal.luzovi.com/brief/2026-12-13/06/</link>

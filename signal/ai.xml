@@ -4,8 +4,17 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 01:38:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:31:37 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI's GPT-6.3 Astra turns out to be strong at video and 3D work</title>
+      <link>https://signal.luzovi.com/brief/2026-12-14/01/</link>
+      <guid isPermaLink="false">brief-2026-12-14-01</guid>
+      <pubDate>Mon, 14 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Two days after GPT-6.3 Astra became generally available, hands-on tests by Simon Willison show the model building a 30-second animated video from six generated images plus a custom animation engine it wrote itself, using 1,635 lines of C++, 660 lines of Python and 158 lines of JavaScript. The same tests had Astra drive Blender to model a kakapo parrot and upgrade a browser game, with other users sharing Three.js and Blender projects built the same way. With OpenAI's video model Sora retired earlier this year, Astra makes video from code and generated images instead, and the model itself launched on December 11 with native audio and video understanding and a persistent mode for long tasks. Why it matters for tech: It shows flagship models shifting from answering questions to producing finished media and code, with video now assembled from generated images and a program the model writes.</description>
+      <content:encoded><![CDATA[<p>Two days after GPT-6.3 Astra became generally available, hands-on tests by Simon Willison show the model building a 30-second animated video from six generated images plus a custom animation engine it wrote itself, using 1,635 lines of C++, 660 lines of Python and 158 lines of JavaScript. The same tests had Astra drive Blender to model a kakapo parrot and upgrade a browser game, with other users sharing Three.js and Blender projects built the same way. With OpenAI's video model Sora retired earlier this year, Astra makes video from code and generated images instead, and the model itself launched on December 11 with native audio and video understanding and a persistent mode for long tasks.</p><p><strong>Why it matters for tech:</strong> It shows flagship models shifting from answering questions to producing finished media and code, with video now assembled from generated images and a program the model writes.</p><p>Source: </p><ul><li><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">Simon Willison</a></li><li><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI newsroom</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>OpenAI's per-query water and power figures leave out training and local impact</title>
       <link>https://signal.luzovi.com/brief/2026-12-13/01/</link>
