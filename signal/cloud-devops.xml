@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 01:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:34:11 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google Cloud previews per-namespace egress IPs for GKE</title>
+      <link>https://signal.luzovi.com/brief/2026-12-15/06/</link>
+      <guid isPermaLink="false">brief-2026-12-15-06</guid>
+      <pubDate>Tue, 15 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Google Cloud has put granular NAT for Google Kubernetes Engine into preview for GKE Standard and Autopilot clusters. It assigns a dedicated static external IP address or a private NAT subnet to each Kubernetes namespace, so partner firewalls can allow or deny traffic per application instead of per cluster. The feature replaces the per-namespace proxy fleets teams previously ran, and it needs a GKE 1.37 or later cluster with Dataplane V2. Why it matters for tech: Regulated workloads often need a fixed egress address per application; this removes the proxy fleets teams ran to get one.</description>
+      <content:encoded><![CDATA[<p>Google Cloud has put granular NAT for Google Kubernetes Engine into preview for GKE Standard and Autopilot clusters. It assigns a dedicated static external IP address or a private NAT subnet to each Kubernetes namespace, so partner firewalls can allow or deny traffic per application instead of per cluster. The feature replaces the per-namespace proxy fleets teams previously ran, and it needs a GKE 1.37 or later cluster with Dataplane V2.</p><p><strong>Why it matters for tech:</strong> Regulated workloads often need a fixed egress address per application; this removes the proxy fleets teams ran to get one.</p><p>Source: </p><ul><li><a href="https://cloud.google.com/blog/products/networking/gke-granular-nat/">Google Cloud blog</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>WhatsApp, Instagram and Facebook disrupted for about two hours</title>
+      <link>https://signal.luzovi.com/brief/2026-12-15/07/</link>
+      <guid isPermaLink="false">brief-2026-12-15-07</guid>
+      <pubDate>Tue, 15 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>WhatsApp, Instagram and Facebook were disrupted worldwide on Monday morning, with the problems lasting about two hours. On WhatsApp, text messages often went through but photos, videos and files would not send, Instagram feeds would not refresh and uploads failed, and Facebook posts would not publish. Meta's status page showed high disruption to the WhatsApp Business Platform and Ads Manager, and the company said it was working to restore service without giving a cause. Why it matters for tech: When WhatsApp, Instagram and Facebook fail together, messaging, media sharing and posting stop for people and businesses across many countries at once.</description>
+      <content:encoded><![CDATA[<p>WhatsApp, Instagram and Facebook were disrupted worldwide on Monday morning, with the problems lasting about two hours. On WhatsApp, text messages often went through but photos, videos and files would not send, Instagram feeds would not refresh and uploads failed, and Facebook posts would not publish. Meta's status page showed high disruption to the WhatsApp Business Platform and Ads Manager, and the company said it was working to restore service without giving a cause.</p><p><strong>Why it matters for tech:</strong> When WhatsApp, Instagram and Facebook fail together, messaging, media sharing and posting stop for people and businesses across many countries at once.</p><p>Source: </p><ul><li><a href="https://metastatus.com/">Meta status page</a></li><li><a href="https://www.theweek.in/wire-updates/business/2026/12/14/whatsapp-instagram-facebook-hit-by-outage-users-in-india-unable-to-send-media-load-feeds.amp.html">PTI via The Week</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Azure Storage fault takes down services across multiple regions</title>
       <link>https://signal.luzovi.com/brief/2026-12-14/08/</link>

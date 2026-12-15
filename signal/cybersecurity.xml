@@ -4,8 +4,26 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 01:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:34:11 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Police seize 300-plus Akira servers in Operation Dystopia</title>
+      <link>https://signal.luzovi.com/brief/2026-12-15/08/</link>
+      <guid isPermaLink="false">brief-2026-12-15-08</guid>
+      <pubDate>Tue, 15 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Police and judicial authorities from a dozen countries seized or disrupted more than 300 servers and domains used by the Akira ransomware group in an action on December 9, announced on December 14 as Operation Dystopia. A 25-year-old Ukrainian citizen was arrested in Romania in connection with running a bulletproof hosting service for the group, and officers seized more than 3 million euros in cryptocurrency and ordinary currency. Europol links Akira to more than 12,000 victim organisations and about 355 million euros in extorted funds since the group appeared in March 2023. Why it matters for tech: Seizing infrastructure and arresting a hosting provider raises the cost of running a ransomware operation, and the recovered logs and wallets give investigators evidence to pursue further.</description>
+      <content:encoded><![CDATA[<p>Police and judicial authorities from a dozen countries seized or disrupted more than 300 servers and domains used by the Akira ransomware group in an action on December 9, announced on December 14 as Operation Dystopia. A 25-year-old Ukrainian citizen was arrested in Romania in connection with running a bulletproof hosting service for the group, and officers seized more than 3 million euros in cryptocurrency and ordinary currency. Europol links Akira to more than 12,000 victim organisations and about 355 million euros in extorted funds since the group appeared in March 2023.</p><p><strong>Why it matters for tech:</strong> Seizing infrastructure and arresting a hosting provider raises the cost of running a ransomware operation, and the recovered logs and wallets give investigators evidence to pursue further.</p><p>Source: </p><ul><li><a href="https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks">US Department of Justice</a></li><li><a href="https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft 365 flaw let phishing mail pass as 101 brands</title>
+      <link>https://signal.luzovi.com/brief/2026-12-15/09/</link>
+      <guid isPermaLink="false">brief-2026-12-15-09</guid>
+      <pubDate>Tue, 15 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Attackers impersonated 101 well-known brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, in phishing mail that passed Microsoft 365's SPF, DMARC and ARC checks. Guardio, which found the flaw and calls it SoftSeal, observed 50,000 of the messages and estimates the campaign at 10 million emails since it began in October. Microsoft fixed the flaw on December 6 and published advisory ADV260002 on December 10, saying no customer action is needed because a Defender for Office 365 containment rule blocks the pattern. Why it matters for tech: Phishing that passes SPF, DMARC and ARC looks genuine to both filters and recipients, so a flaw in a major mail platform can carry a large campaign straight to inboxes.</description>
+      <content:encoded><![CDATA[<p>Attackers impersonated 101 well-known brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, in phishing mail that passed Microsoft 365's SPF, DMARC and ARC checks. Guardio, which found the flaw and calls it SoftSeal, observed 50,000 of the messages and estimates the campaign at 10 million emails since it began in October. Microsoft fixed the flaw on December 6 and published advisory ADV260002 on December 10, saying no customer action is needed because a Defender for Office 365 containment rule blocks the pattern.</p><p><strong>Why it matters for tech:</strong> Phishing that passes SPF, DMARC and ARC looks genuine to both filters and recipients, so a flaw in a major mail platform can carry a large campaign straight to inboxes.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/">BleepingComputer</a></li><li><a href="https://msrc.microsoft.com/update-guide/vulnerability/ADV260002">Microsoft MSRC advisory ADV260002</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>China-linked hackers used Nepal flood lures to target Tibetan groups</title>
       <link>https://signal.luzovi.com/brief/2026-12-14/06/</link>

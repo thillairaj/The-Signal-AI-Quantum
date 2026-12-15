@@ -4,8 +4,35 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 01:31:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:34:11 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google rolls out a free Gemini agent in its app</title>
+      <link>https://signal.luzovi.com/brief/2026-12-15/01/</link>
+      <guid isPermaLink="false">brief-2026-12-15-01</guid>
+      <pubDate>Tue, 15 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google has started rolling out a redesigned Gemini agent at no cost in the United States, Canada, Australia and South Korea, with more countries to follow early next year. The agent lives in a new Agent tab and keeps one continuous conversation across mobile, web, macOS and Windows, carrying tasks and context from one session to the next. Google also added agentic features to Gemini Live, which can now handle several requests at once and keep working after a call ends, free in more than 70 languages. Why it matters for tech: It puts a persistent agent that works across apps into the free tier of a mainstream assistant, which raises the bar for what rival assistants must offer without a subscription.</description>
+      <content:encoded><![CDATA[<p>Google has started rolling out a redesigned Gemini agent at no cost in the United States, Canada, Australia and South Korea, with more countries to follow early next year. The agent lives in a new Agent tab and keeps one continuous conversation across mobile, web, macOS and Windows, carrying tasks and context from one session to the next. Google also added agentic features to Gemini Live, which can now handle several requests at once and keep working after a call ends, free in more than 70 languages.</p><p><strong>Why it matters for tech:</strong> It puts a persistent agent that works across apps into the free tier of a mainstream assistant, which raises the bar for what rival assistants must offer without a subscription.</p><p>Source: </p><ul><li><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Google blog: Meet the new Gemini agent</a></li><li><a href="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/">Ars Technica</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI launches Skydive, a faster way for ChatGPT to operate a computer</title>
+      <link>https://signal.luzovi.com/brief/2026-12-15/02/</link>
+      <guid isPermaLink="false">brief-2026-12-15-02</guid>
+      <pubDate>Tue, 15 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>OpenAI has launched Skydive, a new way to control a Mac through the ChatGPT desktop app by speaking or typing what needs doing. Instead of taking screenshots in turns, Skydive streams live video of the desktop to the model, and OpenAI says its response time is 17 times faster than the existing computer-use feature on the Default tier and 26 times faster on the Fastest tier. In OpenAI's tests on the OSWorld benchmark, Skydive finished desktop tasks in about two minutes each, against 11 minutes before, and it is rolling out to Pro users outside the European Economic Area, the United Kingdom and Switzerland, and to Business Premium users globally. Why it matters for tech: Computer use has been slow and error-prone; a large speed gain makes an agent that drives real desktop software practical for everyday work.</description>
+      <content:encoded><![CDATA[<p>OpenAI has launched Skydive, a new way to control a Mac through the ChatGPT desktop app by speaking or typing what needs doing. Instead of taking screenshots in turns, Skydive streams live video of the desktop to the model, and OpenAI says its response time is 17 times faster than the existing computer-use feature on the Default tier and 26 times faster on the Fastest tier. In OpenAI's tests on the OSWorld benchmark, Skydive finished desktop tasks in about two minutes each, against 11 minutes before, and it is rolling out to Pro users outside the European Economic Area, the United Kingdom and Switzerland, and to Business Premium users globally.</p><p><strong>Why it matters for tech:</strong> Computer use has been slow and error-prone; a large speed gain makes an agent that drives real desktop software practical for everyday work.</p><p>Source: </p><ul><li><a href="https://openai.com/index/meet-skydive">OpenAI: Meet Skydive</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tiny weight edits strip AI refusal, but a training defence still holds</title>
+      <link>https://signal.luzovi.com/brief/2026-12-15/03/</link>
+      <guid isPermaLink="false">brief-2026-12-15-03</guid>
+      <pubDate>Tue, 15 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Microsoft Azure researchers used Claude Opus 5.5 to find small, targeted weight edits that remove refusal behaviour from two open-weight models, Qwen3-14B and Qwen3.5-27B, changing only 0.04 to 0.39 percent of the stored weights. The edited models stopped refusing harmful requests on the HarmBench test while staying within a tenth of a point of the originals on standard capability tests. A training-based defence called Fool's Gold still held: 53 to 96 percent of the useful-looking answers to harmful requests still carried a planted flaw, against 0 to 32 percent without the defence. Why it matters for tech: It shows refusal alone is a fragile safety layer for open-weight models, and that defences built into training can survive even when refusal is stripped.</description>
+      <content:encoded><![CDATA[<p>Microsoft Azure researchers used Claude Opus 5.5 to find small, targeted weight edits that remove refusal behaviour from two open-weight models, Qwen3-14B and Qwen3.5-27B, changing only 0.04 to 0.39 percent of the stored weights. The edited models stopped refusing harmful requests on the HarmBench test while staying within a tenth of a point of the originals on standard capability tests. A training-based defence called Fool's Gold still held: 53 to 96 percent of the useful-looking answers to harmful requests still carried a planted flaw, against 0 to 32 percent without the defence.</p><p><strong>Why it matters for tech:</strong> It shows refusal alone is a fragile safety layer for open-weight models, and that defences built into training can survive even when refusal is stripped.</p><p>Source: </p><ul><li><a href="https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/">Microsoft Research</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>OpenAI's GPT-6.3 Astra turns out to be strong at video and 3D work</title>
       <link>https://signal.luzovi.com/brief/2026-12-14/01/</link>

@@ -8005,6 +8005,219 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "category": "AI",
+     "company": "Google",
+     "headline": "Google rolls out a free Gemini agent in its app",
+     "id": "brief-2026-12-15-01",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Google blog: Meet the new Gemini agent",
+       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      },
+      {
+       "label": "Ars Technica",
+       "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+      }
+     ],
+     "summary": "Google has started rolling out a redesigned Gemini agent at no cost in the United States, Canada, Australia and South Korea, with more countries to follow early next year. The agent lives in a new Agent tab and keeps one continuous conversation across mobile, web, macOS and Windows, carrying tasks and context from one session to the next. Google also added agentic features to Gemini Live, which can now handle several requests at once and keep working after a call ends, free in more than 70 languages.",
+     "why": "It puts a persistent agent that works across apps into the free tier of a mainstream assistant, which raises the bar for what rival assistants must offer without a subscription."
+    },
+    {
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI launches Skydive, a faster way for ChatGPT to operate a computer",
+     "id": "brief-2026-12-15-02",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "OpenAI: Meet Skydive",
+       "url": "https://openai.com/index/meet-skydive"
+      }
+     ],
+     "summary": "OpenAI has launched Skydive, a new way to control a Mac through the ChatGPT desktop app by speaking or typing what needs doing. Instead of taking screenshots in turns, Skydive streams live video of the desktop to the model, and OpenAI says its response time is 17 times faster than the existing computer-use feature on the Default tier and 26 times faster on the Fastest tier. In OpenAI's tests on the OSWorld benchmark, Skydive finished desktop tasks in about two minutes each, against 11 minutes before, and it is rolling out to Pro users outside the European Economic Area, the United Kingdom and Switzerland, and to Business Premium users globally.",
+     "why": "Computer use has been slow and error-prone; a large speed gain makes an agent that drives real desktop software practical for everyday work."
+    },
+    {
+     "category": "AI",
+     "company": "Microsoft",
+     "headline": "Tiny weight edits strip AI refusal, but a training defence still holds",
+     "id": "brief-2026-12-15-03",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Microsoft Research",
+       "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+      }
+     ],
+     "summary": "Microsoft Azure researchers used Claude Opus 5.5 to find small, targeted weight edits that remove refusal behaviour from two open-weight models, Qwen3-14B and Qwen3.5-27B, changing only 0.04 to 0.39 percent of the stored weights. The edited models stopped refusing harmful requests on the HarmBench test while staying within a tenth of a point of the originals on standard capability tests. A training-based defence called Fool's Gold still held: 53 to 96 percent of the useful-looking answers to harmful requests still carried a planted flaw, against 0 to 32 percent without the defence.",
+     "why": "It shows refusal alone is a fragile safety layer for open-weight models, and that defences built into training can survive even when refusal is stripped."
+    },
+    {
+     "category": "Quantum",
+     "company": "IonQ",
+     "headline": "IonQ and the UAE Cyber Security Council to explore a quantum centre",
+     "id": "brief-2026-12-15-04",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "IonQ newsroom",
+       "url": "https://ionq.com/news/the-uae-cyber-security-council-and-ionq-announce-strategic-collaboration-to-advance-quantum-technologies-in-the-uae"
+      }
+     ],
+     "summary": "The UAE Cyber Security Council and IonQ have agreed a strategic collaboration to explore cooperation in quantum computing, networking, sensing and quantum-safe cybersecurity. The partners will look at setting up a Quantum Technologies Center of Excellence and Innovation in the UAE, with training for universities, enterprises and government bodies, and demonstrations of quantum-safe security technology. Specific scope, timelines and terms are still to be agreed, and any activity needs definitive agreements and export-control approvals.",
+     "why": "Governments are pairing quantum hardware plans with quantum-safe security work, so national cyber strategy is now part of quantum deals."
+    },
+    {
+     "category": "Quantum",
+     "company": "QuamCore",
+     "headline": "QuamCore raises $34 million to build a compact quantum computer",
+     "id": "brief-2026-12-15-05",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "The Quantum Insider",
+       "url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/"
+      }
+     ],
+     "summary": "Israeli quantum computing company QuamCore has raised $34 million in a Series A-1 round led by Aleph, taking its total reported funding to $69 million. The company is building a compact superconducting quantum computer, aiming to demonstrate a 128-qubit system by the end of 2027 and eventually fit one million qubits in a single cryostat. The money will fund hardware work including superconducting qubit chips, control electronics placed inside the cryostat, and three-dimensional chip packaging.",
+     "why": "A compact machine design is QuamCore's bet for cutting the cost and power of quantum hardware, and the round funds its push toward a 128-qubit system by the end of 2027."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "Google",
+     "headline": "Google Cloud previews per-namespace egress IPs for GKE",
+     "id": "brief-2026-12-15-06",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Google Cloud blog",
+       "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/"
+      }
+     ],
+     "summary": "Google Cloud has put granular NAT for Google Kubernetes Engine into preview for GKE Standard and Autopilot clusters. It assigns a dedicated static external IP address or a private NAT subnet to each Kubernetes namespace, so partner firewalls can allow or deny traffic per application instead of per cluster. The feature replaces the per-namespace proxy fleets teams previously ran, and it needs a GKE 1.37 or later cluster with Dataplane V2.",
+     "why": "Regulated workloads often need a fixed egress address per application; this removes the proxy fleets teams ran to get one."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "Meta",
+     "headline": "WhatsApp, Instagram and Facebook disrupted for about two hours",
+     "id": "brief-2026-12-15-07",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Meta status page",
+       "url": "https://metastatus.com/"
+      },
+      {
+       "label": "PTI via The Week",
+       "url": "https://www.theweek.in/wire-updates/business/2026/12/14/whatsapp-instagram-facebook-hit-by-outage-users-in-india-unable-to-send-media-load-feeds.amp.html"
+      }
+     ],
+     "summary": "WhatsApp, Instagram and Facebook were disrupted worldwide on Monday morning, with the problems lasting about two hours. On WhatsApp, text messages often went through but photos, videos and files would not send, Instagram feeds would not refresh and uploads failed, and Facebook posts would not publish. Meta's status page showed high disruption to the WhatsApp Business Platform and Ads Manager, and the company said it was working to restore service without giving a cause.",
+     "why": "When WhatsApp, Instagram and Facebook fail together, messaging, media sharing and posting stop for people and businesses across many countries at once."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Akira",
+     "headline": "Police seize 300-plus Akira servers in Operation Dystopia",
+     "id": "brief-2026-12-15-08",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "US Department of Justice",
+       "url": "https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks"
+      },
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+      }
+     ],
+     "summary": "Police and judicial authorities from a dozen countries seized or disrupted more than 300 servers and domains used by the Akira ransomware group in an action on December 9, announced on December 14 as Operation Dystopia. A 25-year-old Ukrainian citizen was arrested in Romania in connection with running a bulletproof hosting service for the group, and officers seized more than 3 million euros in cryptocurrency and ordinary currency. Europol links Akira to more than 12,000 victim organisations and about 355 million euros in extorted funds since the group appeared in March 2023.",
+     "why": "Seizing infrastructure and arresting a hosting provider raises the cost of running a ransomware operation, and the recovered logs and wallets give investigators evidence to pursue further."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Microsoft",
+     "headline": "Microsoft 365 flaw let phishing mail pass as 101 brands",
+     "id": "brief-2026-12-15-09",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+      },
+      {
+       "label": "Microsoft MSRC advisory ADV260002",
+       "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002"
+      }
+     ],
+     "summary": "Attackers impersonated 101 well-known brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, in phishing mail that passed Microsoft 365's SPF, DMARC and ARC checks. Guardio, which found the flaw and calls it SoftSeal, observed 50,000 of the messages and estimates the campaign at 10 million emails since it began in October. Microsoft fixed the flaw on December 6 and published advisory ADV260002 on December 10, saying no customer action is needed because a Defender for Office 365 containment rule blocks the pattern.",
+     "why": "Phishing that passes SPF, DMARC and ARC looks genuine to both filters and recipients, so a flaw in a major mail platform can carry a large campaign straight to inboxes."
+    },
+    {
+     "category": "Industry",
+     "company": "Oracle",
+     "headline": "Oracle revenue up 38 percent as AI cloud demand lifts its quarter",
+     "id": "brief-2026-12-15-10",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Reuters",
+       "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/"
+      },
+      {
+       "label": "Oracle Q2 FY27 results (PR Newswire)",
+       "url": "https://www.morningstar.com/news/pr-newswire/20261214sf19402/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion"
+      }
+     ],
+     "summary": "Oracle reported revenue of $22.1 billion for its fiscal second quarter, up 38 percent from a year earlier and ahead of its own guidance by nearly $1 billion. Cloud revenue rose 80 percent to $14.3 billion, with cloud infrastructure revenue up 146 percent to $10.0 billion, and the company's contracted backlog reached $638 billion. Free cash flow was negative $24.4 billion in the quarter as data centre spending came earlier than planned, and Oracle forecast third-quarter revenue of $23.38 billion to $24.07 billion.",
+     "why": "Oracle's quarter is a read on AI infrastructure spending: demand for capacity is still climbing, while the negative cash flow shows how much building it costs up front."
+    },
+    {
+     "category": "Industry",
+     "company": "Kodiak AI",
+     "headline": "Kodiak starts daily driverless trucking for IKEA in Texas",
+     "id": "brief-2026-12-15-11",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Kodiak AI press release",
+       "url": "https://kodiak.ai/news/kodiak-launches-driverless-highway-service-ikea"
+      },
+      {
+       "label": "Reuters",
+       "url": "https://www.reuters.com/technology/kodiak-ai-launches-driverless-trucking-service-ikea-texas-2026-12-14/"
+      }
+     ],
+     "summary": "Kodiak AI has started daily commercial driverless trucking for IKEA in Texas, running between Dallas and Houston with no human inside the cab. IKEA is Kodiak's first driverless long-haul customer, and Kodiak completed its first driverless trip for the retailer on December 5 after four years of testing on the route. The two companies have moved nearly 1,400 loads over more than 800,000 miles since they began working together in 2022.",
+     "why": "Daily paid driverless runs for a large retailer move the technology from trials to regular commercial service on a busy freight route."
+    },
+    {
+     "category": "Policy",
+     "company": "India Ministry of Communications",
+     "headline": "India orders messaging apps to tie accounts to SIMs from January",
+     "id": "brief-2026-12-15-12",
+     "source_date": "2026-12-14",
+     "sources": [
+      {
+       "label": "Press Information Bureau",
+       "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2348812&lang=1&reg=1"
+      },
+      {
+       "label": "The Hacker News",
+       "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
+      }
+     ],
+     "summary": "India's Department of Telecommunications has told major messaging app providers that new user accounts may be created only with SIM binding from January 1, 2027. For accounts already active on December 31, 2026, providers must check automatically through the app that the SIM of the registered mobile number is present in the device. The ministry asked providers to follow a graded, non-intrusive approach, with in-app guidance and online help, phased restrictions, and logout only after adequate opportunity to comply; web versions linked to a SIM-based device are unaffected.",
+     "why": "The rule ties messaging accounts to a physical SIM, changing how accounts are created and verified on apps used across India."
+    }
+   ]
   }
  ]
 }
