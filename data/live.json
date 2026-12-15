@@ -1,28 +1,8 @@
 {
-  "updated": "2026-12-15T05:59:54+05:30",
-  "next_update": "2026-12-15T06:00:00+05:30",
+  "updated": "2026-12-15T08:06:04+05:30",
+  "next_update": "2026-12-15T08:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-14-02",
-      "published": "2026-12-14T04:00:00+05:30",
-      "category": "Policy",
-      "company": "Meta",
-      "headline": "Meta blocks rival AI assistants on WhatsApp outside Europe, Brazil and Türkiye",
-      "what": "Meta is removing general purpose AI assistants from the WhatsApp Business API in most countries from Monday, December 14. Personal AI agents such as Instinct will stop working on WhatsApp in the United States, India and most other markets, while Europe, Brazil and Türkiye stay exempt after regulators there acted to keep access open. Meta's own AI assistant and agent stay available inside WhatsApp. The rule covers assistants whose main product is the AI itself, and businesses using AI to answer their own customers are not affected.",
-      "why": "WhatsApp is one of the largest messaging platforms in the world, so losing access removes a major channel for independent AI assistants just as Meta promotes its own agent in the same app. The UK competition regulator opened an investigation on December 9 into whether Meta is abusing a dominant position, and the European Commission ordered access restored for rivals in June.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "UK CMA case page",
-          "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
-        },
-        {
-          "label": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/ai-agent-instinct-gets-its-own-app-ahead-of-whatsapp-ban-ceo-noah-shinn-says-its-so-important-for-us-to-be-able-to-allow-users-to-choose-/articleshow/136708123.cms"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-14-04",
       "published": "2026-12-14T08:00:00+05:30",
@@ -64,6 +44,62 @@
         {
           "label": "CNA",
           "url": "https://www.channelnewsasia.com/business/australias-wesfarmers-flags-further-customer-data-breach-bunnings-6714101"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-14-06",
+      "published": "2026-12-14T20:00:00+05:30",
+      "category": "AI",
+      "company": "Meta",
+      "headline": "Meta planned to scan up to 20 million books to train its AI models, court files show",
+      "what": "Newly unsealed court documents show Meta ran an internal programme called Project Vellum to buy print books in bulk, cut off their spines and scan the pages to train its Muse family of AI models. At one point the plan covered buying and scanning up to 20 million books within months, with one scenario weighing one million books for 20 to 80 million dollars in one to two weeks. Meta had already bought 2.39 million books by late October 2025, according to an internal chart. The documents surfaced in copyright cases brought by authors and publishers. Meta says scanning lawfully bought books is fair use, citing a 2025 court ruling, and declined to say whether the programme still runs.",
+      "why": "Training data is now a central legal question for AI companies, and these documents show the scale at which Meta sourced books for its models. The cases could set the terms under which AI firms may use published work, which affects authors, publishers and every company building large models.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
+        },
+        {
+          "label": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/world/meta-sought-to-scan-up-to-20-million-books-to-train-ai-models-report/4158710"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-14-07",
+      "published": "2026-12-14T22:00:00+05:30",
+      "category": "AI",
+      "company": "Apple",
+      "headline": "Apple widens Siri AI to more devices and languages with its 27.3 updates",
+      "what": "Apple has released its 27.3 software updates, which extend the more capable Siri AI to more tasks across Apple apps such as Calendar, Messages, Mail, Photos and Notes. Siri can now handle multi-step requests like sorting photos into an album or moving a set of emails into a folder. The assistant gains four more languages, Chinese (Traditional), Norwegian, Turkish and Vietnamese, and arrives on HomePod mini 2 and in the Camera app on iPad. Two features, Siri Recap and Live Rewind, stay in beta for now. The updates also bring a redesigned Health app, vertical tabs in Safari and new options for the iPhone Duo.",
+      "why": "Siri is the voice assistant on hundreds of millions of Apple devices, so a wider rollout changes what the assistant can do for everyday users. The expansion also shows Apple pushing its AI assistant further into health, photos and messaging as it competes with rival assistants from Google and OpenAI.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-15-03",
+      "published": "2026-12-15T00:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "DEUTZ",
+      "headline": "DEUTZ diagnostic software updater delivered credential theft malware to hundreds of firms",
+      "what": "Microsoft says attackers took over the update channel for SerDia, the engine diagnostic software of German manufacturer DEUTZ, and used its updater to send credential stealing malware to more than 1,000 devices across hundreds of organisations. The malware collected browser logins, Windows credentials, SSH keys, cloud and developer credentials, and VPN settings. Microsoft found the attackers revised and resent the collection script seven times in under two hours, a pace it says fits an AI-driven attack framework, possibly derived from the ARTEX tool. Microsoft stresses the AI link is not proven and names no attacker. The campaign was first spotted by security firm Field Effect in early December.",
+      "why": "Software updaters are trusted channels, so compromising one turns a routine update into a way into hundreds of companies at once. The case also shows attackers testing AI-driven tools that can rewrite and resend malware in minutes, leaving defenders less time to respond.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
         }
       ]
     },
