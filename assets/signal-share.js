@@ -132,15 +132,23 @@ window.SignalShare = (function () {
       var wThe = x.measureText("The ").width;
       x.fillText("The ", pad, y + 42);
       x.font = "italic 44px 'DM Serif Display', Georgia, serif";
+      var wSignal = x.measureText("Signal").width;
       x.fillText("Signal", pad + wThe, y + 42);
-      try { x.letterSpacing = "3.5px"; } catch (e) {}
-      x.font = "700 22px Figtree, system-ui, sans-serif";
-      x.fillStyle = v.muted; x.textAlign = "right";
-      /* the type label is capped at about 55% of the content width and
-         shortened with an ellipsis, so it can never run into the
-         wordmark at the left of the top row. */
+      /* the type label sits right of the wordmark. It shrinks to fit the
+         space actually available beside the wordmark, so the full label
+         always shows; it is shortened with an ellipsis only if it still
+         does not fit at the smallest size. */
       var typeText = String(card.type || "").toUpperCase();
-      var typeMax = Math.floor(maxW * 0.55);
+      var typeMax = right - (pad + wThe + wSignal + 48);
+      var typeSize = 22;
+      var setTypeFont = function () {
+        try { x.letterSpacing = (3.5 * typeSize / 22).toFixed(2) + "px"; } catch (e) {}
+        x.font = "700 " + typeSize + "px Figtree, system-ui, sans-serif";
+      };
+      setTypeFont();
+      while (typeSize > 15 && x.measureText(typeText).width > typeMax) {
+        typeSize -= 1; setTypeFont();
+      }
       if (x.measureText(typeText).width > typeMax) {
         while (typeText.length > 1 &&
                x.measureText(typeText + "\u2026").width > typeMax) {
@@ -148,6 +156,7 @@ window.SignalShare = (function () {
         }
         typeText = typeText.replace(/[\s,.;:]+$/, "") + "\u2026";
       }
+      x.fillStyle = v.muted; x.textAlign = "right";
       var coverSize = coverImg ? 168 : 0;
       x.fillText(typeText, right, y + 38 + (coverImg ? coverSize + 34 : 0));
       x.textAlign = "left";
@@ -177,13 +186,20 @@ window.SignalShare = (function () {
       x.fillText(pillText, pad + 22, y + 31);
       /* topic pill: a second box on the same line, in the same colour and
          style as the technology pill, holding the item's topic where the
-         item has one. It shortens with an ellipsis so the two boxes
+         item has one. It shrinks to fit the room left on the line and
+         shortens with an ellipsis only as a last resort, so the two boxes
          always stay on one line inside the image margins. */
       if (card.topic) {
         var topicGap = 14;
         var topicText = String(card.topic);
         var topicRoom = maxW - pw - topicGap - 44;
         if (topicRoom > 40) {
+          var topicSize = 24;
+          x.font = "700 " + topicSize + "px Figtree, system-ui, sans-serif";
+          while (topicSize > 19 && x.measureText(topicText).width > topicRoom) {
+            topicSize -= 1;
+            x.font = "700 " + topicSize + "px Figtree, system-ui, sans-serif";
+          }
           if (x.measureText(topicText).width > topicRoom) {
             while (topicText.length > 1 &&
                    x.measureText(topicText + "\u2026").width > topicRoom) {
@@ -195,7 +211,8 @@ window.SignalShare = (function () {
           roundRectPath(x, pad + pw + topicGap, y, topicW, 46, 23);
           x.fillStyle = v.pillbg; x.fill();
           x.fillStyle = v.pillfg;
-          x.fillText(topicText, pad + pw + topicGap + 22, y + 31);
+          x.fillText(topicText, pad + pw + topicGap + 22,
+                     y + 23 + Math.round(topicSize * 0.36));
         }
       }
       y += 46 + 30;
