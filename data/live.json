@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T06:03:30+05:30",
-  "next_update": "2026-12-16T08:00:00+05:30",
+  "updated": "2026-12-16T08:04:24+05:30",
+  "next_update": "2026-12-16T10:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -40,6 +40,26 @@
         {
           "label": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-16-03",
+      "published": "2026-12-16T04:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Origin Energy",
+      "headline": "Origin Energy investigates unauthorised access to customer data in its online portal",
+      "what": "Origin Energy, Australia's largest electricity and gas provider, said it is investigating unauthorised access to customer information through its online customer portal. The company found the access during ongoing security testing and said the information accessed so far appears to include customer names, addresses and telephone numbers. The number of customers affected and the full scope of the data accessed are still being established. Origin said it has identified how the system was entered and has secured it, and that the portal remains open for customers. It is the company's second cyber incident in a week, after a breach at its 1Bill bill management unit disclosed on December 14.",
+      "why": "Origin supplies energy to millions of Australian households, so unauthorised access to its customer portal puts personal contact details at risk of misuse in scams. Two incidents in one week at the same company, months after a July breach exposed payment details of about 900,000 customers, show sustained pressure on the company's systems and on Australia's energy sector.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Origin Energy statement",
+          "url": "https://www.originenergy.com.au/about/investors-media/origin-investigating-cyber-security-incident/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/australias-origin-energy-probes-second-cybersecurity-incident-week-2026-12-16/"
         }
       ]
     }
