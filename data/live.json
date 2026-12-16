@@ -1,48 +1,8 @@
 {
-  "updated": "2026-12-17T01:59:13+05:30",
-  "next_update": "2026-12-17T02:00:00+05:30",
+  "updated": "2026-12-17T04:00:30+05:30",
+  "next_update": "2026-12-17T06:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-16-02",
-      "published": "2026-12-16T00:00:00+05:30",
-      "category": "Industry",
-      "company": "Rocket Lab",
-      "headline": "FCC clears Rocket Lab's about $8 billion purchase of Iridium",
-      "what": "The United States Federal Communications Commission approved Rocket Lab's acquisition of satellite operator Iridium Communications, the last regulatory approval the deal needed. Rocket Lab said it expects the purchase to close on or about December 17. The deal, agreed in June, values Iridium at about $8 billion, with shareholders receiving $54 per share in cash and stock. Rocket Lab will run Iridium's 66 satellite constellation through its space services business.",
-      "why": "The approval turns Rocket Lab from a launch company into an operator of a global satellite network, giving it Iridium's L-band spectrum for direct to device services and a working constellation of 66 satellites. Closing months ahead of the original mid 2027 target speeds up that shift.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "GlobeNewswire (Rocket Lab release)",
-          "url": "https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html"
-        },
-        {
-          "label": "Light Reading",
-          "url": "https://www.lightreading.com/regulatory-politics/fcc-approves-rocket-lab-iridium-deal"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-16-01",
-      "published": "2026-12-16T02:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Redsys",
-      "headline": "Redsys says November cyberattack may have exposed about 500,000 bank cards",
-      "what": "Redsys, Spain's main electronic payments platform, said a cyberattack detected on November 30 may have exposed data from about 500,000 bank cards, including 397,000 domestic cards and 103,000 international cards. The exposed data includes card numbers, expiry dates and security codes from online purchases where shoppers typed their card details in by hand. The company said the attack was stopped the same day, that no fraud linked to the incident has been found so far, and that in-store payments, Bizum transfers and purchases using saved cards were not affected. Redsys said it waited to disclose the incident to keep criminals from using the information for further attacks, and that it informed Spanish financial, data protection and cybersecurity authorities.",
-      "why": "Redsys processes payments for 1.6 million merchants, so a breach of its online gateway reaches a large share of Spanish card payments. The incident shows how a single payment processor can expose card details at scale, and banks have moved to block and replace affected cards as a precaution.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Reuters via Euronext",
-          "url": "https://live.euronext.com/en/financial-news/spains-redsys-says-november-cyberattack-may-have-affected-500000-bank-cards"
-        },
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-16-03",
       "published": "2026-12-16T04:00:00+05:30",
@@ -64,26 +24,6 @@
       ]
     },
     {
-      "id": "live-2026-12-16-04",
-      "published": "2026-12-16T02:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Allstate",
-      "headline": "Allstate says cyberattacks it believes were AI driven caused its November outage",
-      "what": "Allstate said in a filing with the United States Securities and Exchange Commission on December 15 that it identified periods of suspicious activity in its technology environment beginning November 18, which the company now believes were artificial intelligence driven cyberattacks. The insurer said it activated its incident response process, brought in external forensic experts, and took applications offline and suspended access to certain systems. Those steps temporarily disrupted customer service, agent support and new business sales. Allstate said the investigation is ongoing and the full scope, nature and impact are not yet known, that it does not believe the incident has had or is reasonably likely to have a material impact on its financial condition or results, and that it has notified law enforcement and is responding to inquiries from regulatory authorities. The filing does not say whether customer or employee data was accessed.",
-      "why": "Allstate is one of the largest property and casualty insurers in the United States, and the filing is a rare public statement by a large insurer attributing a weeks long systems outage to AI driven attacks. The company gave no technical detail on how it reached that conclusion, so the attribution rests on its own assessment while the investigation continues.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-        },
-        {
-          "label": "Channel NewsAsia",
-          "url": "https://www.channelnewsasia.com/business/allstate-investigates-ai-driven-cyberattacks-sees-no-material-financial-impact-6718881"
-        }
-      ]
-    },
-    {
       "id": "live-2026-12-16-05",
       "published": "2026-12-16T04:00:00+05:30",
       "category": "Industry",
@@ -100,6 +40,26 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-17-01",
+      "published": "2026-12-17T02:00:00+05:30",
+      "category": "Industry",
+      "company": "SpaceX",
+      "headline": "SpaceX is developing an in-house AI chip with Broadcom, Reuters sources say",
+      "what": "Reuters reported on December 16, citing two people briefed on the plans, that SpaceX is developing an AI chip with Broadcom. One person said SpaceX plans to produce the chip as early as mid 2028, while both people said the design might not be ready for fabrication until 2029. One person said the plan includes contracting fabrication to Taiwan Semiconductor Manufacturing Company, and both said the plans do not include using Terafab, the Texas chip plant that Tesla and SpaceX are building. SpaceX, Broadcom and Nvidia did not immediately respond to requests for comment, and TSMC declined to comment.",
+      "why": "A custom chip would give SpaceX its own AI processor and could reduce its reliance on Nvidia, which supplies the graphics processors used for large AI training runs. Broadcom already helps large cloud companies such as Alphabet's Google design custom AI processors and has emerged as one of Nvidia's largest rivals in that work. No chip specifications, production volume or contract value have been disclosed, and none of the companies has confirmed the plan.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/"
+        },
+        {
+          "label": "Reuters via WTBY",
+          "url": "https://wtbx.com/2026/12/16/exclusive-spacex-developing-in-house-ai-chip-with-broadcom-sources-say/"
         }
       ]
     }
