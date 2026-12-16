@@ -8218,6 +8218,203 @@
      "why": "The rule ties messaging accounts to a physical SIM, changing how accounts are created and verified on apps used across India."
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "category": "AI",
+     "company": "Google",
+     "headline": "Google ships Gemini Decision 2, a model that answers instead of writing",
+     "id": "brief-2026-12-16-01",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "Google DeepMind: Gemini Decision 2",
+       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+      }
+     ],
+     "summary": "Google DeepMind has released Gemini Decision 2, a decision model that returns probability scores for fixed questions instead of generating text, handling text, images, audio, video and PDFs in one step. It ties for the top spot on the Artificial Analysis Decision Index with a score of 79 and answers in 120 to 170 milliseconds, at $0.10 per million input tokens with no charge for output tokens. The model is available now in Google AI Studio and in public preview for business users, and Google says more than 30 billion decisions have already been scored through the Decisions API since it launched last month.",
+     "why": "Decision models turn the small judgment calls inside AI agents into fast, cheap API calls, and this release puts a leading one in Google's mainstream developer tools."
+    },
+    {
+     "category": "AI",
+     "company": "NVIDIA",
+     "headline": "NVIDIA releases an open 8-billion-parameter decision model for AI agents",
+     "id": "brief-2026-12-16-02",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "NVIDIA Technical Blog: Nemotron 3.5 Decision",
+       "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+      }
+     ],
+     "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8-billion-parameter model that answers yes-or-no, multiple-choice and scoring questions with probabilities instead of writing text. On the Hugging Face Decision Index it is the fastest model in the 5-to-10-billion-parameter class, with a median latency of about 18 milliseconds per decision on a single RTX Pro 6000, and it can run in a fast mode that answers many questions in one pass or an accurate mode that reads each question with the evidence. Early users including CrowdStrike, SAP and Harvey are testing it for security checks, invoice decisions and legal safety checks, and the model can be post-trained on a team's own examples.",
+     "why": "Agents make dozens of small judgment calls per task, and a fast open model for those calls cuts both latency and cost across the whole agent stack."
+    },
+    {
+     "category": "Quantum",
+     "company": "Monarch Quantum",
+     "headline": "Quantinuum puts $40 million into Monarch Quantum's photonics for fault-tolerant machines",
+     "id": "brief-2026-12-16-03",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "The Quantum Insider: Quantinuum invests $40 million in Monarch Quantum",
+       "url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/"
+      },
+      {
+       "label": "Quantum Computing Report: Monarch Quantum secures $40 million from Quantinuum",
+       "url": "https://quantumcomputingreport.com/monarch-quantum-secures-40-million-convertible-note-investment-from-quantinuum-to-scale-u-s-quantum-photonics-manufacturing/"
+      }
+     ],
+     "summary": "Monarch Quantum has secured $40 million in convertible note financing from Quantinuum, with an option for a further $20 million, taking its total growth capital to $95 million and potentially $115 million. The money will scale production of Monarch's Quantum Light Engines, integrated photonics subsystems that generate and shape the laser light trapped-ion quantum computers need. Quantinuum is already a Monarch customer, and named the company as an onshore partner for lasers and optical parts when it announced a US CHIPS R&D award of up to $100 million in September.",
+     "why": "Fault-tolerant quantum computers need precision photonics built at factory scale, and this ties a leading trapped-ion developer to its supplier's manufacturing capacity."
+    },
+    {
+     "category": "Quantum",
+     "company": "Nokia",
+     "headline": "Telia, Nokia and QMill run quantum-powered encryption over a live 5G base station",
+     "id": "brief-2026-12-16-04",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "Quantum Computing Report: Telia, Nokia and QMill demonstrate hybrid quantum-powered IPsec",
+       "url": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/"
+      }
+     ],
+     "summary": "Telia Finland, Nokia and QMill have demonstrated hybrid quantum-powered encryption on a commercial 5G network testbed, building an IPsec tunnel that secures the backhaul links between a radio site and the core network while carrying live mobile broadband traffic. The setup pairs the NIST-standard ML-KEM key exchange with two primitives built on quantum circuit sampling, a key exchange mechanism and a certified quantum random number generator, and it runs on standard telecom hardware with no dedicated quantum fibre. The three companies built the proof of concept in under 90 days and documented it in a joint technical white paper.",
+     "why": "It shows quantum-safe encryption working on ordinary 5G infrastructure today, giving operators a path to protect backhaul traffic without rebuilding their networks."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "GitHub",
+     "headline": "GitHub launches Noodles, a shared workspace for developers and their coding agents",
+     "id": "brief-2026-12-16-05",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "The New Stack: GitHub cooks up Noodles",
+       "url": "https://thenewstack.io/github-noodles-coding-agents/"
+      }
+     ],
+     "summary": "GitHub has announced Noodles, a browser-based workspace where developers and AI coding agents plan and decide together before code is written, launched at its Copilot Day event on December 15. Work is organised into notebooks, each called a noodle, holding Markdown documents, interactive HTML pages and whiteboards GitHub calls Doodles, so agents can see the reasoning behind decisions rather than only the finished code. Noodles connects to local coding agents through a plugin with a Model Context Protocol server, including third-party agents such as Anthropic's Claude, and a developer can hand a task to an agent straight from a planning page. It is available as an invitation-only technical preview with a waitlist, and its Copilot features need a paid Copilot subscription and consume GitHub AI Credits.",
+     "why": "Coding agents keep losing the context behind a decision, and a shared workspace that hands that context to the agent is the missing step between planning and generated code."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "Snap",
+     "headline": "Snap cuts recommendation training time by nearly two-thirds on the same GPUs",
+     "id": "brief-2026-12-16-06",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "Google Cloud Blog: How Snap accelerated recommendation RL with GKE",
+       "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/"
+      }
+     ],
+     "summary": "Snap and Google Cloud have sped up reinforcement learning for Snapchat's video recommendation model by 2.68 times on the same eight-GPU H100 node on Google Kubernetes Engine, cutting a training step from 53.4 seconds to 19.9 seconds. Two fixes did the work: sharing the computation of each long input sequence across 32 candidate recommendations instead of repeating it, and moving Ray scheduling work off a throttled CPU pod. Under the tested setup, 500 training steps drop from 7.4 hours to 2.8 hours, using about 63 percent fewer GPU-hours.",
+     "why": "It is a concrete case of tuning the training pipeline instead of buying more GPUs, and the same fixes apply to other recommendation workloads with long inputs and short outputs."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Redsys",
+     "headline": "Redsys discloses a breach that may have exposed about 500,000 payment cards",
+     "id": "brief-2026-12-16-07",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "BleepingComputer: Hackers breach Redsys payment gateway",
+       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
+      }
+     ],
+     "summary": "Spanish payment processor Redsys has disclosed a breach of part of its e-commerce payment gateway that may have exposed data for about 500,000 payment cards, including card numbers, expiry dates and security codes. The company says the incident was detected on November 30 and has been contained, and that it affects only shoppers who typed their card details in manually, not in-store payments, saved cards or the Bizum transfer system. Redsys says it delayed disclosure to keep criminals from exploiting the information, citing a GDPR provision that allows delayed notification when mitigation makes further high risk unlikely, and it reports no fraud linked to the attack so far.",
+     "why": "A breach at a processor that handles about 21.5 billion transactions a year puts card data at risk across many banks and merchants at once, and it lands in the middle of the holiday shopping season."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Microsoft",
+     "headline": "A self-spreading worm is now hunting unpatched IIS servers through the NemesIIS flaw",
+     "id": "brief-2026-12-16-08",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "The Hacker News: Self-spreading worm exploits critical ASP.NET RCE flaw",
+       "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+      }
+     ],
+     "summary": "ESET has disclosed a self-spreading worm, named NemesIIS Autohunt by its authors, that scans the internet for Microsoft IIS servers running ASP.NET and exploits the critical NemesIIS flaw, CVE-2026-142748, to break in without authentication. The worm picks target countries and network blocks, scans them on web ports, and installs a downloader that fetches further malware; in some cases researchers have seen it deploy a Monero miner. The flaw, rated 9.8 out of 10, has already drawn more than 289,100 exploitation attempts from 3,647 attacker addresses in 76 countries, according to Previdian, and separate AI-assisted campaigns have used it to plant web shells on US government servers.",
+     "why": "A worm that finds and infects vulnerable servers on its own turns a patching delay into an automatic compromise, and the flaw is already being exploited at scale."
+    },
+    {
+     "category": "Industry",
+     "company": "Apple",
+     "headline": "Apple starts final assembly of Mac mini in Houston",
+     "id": "brief-2026-12-16-09",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "Apple Newsroom: Apple begins Mac mini final assembly in Houston",
+       "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+      }
+     ],
+     "summary": "Apple has begun final assembly of the Mac mini in Houston, the first time the computer has been assembled there, with units reaching US customers next week. The factory, announced in February, doubles the footprint of Apple's Houston site, which began shipping AI servers for Apple data centres earlier this year. Apple says the Houston operations will create thousands of jobs, as part of its $600 billion US commitment and more than $60 billion planned investment in Texas between 2025 and 2028.",
+     "why": "It moves assembly of a mainstream Mac onto US soil and anchors Apple's growing Houston manufacturing site, which now covers both AI servers and consumer hardware."
+    },
+    {
+     "category": "Industry",
+     "company": "The New York Times",
+     "headline": "The New York Times licenses its journalism to Google for AI products",
+     "id": "brief-2026-12-16-10",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "Reuters: New York Times signs expanded AI content deal with Google",
+       "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/"
+      },
+      {
+       "label": "TheWrap: New York Times strikes AI content licensing deal with Google",
+       "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
+      }
+     ],
+     "summary": "The New York Times has signed a multiyear AI content licensing deal with Google, expanding the two companies' existing commercial partnership. Under the agreement Google can display real-time summaries and short excerpts of Times content across its AI products and use the paper's text to train its foundation models, according to a person familiar with the deal cited by TheWrap, while financial terms were not disclosed. It is the Times' second AI licensing agreement after its May 2025 deal with Amazon, and the publisher is still pursuing copyright lawsuits against OpenAI, Microsoft, Perplexity and SpaceX.",
+     "why": "A publisher that is suing AI companies over training data is now licensing its archive to Google, showing how the fight over news content is splitting into court cases and commercial deals."
+    },
+    {
+     "category": "Industry",
+     "company": "Rocket Lab",
+     "headline": "FCC clears Rocket Lab's roughly $8 billion purchase of Iridium",
+     "id": "brief-2026-12-16-11",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "Rocket Lab press release: FCC approves acquisition of Iridium",
+       "url": "https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html"
+      }
+     ],
+     "summary": "The US Federal Communications Commission has approved Rocket Lab's acquisition of satellite operator Iridium Communications, clearing the last required regulatory approval for the deal. Rocket Lab agreed in June to buy Iridium for $54 per share in cash and stock, an enterprise value of about $8 billion, and now expects the deal to close on or about December 17. The approval covers Iridium's licences for 8 megahertz of L-band spectrum for direct-to-device services, its 66-satellite constellation and its ground facilities, and the FCC rejected requests from SpaceX, Ligado and Globalstar to delay or condition the deal.",
+     "why": "The deal puts a global satellite network that carries voice, data and navigation services under a launch company, and it closes far ahead of the mid-2027 date the companies originally set."
+    },
+    {
+     "category": "Policy",
+     "company": "NVIDIA",
+     "headline": "Nvidia halts shipments of AI chips to China that US rules still allow it to sell",
+     "id": "brief-2026-12-16-12",
+     "source_date": "2026-12-15",
+     "sources": [
+      {
+       "label": "CNA (Reuters): Nvidia halts China shipments of several AI chips",
+       "url": "https://www.channelnewsasia.com/east-asia/nvidia-halts-china-ai-chip-shipments-us-export-rulres-6716871"
+      },
+      {
+       "label": "TechCrunch: Nvidia reportedly pauses AI chip shipments to China",
+       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+      }
+     ],
+     "summary": "Nvidia has told Chinese customers it is suspending shipments of several AI chips it is permitted to sell in China under US export controls, Reuters reported on December 15, citing two people familiar with the matter. The suspension covers four products, including the L20, the RTX Pro 5000 and the RTX Pro 6000D, and Nvidia also cancelled planned December small-scale shipments of its new RTX Pro 5500. ByteDance, Alibaba and Tencent had ordered more than 3 million RTX Pro 5500 cards with a combined sticker price of more than $35 billion, according to Reuters, and Nvidia gave no reason for the halt or a date for resuming shipments.",
+     "why": "Nvidia's China revenue rose to $11.05 billion in the quarter ended October 25, so halting shipments of chips the US still permits it to sell is a sharp change of course for the company."
+    }
+   ]
   }
  ]
 }

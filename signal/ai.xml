@@ -4,8 +4,26 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Tue, 15 Dec 2026 01:34:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:37:12 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google ships Gemini Decision 2, a model that answers instead of writing</title>
+      <link>https://signal.luzovi.com/brief/2026-12-16/01/</link>
+      <guid isPermaLink="false">brief-2026-12-16-01</guid>
+      <pubDate>Wed, 16 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google DeepMind has released Gemini Decision 2, a decision model that returns probability scores for fixed questions instead of generating text, handling text, images, audio, video and PDFs in one step. It ties for the top spot on the Artificial Analysis Decision Index with a score of 79 and answers in 120 to 170 milliseconds, at $0.10 per million input tokens with no charge for output tokens. The model is available now in Google AI Studio and in public preview for business users, and Google says more than 30 billion decisions have already been scored through the Decisions API since it launched last month. Why it matters for tech: Decision models turn the small judgment calls inside AI agents into fast, cheap API calls, and this release puts a leading one in Google's mainstream developer tools.</description>
+      <content:encoded><![CDATA[<p>Google DeepMind has released Gemini Decision 2, a decision model that returns probability scores for fixed questions instead of generating text, handling text, images, audio, video and PDFs in one step. It ties for the top spot on the Artificial Analysis Decision Index with a score of 79 and answers in 120 to 170 milliseconds, at $0.10 per million input tokens with no charge for output tokens. The model is available now in Google AI Studio and in public preview for business users, and Google says more than 30 billion decisions have already been scored through the Decisions API since it launched last month.</p><p><strong>Why it matters for tech:</strong> Decision models turn the small judgment calls inside AI agents into fast, cheap API calls, and this release puts a leading one in Google's mainstream developer tools.</p><p>Source: </p><ul><li><a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/">Google DeepMind: Gemini Decision 2</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>NVIDIA releases an open 8-billion-parameter decision model for AI agents</title>
+      <link>https://signal.luzovi.com/brief/2026-12-16/02/</link>
+      <guid isPermaLink="false">brief-2026-12-16-02</guid>
+      <pubDate>Wed, 16 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>NVIDIA has released Nemotron 3.5 Decision, an open 8-billion-parameter model that answers yes-or-no, multiple-choice and scoring questions with probabilities instead of writing text. On the Hugging Face Decision Index it is the fastest model in the 5-to-10-billion-parameter class, with a median latency of about 18 milliseconds per decision on a single RTX Pro 6000, and it can run in a fast mode that answers many questions in one pass or an accurate mode that reads each question with the evidence. Early users including CrowdStrike, SAP and Harvey are testing it for security checks, invoice decisions and legal safety checks, and the model can be post-trained on a team's own examples. Why it matters for tech: Agents make dozens of small judgment calls per task, and a fast open model for those calls cuts both latency and cost across the whole agent stack.</description>
+      <content:encoded><![CDATA[<p>NVIDIA has released Nemotron 3.5 Decision, an open 8-billion-parameter model that answers yes-or-no, multiple-choice and scoring questions with probabilities instead of writing text. On the Hugging Face Decision Index it is the fastest model in the 5-to-10-billion-parameter class, with a median latency of about 18 milliseconds per decision on a single RTX Pro 6000, and it can run in a fast mode that answers many questions in one pass or an accurate mode that reads each question with the evidence. Early users including CrowdStrike, SAP and Harvey are testing it for security checks, invoice decisions and legal safety checks, and the model can be post-trained on a team's own examples.</p><p><strong>Why it matters for tech:</strong> Agents make dozens of small judgment calls per task, and a fast open model for those calls cuts both latency and cost across the whole agent stack.</p><p>Source: </p><ul><li><a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/">NVIDIA Technical Blog: Nemotron 3.5 Decision</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Google rolls out a free Gemini agent in its app</title>
       <link>https://signal.luzovi.com/brief/2026-12-15/01/</link>
