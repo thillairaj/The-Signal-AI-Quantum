@@ -8415,6 +8415,180 @@
      "why": "Nvidia's China revenue rose to $11.05 billion in the quarter ended October 25, so halting shipments of chips the US still permits it to sell is a sharp change of course for the company."
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "id": "brief-2026-12-17-01",
+     "category": "AI",
+     "company": "Google",
+     "headline": "Google releases Gemini Titanium, a cyber-defense model restricted to vetted partners",
+     "summary": "Google DeepMind has introduced Gemini Titanium, a cybersecurity model offered to approved partners through a new Fairwind Beacon tier with additional vetting and tighter controls. In Google's testing, the model found 140 previously unknown vulnerabilities in Chromium's multi-process C++ codebase and produced higher-quality patches than competing models in over 97% of cases. Five outside research groups also used it in a 48-hour early testing programme and reported more than 100 zero-days, which Google says are going through responsible disclosure.",
+     "why": "A model built only for defence shifts vulnerability discovery and patching into continuous, production-grade pipelines instead of one-off manual audits.",
+     "source_date": "2026-12-16",
+     "sources": [
+      {
+       "label": "Google DeepMind: Gemini Titanium for frontier cyber defense",
+       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-17-02",
+     "category": "AI",
+     "company": "Google",
+     "headline": "Google launches Gemini Live Duplex 1, a voice model that listens, watches and talks at once",
+     "summary": "Google DeepMind has released Gemini Live Duplex 1, a full-duplex model that can see, listen and talk simultaneously, alongside Gemini Live 1, an upgraded production model for voice agents across more than 70 languages. Duplex 1 debuts at number one on the Artificial Analysis Speech-to-Speech Index, while Live 1 ranks third and lifts Tau-Bench 3.0 Voice task completion to 88.0%, up from 79.2%. Both models are available in Google AI Studio and via the Live Interactions API, with Live 1 also rolling out in the Gemini app.",
+     "why": "Full-duplex voice with live video removes the rigid turn-taking that makes current voice agents feel broken, opening them to coaching, critique and hands-on collaboration.",
+     "source_date": "2026-12-16",
+     "sources": [
+      {
+       "label": "Google DeepMind: Gemini Live 1 and Gemini Live Duplex 1",
+       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-17-03",
+     "category": "Quantum",
+     "company": "IonQ",
+     "headline": "IonQ and IISc sign an agreement to build a quantum centre of excellence in Bengaluru",
+     "summary": "IonQ and the Indian Institute of Science in Bengaluru have signed a memorandum of understanding to establish a joint Centre of Excellence for quantum computing in India. The centre gives IISc faculty, researchers and students cloud access to IonQ trapped-ion systems through Amazon Braket, training through IonQ Academy, and joint work on quantum applications. IISc acts as the quantum computing hub under India's National Quantum Mission, and the two sides plan to define research programmes and training plans together in the coming months.",
+     "why": "Cloud access to production trapped-ion hardware lets a national research hub train people and prototype applications on the same systems industry users rent today.",
+     "source_date": "2026-12-16",
+     "sources": [
+      {
+       "label": "IonQ: IonQ and IISc partner on Quantum Centre of Excellence in India",
+       "url": "https://ionq.com/news/ionq-and-indian-institute-of-science-sign-memorandum-of-understanding-to-establish-quantum-center-of-excellence-in-india"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-17-04",
+     "category": "Quantum",
+     "company": "Xanadu",
+     "headline": "Xanadu releases PennyLane 2.0 in open beta for fault-tolerant quantum programs",
+     "summary": "Xanadu has released PennyLane 2.0 in open beta, adding tools for quantum resource estimation, compilation and fault-tolerant program development to its open-source framework. Xanadu says the new version compiles substantially larger programs in about three minutes on a standard laptop, where compiling a 51-qubit program with 5 million logical gates previously took multiple hours and peaked at 33GB of memory. The release integrates Xanadu's Backline interface so compiled programs can call decoders running on GPUs or FPGAs for real-time quantum error correction.",
+     "why": "Estimation, compilation and error-correction decoding in one workflow cuts the laptop-to-fault-tolerant-machine gap that has kept large quantum programs theoretical.",
+     "source_date": "2026-12-16",
+     "sources": [
+      {
+       "label": "The Quantum Insider: Xanadu releases PennyLane 2.0 (company press release)",
+       "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-17-05",
+     "category": "Cloud & DevOps",
+     "company": "Cloudflare",
+     "headline": "Cloudflare puts OIDC credential handling inside the Workers runtime so Workers never hold provider tokens",
+     "summary": "Cloudflare has made two bindings available in open beta in the Workers runtime: federated_credentials, which handles OIDC signing and token exchange outside the Worker and exposes a scoped fetch call, and oidc_tokens, which returns a signed JWT through a getToken method for custom providers. Federated credentials support AWS, Google Cloud, Anthropic and OpenAI at launch, with the runtime signing requests and exchanging short-lived credentials without any token entering Worker memory. Cloudflare says caller credentials are stripped, redirects are handled manually, and non-allowlisted hosts are rejected before signing.",
+     "why": "Agent sandboxes and serverless workers stop storing long-lived API keys in memory, shrinking the leak surface when code, logs or dependencies are compromised.",
+     "source_date": "2026-12-16",
+     "sources": [
+      {
+       "label": "Cloudflare Blog: OIDC bindings for Workers",
+       "url": "https://blog.cloudflare.com/oidc-workers-bindings/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-17-06",
+     "category": "Cloud & DevOps",
+     "company": "GitHub",
+     "headline": "A Docker outage disrupted some GitHub services on 16 December before GitHub marked it resolved",
+     "summary": "GitHub reported impacted performance for some services on 16 December, starting with errors on Docker downloads using Actions Runners. GitHub said the degradation was mitigated later that evening and recovery was visible in affected Actions runs. The incident was marked resolved at 21:48 UTC, with a detailed root cause analysis promised when available.",
+     "why": "CI pipelines that pull Docker images on hosted runners inherit the availability of the registry path, so a short outage stalls builds far beyond GitHub's own web services.",
+     "source_date": "2026-12-16",
+     "sources": [
+      {
+       "label": "GitHub Status: Disruption with some GitHub services due to Docker outage",
+       "url": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-17-07",
+     "category": "Cybersecurity",
+     "company": "Cisco",
+     "headline": "Cisco discloses an actively exploited CVSS 10.0 remote code flaw in ASA and FTD VPN servers",
+     "summary": "Cisco has disclosed CVE-2026-131524, a CVSS 10.0 heap-based buffer overflow in the VPN web server of Secure Firewall ASA and FTD software that can let a remote unauthenticated attacker run code as root or crash the device. Cisco says it learned of active exploitation in November, and CISA added the flaw to its Known Exploited Vulnerabilities catalog on 16 December. The fix shipped in September hardening releases, devices need SSL VPN or IKEv2 remote-access VPN with client services enabled to be exposed, and Cisco says there is no workaround.",
+     "why": "Edge firewalls with VPN enabled are internet-facing control points, and a root-level flaw under active exploitation turns patching delay into direct network-entry risk.",
+     "source_date": "2026-12-16",
+     "sources": [
+      {
+       "label": "The Hacker News: Cisco discloses actively exploited CVSS 10.0 VPN RCE flaw",
+       "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+      },
+      {
+       "label": "BleepingComputer: Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+       "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-17-08",
+     "category": "Cybersecurity",
+     "company": "CISA",
+     "headline": "CISA adds 22 actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog",
+     "summary": "CISA has added 22 vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation, including flaws in Cisco ASA and FTD software, Fortinet FortiWeb, SAP NetWeaver, Veeam, F5 BIG-IP and Adobe Experience Manager. Under Binding Operational Directive 26-04, US federal civilian agencies must prioritise rapid remediation of catalogued flaws on publicly exposed assets that grant total control after exploitation. CISA encourages all organisations to adopt the same risk-based approach and accepts nominations for catalog additions that carry a CVE ID, exploitation evidence and mitigation guidance.",
+     "why": "A catalog entry backed by exploitation evidence gives every security team a shared, vendor-neutral priority list instead of ranking CVEs by score alone.",
+     "source_date": "2026-12-16",
+     "sources": [
+      {
+       "label": "CISA: CISA adds 22 Known Exploited Vulnerabilities to catalog",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-17-09",
+     "category": "Industry",
+     "company": "Meta",
+     "headline": "Meta launches Muse in India with local food, travel and shopping connectors",
+     "summary": "Meta has made Muse, its personal AI agent, available in India on iOS, with Android to follow, and users can also sign up and chat with it inside WhatsApp. At launch Meta lists nearly 20 Indian brand partners as connectors, including Zomato, Blinkit, Swiggy, MakeMyTrip, ixigo, Paytm Travel, Urban Company and Practo, alongside Gmail, Google Calendar and Instagram. Meta says Muse runs on a dedicated cloud computer that stores connected-service data without visibility into passwords or payment methods, and asks for approval before actions such as sending an email or making a purchase.",
+     "why": "A consumer agent that can complete bookings, orders and messages inside local apps moves AI assistants from chat windows into everyday transaction flows across a large mobile-driven market.",
+     "source_date": "2026-12-16",
+     "sources": [
+      {
+       "label": "Meta Newsroom: Muse is now available in India",
+       "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-17-10",
+     "category": "Industry",
+     "company": "SEALSQ",
+     "headline": "SEALSQ agrees a $150 million share offering to fund acquisitions and its post-quantum roadmap",
+     "summary": "SEALSQ has entered a securities purchase agreement with institutional investors for 50 million ordinary shares, or pre-funded warrants in their place, at $3.00 per share for gross proceeds of $150.0 million before commissions and expenses. The existing Class D Warrants, covering up to 53,333,332 shares at a $9.25 exercise price, will be amended to $5.60 on closing. SEALSQ says net proceeds are intended for potential acquisitions, strengthening its cash position and accelerating its post-quantum and quantum commercialisation roadmap in the United States and Europe, with closing expected on or about 17 December.",
+     "why": "A $150 million raise tied to acquisitions gives a post-quantum hardware and PKI vendor the balance sheet to consolidate a fragmented security market.",
+     "source_date": "2026-12-16",
+     "sources": [
+      {
+       "label": "The Quantum Insider: SEALSQ agrees to $150 million registered direct offering (company press release)",
+       "url": "https://thequantuminsider.com/2026/12/16/sealsq-announces-150-million-registered-direct-offering/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-17-11",
+     "category": "Policy",
+     "company": "European Commission",
+     "headline": "European Commission adopts guidelines on trusted flaggers under the Digital Services Act",
+     "summary": "The European Commission has adopted guidelines clarifying Article 22 of the Digital Services Act, which covers trusted flaggers: independent entities with expertise in detecting specific types of illegal content whose notices online platforms must prioritise. The guidelines set out how national Digital Services Coordinators award and withdraw the status, eligibility conditions including proven expertise and independence from platforms, and technical and practical aspects of submitting and processing notices. They also address safeguards for the mechanism and annual transparency reporting by trusted flaggers, and the Commission notes that almost 100 entities have held the status since the DSA took effect in 2024.",
+     "why": "Common rules for who can flag content with priority, and how platforms must handle those notices, shape content-moderation operations for every large platform operating in the EU.",
+     "source_date": "2026-12-16",
+     "sources": [
+      {
+       "label": "European Commission: Guidelines on trusted flaggers under the Digital Services Act",
+       "url": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

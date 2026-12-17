@@ -4,8 +4,26 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 01:37:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:28:11 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cisco discloses an actively exploited CVSS 10.0 remote code flaw in ASA and FTD VPN servers</title>
+      <link>https://signal.luzovi.com/brief/2026-12-17/07/</link>
+      <guid isPermaLink="false">brief-2026-12-17-07</guid>
+      <pubDate>Thu, 17 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Cisco has disclosed CVE-2026-131524, a CVSS 10.0 heap-based buffer overflow in the VPN web server of Secure Firewall ASA and FTD software that can let a remote unauthenticated attacker run code as root or crash the device. Cisco says it learned of active exploitation in November, and CISA added the flaw to its Known Exploited Vulnerabilities catalog on 16 December. The fix shipped in September hardening releases, devices need SSL VPN or IKEv2 remote-access VPN with client services enabled to be exposed, and Cisco says there is no workaround. Why it matters for tech: Edge firewalls with VPN enabled are internet-facing control points, and a root-level flaw under active exploitation turns patching delay into direct network-entry risk.</description>
+      <content:encoded><![CDATA[<p>Cisco has disclosed CVE-2026-131524, a CVSS 10.0 heap-based buffer overflow in the VPN web server of Secure Firewall ASA and FTD software that can let a remote unauthenticated attacker run code as root or crash the device. Cisco says it learned of active exploitation in November, and CISA added the flaw to its Known Exploited Vulnerabilities catalog on 16 December. The fix shipped in September hardening releases, devices need SSL VPN or IKEv2 remote-access VPN with client services enabled to be exposed, and Cisco says there is no workaround.</p><p><strong>Why it matters for tech:</strong> Edge firewalls with VPN enabled are internet-facing control points, and a root-level flaw under active exploitation turns patching delay into direct network-entry risk.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">The Hacker News: Cisco discloses actively exploited CVSS 10.0 VPN RCE flaw</a></li><li><a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/">BleepingComputer: Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>CISA adds 22 actively exploited vulnerabilities to its Known Exploited Vulnerabilities catalog</title>
+      <link>https://signal.luzovi.com/brief/2026-12-17/08/</link>
+      <guid isPermaLink="false">brief-2026-12-17-08</guid>
+      <pubDate>Thu, 17 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>CISA has added 22 vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation, including flaws in Cisco ASA and FTD software, Fortinet FortiWeb, SAP NetWeaver, Veeam, F5 BIG-IP and Adobe Experience Manager. Under Binding Operational Directive 26-04, US federal civilian agencies must prioritise rapid remediation of catalogued flaws on publicly exposed assets that grant total control after exploitation. CISA encourages all organisations to adopt the same risk-based approach and accepts nominations for catalog additions that carry a CVE ID, exploitation evidence and mitigation guidance. Why it matters for tech: A catalog entry backed by exploitation evidence gives every security team a shared, vendor-neutral priority list instead of ranking CVEs by score alone.</description>
+      <content:encoded><![CDATA[<p>CISA has added 22 vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation, including flaws in Cisco ASA and FTD software, Fortinet FortiWeb, SAP NetWeaver, Veeam, F5 BIG-IP and Adobe Experience Manager. Under Binding Operational Directive 26-04, US federal civilian agencies must prioritise rapid remediation of catalogued flaws on publicly exposed assets that grant total control after exploitation. CISA encourages all organisations to adopt the same risk-based approach and accepts nominations for catalog additions that carry a CVE ID, exploitation evidence and mitigation guidance.</p><p><strong>Why it matters for tech:</strong> A catalog entry backed by exploitation evidence gives every security team a shared, vendor-neutral priority list instead of ranking CVEs by score alone.</p><p>Source: </p><ul><li><a href="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog">CISA: CISA adds 22 Known Exploited Vulnerabilities to catalog</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Redsys discloses a breach that may have exposed about 500,000 payment cards</title>
       <link>https://signal.luzovi.com/brief/2026-12-16/07/</link>

@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 01:37:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:28:11 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cloudflare puts OIDC credential handling inside the Workers runtime so Workers never hold provider tokens</title>
+      <link>https://signal.luzovi.com/brief/2026-12-17/05/</link>
+      <guid isPermaLink="false">brief-2026-12-17-05</guid>
+      <pubDate>Thu, 17 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Cloudflare has made two bindings available in open beta in the Workers runtime: federated_credentials, which handles OIDC signing and token exchange outside the Worker and exposes a scoped fetch call, and oidc_tokens, which returns a signed JWT through a getToken method for custom providers. Federated credentials support AWS, Google Cloud, Anthropic and OpenAI at launch, with the runtime signing requests and exchanging short-lived credentials without any token entering Worker memory. Cloudflare says caller credentials are stripped, redirects are handled manually, and non-allowlisted hosts are rejected before signing. Why it matters for tech: Agent sandboxes and serverless workers stop storing long-lived API keys in memory, shrinking the leak surface when code, logs or dependencies are compromised.</description>
+      <content:encoded><![CDATA[<p>Cloudflare has made two bindings available in open beta in the Workers runtime: federated_credentials, which handles OIDC signing and token exchange outside the Worker and exposes a scoped fetch call, and oidc_tokens, which returns a signed JWT through a getToken method for custom providers. Federated credentials support AWS, Google Cloud, Anthropic and OpenAI at launch, with the runtime signing requests and exchanging short-lived credentials without any token entering Worker memory. Cloudflare says caller credentials are stripped, redirects are handled manually, and non-allowlisted hosts are rejected before signing.</p><p><strong>Why it matters for tech:</strong> Agent sandboxes and serverless workers stop storing long-lived API keys in memory, shrinking the leak surface when code, logs or dependencies are compromised.</p><p>Source: </p><ul><li><a href="https://blog.cloudflare.com/oidc-workers-bindings/">Cloudflare Blog: OIDC bindings for Workers</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>A Docker outage disrupted some GitHub services on 16 December before GitHub marked it resolved</title>
+      <link>https://signal.luzovi.com/brief/2026-12-17/06/</link>
+      <guid isPermaLink="false">brief-2026-12-17-06</guid>
+      <pubDate>Thu, 17 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>GitHub reported impacted performance for some services on 16 December, starting with errors on Docker downloads using Actions Runners. GitHub said the degradation was mitigated later that evening and recovery was visible in affected Actions runs. The incident was marked resolved at 21:48 UTC, with a detailed root cause analysis promised when available. Why it matters for tech: CI pipelines that pull Docker images on hosted runners inherit the availability of the registry path, so a short outage stalls builds far beyond GitHub's own web services.</description>
+      <content:encoded><![CDATA[<p>GitHub reported impacted performance for some services on 16 December, starting with errors on Docker downloads using Actions Runners. GitHub said the degradation was mitigated later that evening and recovery was visible in affected Actions runs. The incident was marked resolved at 21:48 UTC, with a detailed root cause analysis promised when available.</p><p><strong>Why it matters for tech:</strong> CI pipelines that pull Docker images on hosted runners inherit the availability of the registry path, so a short outage stalls builds far beyond GitHub's own web services.</p><p>Source: </p><ul><li><a href="https://www.githubstatus.com/incidents/d3qyz0m9fr1n">GitHub Status: Disruption with some GitHub services due to Docker outage</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>GitHub launches Noodles, a shared workspace for developers and their coding agents</title>
       <link>https://signal.luzovi.com/brief/2026-12-16/05/</link>

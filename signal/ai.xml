@@ -4,8 +4,26 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 01:37:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:28:11 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google releases Gemini Titanium, a cyber-defense model restricted to vetted partners</title>
+      <link>https://signal.luzovi.com/brief/2026-12-17/01/</link>
+      <guid isPermaLink="false">brief-2026-12-17-01</guid>
+      <pubDate>Thu, 17 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google DeepMind has introduced Gemini Titanium, a cybersecurity model offered to approved partners through a new Fairwind Beacon tier with additional vetting and tighter controls. In Google's testing, the model found 140 previously unknown vulnerabilities in Chromium's multi-process C++ codebase and produced higher-quality patches than competing models in over 97% of cases. Five outside research groups also used it in a 48-hour early testing programme and reported more than 100 zero-days, which Google says are going through responsible disclosure. Why it matters for tech: A model built only for defence shifts vulnerability discovery and patching into continuous, production-grade pipelines instead of one-off manual audits.</description>
+      <content:encoded><![CDATA[<p>Google DeepMind has introduced Gemini Titanium, a cybersecurity model offered to approved partners through a new Fairwind Beacon tier with additional vetting and tighter controls. In Google's testing, the model found 140 previously unknown vulnerabilities in Chromium's multi-process C++ codebase and produced higher-quality patches than competing models in over 97% of cases. Five outside research groups also used it in a 48-hour early testing programme and reported more than 100 zero-days, which Google says are going through responsible disclosure.</p><p><strong>Why it matters for tech:</strong> A model built only for defence shifts vulnerability discovery and patching into continuous, production-grade pipelines instead of one-off manual audits.</p><p>Source: </p><ul><li><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/">Google DeepMind: Gemini Titanium for frontier cyber defense</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google launches Gemini Live Duplex 1, a voice model that listens, watches and talks at once</title>
+      <link>https://signal.luzovi.com/brief/2026-12-17/02/</link>
+      <guid isPermaLink="false">brief-2026-12-17-02</guid>
+      <pubDate>Thu, 17 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google DeepMind has released Gemini Live Duplex 1, a full-duplex model that can see, listen and talk simultaneously, alongside Gemini Live 1, an upgraded production model for voice agents across more than 70 languages. Duplex 1 debuts at number one on the Artificial Analysis Speech-to-Speech Index, while Live 1 ranks third and lifts Tau-Bench 3.0 Voice task completion to 88.0%, up from 79.2%. Both models are available in Google AI Studio and via the Live Interactions API, with Live 1 also rolling out in the Gemini app. Why it matters for tech: Full-duplex voice with live video removes the rigid turn-taking that makes current voice agents feel broken, opening them to coaching, critique and hands-on collaboration.</description>
+      <content:encoded><![CDATA[<p>Google DeepMind has released Gemini Live Duplex 1, a full-duplex model that can see, listen and talk simultaneously, alongside Gemini Live 1, an upgraded production model for voice agents across more than 70 languages. Duplex 1 debuts at number one on the Artificial Analysis Speech-to-Speech Index, while Live 1 ranks third and lifts Tau-Bench 3.0 Voice task completion to 88.0%, up from 79.2%. Both models are available in Google AI Studio and via the Live Interactions API, with Live 1 also rolling out in the Gemini app.</p><p><strong>Why it matters for tech:</strong> Full-duplex voice with live video removes the rigid turn-taking that makes current voice agents feel broken, opening them to coaching, critique and hands-on collaboration.</p><p>Source: </p><ul><li><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/">Google DeepMind: Gemini Live 1 and Gemini Live Duplex 1</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Google ships Gemini Decision 2, a model that answers instead of writing</title>
       <link>https://signal.luzovi.com/brief/2026-12-16/01/</link>
