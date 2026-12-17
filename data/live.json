@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T17:57:27+05:30",
-  "next_update": "2026-12-17T20:00:00+05:30",
+  "updated": "2026-12-17T19:57:50+05:30",
+  "next_update": "2026-12-17T22:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -64,6 +64,26 @@
         {
           "label": "Channel NewsAsia (Reuters)",
           "url": "https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-17-04",
+      "published": "2026-12-17T12:00:00+05:30",
+      "category": "Cloud & DevOps",
+      "company": "Microsoft",
+      "headline": "Microsoft 365 sign-in disruption lasts about seven hours before services are restored",
+      "what": "Microsoft confirmed on 17 December that users of Microsoft 365 were repeatedly prompted to sign in again or received HTTP 503 errors. Complaints began around midday IST, with users in several Indian cities reporting login failures and reports also coming from the United States and Europe. Microsoft tracked the incident as MO1596765, said at 16:02 IST that its automatic retry mechanisms were helping restore access, and at 19:01 IST said service functionality was fully restored after a period of monitoring. The company has not disclosed the cause or said how many users were affected.",
+      "why": "Microsoft 365 is used by millions of businesses, government offices and educational institutions, so a sign-in failure blocks access to email, files and meetings even when the underlying applications are running. The disruption is the third Microsoft cloud incident in a week, after an Azure Storage failure on 13 December and other incidents since 12 November, and is likely to draw further scrutiny of the reliability of Microsoft's cloud operations.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/technology/microsoft-365-services-fully-restored-after-hours-long-sign-in-outage-says-company-12478870"
+        },
+        {
+          "label": "Inc42",
+          "url": "https://inc42.com/buzz/microsoft-365-sees-another-global-outage-third-within-a-week/"
         }
       ]
     }
