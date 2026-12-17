@@ -1,48 +1,8 @@
 {
-  "updated": "2026-12-17T04:00:30+05:30",
-  "next_update": "2026-12-17T06:00:00+05:30",
+  "updated": "2026-12-17T06:09:08.197323+05:30",
+  "next_update": "2026-12-17T08:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-16-03",
-      "published": "2026-12-16T04:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Origin Energy",
-      "headline": "Origin Energy investigates unauthorised access to customer data in its online portal",
-      "what": "Origin Energy, Australia's largest electricity and gas provider, said it is investigating unauthorised access to customer information through its online customer portal. The company found the access during ongoing security testing and said the information accessed so far appears to include customer names, addresses and telephone numbers. The number of customers affected and the full scope of the data accessed are still being established. Origin said it has identified how the system was entered and has secured it, and that the portal remains open for customers. It is the company's second cyber incident in a week, after a breach at its 1Bill bill management unit disclosed on December 14.",
-      "why": "Origin supplies energy to millions of Australian households, so unauthorised access to its customer portal puts personal contact details at risk of misuse in scams. Two incidents in one week at the same company, months after a July breach exposed payment details of about 900,000 customers, show sustained pressure on the company's systems and on Australia's energy sector.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Origin Energy statement",
-          "url": "https://www.originenergy.com.au/about/investors-media/origin-investigating-cyber-security-incident/"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/australias-origin-energy-probes-second-cybersecurity-incident-week-2026-12-16/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-16-05",
-      "published": "2026-12-16T04:00:00+05:30",
-      "category": "Industry",
-      "company": "TSMC",
-      "headline": "TSMC selects Brazos County in Texas for a $22.6 billion chip campus",
-      "what": "Texas Governor Greg Abbott announced on December 15 that Taiwan Semiconductor Manufacturing Company has selected Brazos County in Texas for a new semiconductor manufacturing campus representing a $22.6 billion investment. The governor's office said the first phase will create 2,099 new Texas jobs. Texas has extended a $31.485 million Texas Enterprise Fund grant with a $30,000 Veteran Created Job Bonus, and a $230 million Texas Semiconductor Innovation Fund grant, and the facility is a qualified project under the Texas Jobs, Energy, Technology, and Innovation program. TSMC had been evaluating expansion opportunities outside its Arizona site after major United States customers asked it to increase local manufacturing capacity, and in November a TSMC unit told Texas officials that a property tax abatement would determine whether it builds the facility in Brazos County.",
-      "why": "The announcement moves the Texas project from evaluation to a named site selection with state grants attached, giving TSMC a second major United States manufacturing base beyond Arizona. The campus adds planned capacity for advanced chips that United States customers have asked the company to make closer to their own operations.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Office of the Texas Governor",
-          "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-17-01",
       "published": "2026-12-17T02:00:00+05:30",
@@ -60,6 +20,30 @@
         {
           "label": "Reuters via WTBY",
           "url": "https://wtbx.com/2026/12/16/exclusive-spacex-developing-in-house-ai-chip-with-broadcom-sources-say/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-17-02",
+      "published": "2026-12-17T02:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Fortinet",
+      "headline": "Attackers exploit critical FortiWeb flaw to plant backdoor administrator accounts",
+      "what": "Security researchers at Lava Security said attackers began exploiting a critical FortiWeb vulnerability on December 15, six days after Fortinet disclosed and patched it on December 9. The flaw, tracked as CVE-2026-142383 with a CVSS score of 9.8, is a path traversal weakness in the FortiWeb management interface that lets a remote unauthenticated attacker act as an administrator. Lava said attackers used it to create backdoor administrator accounts on FortiWeb web application firewalls, and in one observed case used a planted account to download the device configuration, recover stored passwords and sign in to an internal application behind the firewall. The researchers observed attempts from eight source addresses and believe at least five different attackers are involved. Fortinet's own advisory did not state that the flaw was being exploited.",
+      "why": "FortiWeb sits in front of web applications, so a stolen configuration can expose the internal addresses, stored credentials and TLS private keys of the sites it protects. Accounts planted by attackers remain on the device after a patch is installed, so upgrading alone does not remove the access. The Register, citing Lava and internet scan data, said at least 200 FortiWeb hosts are reachable from the internet.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+        },
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
+        },
+        {
+          "label": "Lava Security",
+          "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild"
         }
       ]
     }
