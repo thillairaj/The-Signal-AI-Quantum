@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T07:58:16.021113+05:30",
-  "next_update": "2026-12-17T10:00:00+05:30",
+  "updated": "2026-12-17T09:57:54.399878+05:30",
+  "next_update": "2026-12-17T12:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -44,6 +44,26 @@
         {
           "label": "Lava Security",
           "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-17-03",
+      "published": "2026-12-17T02:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Mercor",
+      "headline": "Anthropic suspends work with training data supplier Mercor after cyberattack",
+      "what": "Forbes reported on 16 December, citing four people familiar with the matter, that Anthropic has suspended its work with Mercor, a company that supplies expert written and graded training data to AI labs. Two of the people said the pause followed a major cyberattack on Mercor in late November and began about two weeks before the report. Anthropic told Forbes it has no evidence that any of its models or customer data were accessed or affected. Forbes reported that Google has also paused work with Mercor after the attack, that Meta suspended its work earlier in the year and has not resumed it, and that OpenAI was also affected. The reports do not say what data, if any, was taken, and Reuters said it could not immediately verify the Forbes report.",
+      "why": "Mercor supplies training data to several major AI labs, so a breach at the supplier raises questions about the security of data used to train models. This is the second security incident at Mercor this year: in April the company confirmed a breach linked to a compromise of the LiteLLM open source tool. Anthropic has not said whether it will resume work with Mercor or what conditions would be required.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/"
+        },
+        {
+          "label": "Channel NewsAsia (Reuters)",
+          "url": "https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026"
         }
       ]
     }
