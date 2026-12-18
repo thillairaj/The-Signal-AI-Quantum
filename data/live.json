@@ -1,72 +1,8 @@
 {
-  "updated": "2026-12-18T01:58:53+05:30",
-  "next_update": "2026-12-18T04:00:00+05:30",
+  "updated": "2026-12-18T05:57:37+05:30",
+  "next_update": "2026-12-18T08:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-17-01",
-      "published": "2026-12-17T02:00:00+05:30",
-      "category": "Industry",
-      "company": "SpaceX",
-      "headline": "SpaceX is developing an in-house AI chip with Broadcom, Reuters sources say",
-      "what": "Reuters reported on December 16, citing two people briefed on the plans, that SpaceX is developing an AI chip with Broadcom. One person said SpaceX plans to produce the chip as early as mid 2028, while both people said the design might not be ready for fabrication until 2029. One person said the plan includes contracting fabrication to Taiwan Semiconductor Manufacturing Company, and both said the plans do not include using Terafab, the Texas chip plant that Tesla and SpaceX are building. SpaceX, Broadcom and Nvidia did not immediately respond to requests for comment, and TSMC declined to comment.",
-      "why": "A custom chip would give SpaceX its own AI processor and could reduce its reliance on Nvidia, which supplies the graphics processors used for large AI training runs. Broadcom already helps large cloud companies such as Alphabet's Google design custom AI processors and has emerged as one of Nvidia's largest rivals in that work. No chip specifications, production volume or contract value have been disclosed, and none of the companies has confirmed the plan.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/"
-        },
-        {
-          "label": "Reuters via WTBY",
-          "url": "https://wtbx.com/2026/12/16/exclusive-spacex-developing-in-house-ai-chip-with-broadcom-sources-say/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-17-02",
-      "published": "2026-12-17T02:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Fortinet",
-      "headline": "Attackers exploit critical FortiWeb flaw to plant backdoor administrator accounts",
-      "what": "Security researchers at Lava Security said attackers began exploiting a critical FortiWeb vulnerability on December 15, six days after Fortinet disclosed and patched it on December 9. The flaw, tracked as CVE-2026-142383 with a CVSS score of 9.8, is a path traversal weakness in the FortiWeb management interface that lets a remote unauthenticated attacker act as an administrator. Lava said attackers used it to create backdoor administrator accounts on FortiWeb web application firewalls, and in one observed case used a planted account to download the device configuration, recover stored passwords and sign in to an internal application behind the firewall. The researchers observed attempts from eight source addresses and believe at least five different attackers are involved. Fortinet's own advisory did not state that the flaw was being exploited.",
-      "why": "FortiWeb sits in front of web applications, so a stolen configuration can expose the internal addresses, stored credentials and TLS private keys of the sites it protects. Accounts planted by attackers remain on the device after a patch is installed, so upgrading alone does not remove the access. The Register, citing Lava and internet scan data, said at least 200 FortiWeb hosts are reachable from the internet.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-        },
-        {
-          "label": "The Register",
-          "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
-        },
-        {
-          "label": "Lava Security",
-          "url": "https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-17-03",
-      "published": "2026-12-17T02:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Mercor",
-      "headline": "Anthropic suspends work with training data supplier Mercor after cyberattack",
-      "what": "Forbes reported on 16 December, citing four people familiar with the matter, that Anthropic has suspended its work with Mercor, a company that supplies expert written and graded training data to AI labs. Two of the people said the pause followed a major cyberattack on Mercor in late November and began about two weeks before the report. Anthropic told Forbes it has no evidence that any of its models or customer data were accessed or affected. Forbes reported that Google has also paused work with Mercor after the attack, that Meta suspended its work earlier in the year and has not resumed it, and that OpenAI was also affected. The reports do not say what data, if any, was taken, and Reuters said it could not immediately verify the Forbes report.",
-      "why": "Mercor supplies training data to several major AI labs, so a breach at the supplier raises questions about the security of data used to train models. This is the second security incident at Mercor this year: in April the company confirmed a breach linked to a compromise of the LiteLLM open source tool. Anthropic has not said whether it will resume work with Mercor or what conditions would be required.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/"
-        },
-        {
-          "label": "Channel NewsAsia (Reuters)",
-          "url": "https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-17-04",
       "published": "2026-12-17T12:00:00+05:30",
@@ -108,6 +44,30 @@
         {
           "label": "Office of the New York Governor",
           "url": "https://www.governor.ny.gov/news/micron-doubles-down-new-york-governor-hochul-announces-micron-establish-25-billion"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-18-01",
+      "published": "2026-12-18T02:00:00+05:30",
+      "category": "Industry",
+      "company": "Micron Technology",
+      "headline": "Micron reports record $63.61 billion quarterly revenue and forecasts about $68 billion for the current quarter",
+      "what": "Micron Technology reported fiscal first quarter 2027 results on 17 December for the quarter ended 3 December 2026. Revenue was $63.61 billion, compared with $54.23 billion in the prior quarter and $13.64 billion a year earlier. GAAP net income was $47.21 billion, or $41.19 per diluted share, and non-GAAP net income was $45.90 billion, or $39.93 per diluted share. For the fiscal second quarter, Micron forecast revenue of $68.0 billion, plus or minus $1.5 billion, gross margin of approximately 87 percent, and non-GAAP diluted earnings per share of $43.50, plus or minus $1.00. The board also authorised a $36 billion increase to the share repurchase programme and declared a quarterly dividend of $0.15 per share.",
+      "why": "The results show the scale of current spending on memory used in AI data centres, including high-bandwidth memory, and Micron said supply remains constrained. Reuters reported that the revenue forecast was above the average analyst estimate of $67.64 billion compiled by LSEG, while the midpoint implies sequential growth of about 7 percent, down from about 17 percent in the quarter just reported. Micron also flagged regulatory, data centre financing and consumer demand pressures that could weigh on its outlook, and its shares fell about 5 percent in extended trading after the release.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Micron Technology via GlobeNewswire",
+          "url": "https://www.tradingview.com/news/globenewswire:572a4f895094b:0-micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027/"
+        },
+        {
+          "label": "Channel NewsAsia (Reuters)",
+          "url": "https://www.channelnewsasia.com/business/micron-warns-demand-pressures-even-it-forecasts-revenue-above-estimates-6724116"
+        },
+        {
+          "label": "Morningstar (Dow Jones)",
+          "url": "https://www.morningstar.com/news/dow-jones/202612179260/micron-1q-revenue-growth-soars-buyback-authorization-boosted-by-36-billion"
         }
       ]
     }
