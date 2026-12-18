@@ -4,8 +4,26 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 01:28:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:30:02 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google releases an open biomedical embedding model that runs inside hospital systems</title>
+      <link>https://signal.luzovi.com/brief/2026-12-18/01/</link>
+      <guid isPermaLink="false">brief-2026-12-18-01</guid>
+      <pubDate>Fri, 18 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google has released EmbeddingGemma for Biomedicine, an open multimodal embedding model that maps medical images, clinical text and single-cell gene expression profiles into a shared 768-dimensional space for search, classification and retrieval. The text-only configuration has 270 million parameters and the text-and-image configuration 440 million, and Google says the model can run on local workstations, hospital servers or offline devices. Google reports that it outperformed baselines on 32 of 33 primary biomedical benchmarks in its model card. Why it matters for tech: Embedding images, notes and cell data in one local index lets health teams build private search and retrieval without sending patient records to an external service.</description>
+      <content:encoded><![CDATA[<p>Google has released EmbeddingGemma for Biomedicine, an open multimodal embedding model that maps medical images, clinical text and single-cell gene expression profiles into a shared 768-dimensional space for search, classification and retrieval. The text-only configuration has 270 million parameters and the text-and-image configuration 440 million, and Google says the model can run on local workstations, hospital servers or offline devices. Google reports that it outperformed baselines on 32 of 33 primary biomedical benchmarks in its model card.</p><p><strong>Why it matters for tech:</strong> Embedding images, notes and cell data in one local index lets health teams build private search and retrieval without sending patient records to an external service.</p><p>Source: </p><ul><li><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/">Google: Introducing EmbeddingGemma for Biomedicine</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Claude can now take dictation inside other desktop apps</title>
+      <link>https://signal.luzovi.com/brief/2026-12-18/02/</link>
+      <guid isPermaLink="false">brief-2026-12-18-02</guid>
+      <pubDate>Fri, 18 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Anthropic has launched quick write in beta in the Claude desktop app for Mac, Windows and Linux, letting users hold a shortcut and dictate, edit text or draft replies inside other apps and websites. Anthropic says quick write listens only while the shortcut is held and does not store audio, although requests and cleaned-up dictations are saved as text. The company also expanded dictation support to 60 languages from 23 and voice mode support to 50 languages from 15. Why it matters for tech: Dictation that works where people already write moves the assistant out of its own chat window and into everyday documents, mail and messages.</description>
+      <content:encoded><![CDATA[<p>Anthropic has launched quick write in beta in the Claude desktop app for Mac, Windows and Linux, letting users hold a shortcut and dictate, edit text or draft replies inside other apps and websites. Anthropic says quick write listens only while the shortcut is held and does not store audio, although requests and cleaned-up dictations are saved as text. The company also expanded dictation support to 60 languages from 23 and voice mode support to 50 languages from 15.</p><p><strong>Why it matters for tech:</strong> Dictation that works where people already write moves the assistant out of its own chat window and into everyday documents, mail and messages.</p><p>Source: </p><ul><li><a href="https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation">The Verge: Claude dictation in other apps</a></li><li><a href="https://www.reuters.com/technology/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-2026-12-17/">Reuters: Anthropic rolls out dictation tool for desktop</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Google releases Gemini Titanium, a cyber-defense model restricted to vetted partners</title>
       <link>https://signal.luzovi.com/brief/2026-12-17/01/</link>

@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 01:28:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:30:02 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PostgreSQL 19 reaches Cloud SQL in preview with autoscaling I/O and online repacking</title>
+      <link>https://signal.luzovi.com/brief/2026-12-18/05/</link>
+      <guid isPermaLink="false">brief-2026-12-18-05</guid>
+      <pubDate>Fri, 18 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Google has opened a preview of PostgreSQL 19 in Cloud SQL following the open-source community release of PostgreSQL 19. The release replaces the fixed asynchronous I/O worker pool with dynamic scaling, adds parallel autovacuum with prioritisation scoring, and introduces a native REPACK command whose CONCURRENTLY option reorganises tables without blocking reads and writes. It also allows logical decoding to be enabled without restarting the server and adds replication of sequence values across replicas. Why it matters for tech: Managed database teams get the new PostgreSQL maintenance and replication behaviour without running the upgrade and tuning work themselves.</description>
+      <content:encoded><![CDATA[<p>Google has opened a preview of PostgreSQL 19 in Cloud SQL following the open-source community release of PostgreSQL 19. The release replaces the fixed asynchronous I/O worker pool with dynamic scaling, adds parallel autovacuum with prioritisation scoring, and introduces a native REPACK command whose CONCURRENTLY option reorganises tables without blocking reads and writes. It also allows logical decoding to be enabled without restarting the server and adds replication of sequence values across replicas.</p><p><strong>Why it matters for tech:</strong> Managed database teams get the new PostgreSQL maintenance and replication behaviour without running the upgrade and tuning work themselves.</p><p>Source: </p><ul><li><a href="https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/">Google Cloud Blog: PostgreSQL 19 now available on Cloud SQL</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Meta opens the Muse realtime voice model to developers through its API</title>
+      <link>https://signal.luzovi.com/brief/2026-12-18/06/</link>
+      <guid isPermaLink="false">brief-2026-12-18-06</guid>
+      <pubDate>Fri, 18 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Meta has made Muse Realtime Voice, the speech-to-speech model behind voice conversations in Muse, available to developers through the Meta Model API and through LiveKit and Pipecat. The model handles the spoken conversation while delegating lookups, deeper reasoning or actions to a Muse text model or the developer’s own agent in the background. Meta lists more than 200 preset voices, 11 extensively verified languages and API pricing of $0.02 per minute of session time, plus the reasoning tokens used by delegation. Why it matters for tech: A voice layer that keeps talking while a separate agent does the work gives developers a reusable pattern for responsive voice applications.</description>
+      <content:encoded><![CDATA[<p>Meta has made Muse Realtime Voice, the speech-to-speech model behind voice conversations in Muse, available to developers through the Meta Model API and through LiveKit and Pipecat. The model handles the spoken conversation while delegating lookups, deeper reasoning or actions to a Muse text model or the developer’s own agent in the background. Meta lists more than 200 preset voices, 11 extensively verified languages and API pricing of $0.02 per minute of session time, plus the reasoning tokens used by delegation.</p><p><strong>Why it matters for tech:</strong> A voice layer that keeps talking while a separate agent does the work gives developers a reusable pattern for responsive voice applications.</p><p>Source: </p><ul><li><a href="https://research.meta.ai/blog/muse-realtime-voice">Meta AI Research: Introducing Muse Realtime Voice</a></li><li><a href="https://thenewstack.io/meta-muse-realtime-voice/">The New Stack: Meta makes the voice model that powers Muse available to developers</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Cloudflare puts OIDC credential handling inside the Workers runtime so Workers never hold provider tokens</title>
       <link>https://signal.luzovi.com/brief/2026-12-17/05/</link>

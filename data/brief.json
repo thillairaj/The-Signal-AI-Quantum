@@ -8589,6 +8589,231 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "id": "brief-2026-12-18-01",
+     "category": "AI",
+     "company": "Google",
+     "headline": "Google releases an open biomedical embedding model that runs inside hospital systems",
+     "summary": "Google has released EmbeddingGemma for Biomedicine, an open multimodal embedding model that maps medical images, clinical text and single-cell gene expression profiles into a shared 768-dimensional space for search, classification and retrieval. The text-only configuration has 270 million parameters and the text-and-image configuration 440 million, and Google says the model can run on local workstations, hospital servers or offline devices. Google reports that it outperformed baselines on 32 of 33 primary biomedical benchmarks in its model card.",
+     "why": "Embedding images, notes and cell data in one local index lets health teams build private search and retrieval without sending patient records to an external service.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "Google: Introducing EmbeddingGemma for Biomedicine",
+       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-18-02",
+     "category": "AI",
+     "company": "Anthropic",
+     "headline": "Claude can now take dictation inside other desktop apps",
+     "summary": "Anthropic has launched quick write in beta in the Claude desktop app for Mac, Windows and Linux, letting users hold a shortcut and dictate, edit text or draft replies inside other apps and websites. Anthropic says quick write listens only while the shortcut is held and does not store audio, although requests and cleaned-up dictations are saved as text. The company also expanded dictation support to 60 languages from 23 and voice mode support to 50 languages from 15.",
+     "why": "Dictation that works where people already write moves the assistant out of its own chat window and into everyday documents, mail and messages.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "The Verge: Claude dictation in other apps",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+      },
+      {
+       "label": "Reuters: Anthropic rolls out dictation tool for desktop",
+       "url": "https://www.reuters.com/technology/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-2026-12-17/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-18-03",
+     "category": "Quantum",
+     "company": "ORCA Computing",
+     "headline": "ORCA Computing raises £32 million to deploy more photonic quantum systems in data centres",
+     "summary": "ORCA Computing has secured a £32 million Series B round led by Quantonation and Moulton Goodies Limited, taking its total funding to £56.3 million. The London company says the money will fund commercial expansion and more deployments of its PT-3 photonic quantum accelerators in enterprise data centres, adding to 12 systems already deployed worldwide. ORCA also appointed former Sharp Devices Europe managing director Graham Cairns as chief technology officer.",
+     "why": "Photonic systems built to sit alongside classical computing in data centres give enterprises a deployment route that fits existing facilities and operations.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "ORCA Computing: £32m Series B announcement",
+       "url": "https://orcacomputing.com/orca-computing-secures-32m-series-b-appoints-new-cto-and-wins-landmark-government-investment/"
+      },
+      {
+       "label": "The Quantum Insider: ORCA Computing raises £32 million",
+       "url": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-18-04",
+     "category": "Quantum",
+     "company": "Quantum Logic",
+     "headline": "Quantum Logic raises €1.1 million to cut the wiring inside quantum computers",
+     "summary": "Quantum Logic, a Delft developer of cryogenic radio-frequency electronics, has closed a €1.1 million pre-seed round with Constructor Capital, the Choi family office, QAI Ventures, Graduate Ventures and BCGrowth Equity. Its cryogenic demultiplexer, now in development, is designed to send many control signals down a single line and split them out inside the refrigerator close to the qubits, with one line doing the work of up to 100. The company says the funding will grow its team, build a proof-of-concept demonstrator and begin work with its first customers.",
+     "why": "Control wiring and the heat it carries are a practical limit on scaling qubit counts, so multiplexing signals inside the fridge attacks a core engineering bottleneck.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "Quantum Logic: €1.1M investment announcement",
+       "url": "https://qlogictech.com/blog/investment-announcement"
+      },
+      {
+       "label": "The Quantum Insider: Quantum Logic raises €1.1 million",
+       "url": "https://thequantuminsider.com/2026/12/17/quantum-logic-raises-1-1-million-pre-seed-funding/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-18-05",
+     "category": "Cloud & DevOps",
+     "company": "Google",
+     "headline": "PostgreSQL 19 reaches Cloud SQL in preview with autoscaling I/O and online repacking",
+     "summary": "Google has opened a preview of PostgreSQL 19 in Cloud SQL following the open-source community release of PostgreSQL 19. The release replaces the fixed asynchronous I/O worker pool with dynamic scaling, adds parallel autovacuum with prioritisation scoring, and introduces a native REPACK command whose CONCURRENTLY option reorganises tables without blocking reads and writes. It also allows logical decoding to be enabled without restarting the server and adds replication of sequence values across replicas.",
+     "why": "Managed database teams get the new PostgreSQL maintenance and replication behaviour without running the upgrade and tuning work themselves.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "Google Cloud Blog: PostgreSQL 19 now available on Cloud SQL",
+       "url": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-18-06",
+     "category": "Cloud & DevOps",
+     "company": "Meta",
+     "headline": "Meta opens the Muse realtime voice model to developers through its API",
+     "summary": "Meta has made Muse Realtime Voice, the speech-to-speech model behind voice conversations in Muse, available to developers through the Meta Model API and through LiveKit and Pipecat. The model handles the spoken conversation while delegating lookups, deeper reasoning or actions to a Muse text model or the developer’s own agent in the background. Meta lists more than 200 preset voices, 11 extensively verified languages and API pricing of $0.02 per minute of session time, plus the reasoning tokens used by delegation.",
+     "why": "A voice layer that keeps talking while a separate agent does the work gives developers a reusable pattern for responsive voice applications.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "Meta AI Research: Introducing Muse Realtime Voice",
+       "url": "https://research.meta.ai/blog/muse-realtime-voice"
+      },
+      {
+       "label": "The New Stack: Meta makes the voice model that powers Muse available to developers",
+       "url": "https://thenewstack.io/meta-muse-realtime-voice/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-18-07",
+     "category": "Cybersecurity",
+     "company": "PHP",
+     "headline": "PHP patches 15 security flaws, including five rated critical",
+     "summary": "The PHP development team has fixed 15 security flaws across supported versions, five of them rated critical with CVSS scores of 9.2 to 9.3. The fixes are in PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1, and two of the critical flaws are in the Apache module, where they have been present since 2003 and 2005. The other critical issues cover SQL injection through a charset escaping bypass, shell command injection through legacy charsets, and memory corruption in the OPcache JIT.",
+     "why": "PHP runs a large share of the web, so prompt upgrades matter most for servers using the Apache module, OPcache JIT or the affected charset configurations.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "The Hacker News: PHP patches 5 critical flaws",
+       "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+      },
+      {
+       "label": "BleepingComputer: PHP fixes two critical RCE flaws in Apache mod_php",
+       "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-18-08",
+     "category": "Cybersecurity",
+     "company": "Redis",
+     "headline": "Redis says an attacker took backup data from 26 customer databases",
+     "summary": "Redis says an attacker used compromised GitHub tokens on 14 December to add malicious workflows to public and internal repositories, exposing a limited number of credentials. The attacker retrieved 8.4 MB of backup data from 26 entry-level Redis databases purchased through third-party services in Redis-managed storage, and Redis says it has contacted the owners of all affected databases. In an update on 17 December, Redis said its review of software releases was complete and that the attacker did not modify, replace or publish any Redis software.",
+     "why": "A breach of build and release systems forces every downstream user to verify packages and signing keys, even when the customer data taken is limited.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "Redis: Security incident in development systems",
+       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      },
+      {
+       "label": "BleepingComputer: Redis suffers security breach exposing customer database backups",
+       "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-18-09",
+     "category": "Industry",
+     "company": "Micron",
+     "headline": "Micron reports record quarterly revenue of $63.61 billion",
+     "summary": "Micron reported revenue of $63.61 billion for its fiscal first quarter of 2027, ended 3 December 2026, compared with $54.23 billion in the prior quarter and $13.64 billion in the same period a year earlier. GAAP net income was $47.21 billion, or $41.19 per diluted share. For the fiscal second quarter, Micron guided revenue to $68.0 billion, plus or minus $1.5 billion.",
+     "why": "Memory pricing and supply now move with AI data centre demand, and Micron’s results give a direct read on that market.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "Micron: Record results for the first quarter of fiscal 2027",
+       "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/0/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-18-10",
+     "category": "Industry",
+     "company": "Micron",
+     "headline": "Micron plans a $25 billion advanced packaging site for HBM in New York",
+     "summary": "Micron plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory products, with cleanroom space for packaging research and high-volume manufacturing. The company also agreed to establish packaging research and a low-volume pilot line by 2028 in existing cleanroom space at Wolfspeed’s Marcy facility, under agreements valued at $600 million including a $200 million equity investment in Wolfspeed. New York State said the Marcy project is due for completion in 2031 and includes 3,000 direct manufacturing jobs.",
+     "why": "Advanced packaging is where high-bandwidth memory is assembled for AI accelerators, so domestic capacity affects supply options for the whole AI hardware chain.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "New York State: Micron $25 billion advanced packaging facility in Oneida County",
+       "url": "https://www.governor.ny.gov/news/micron-doubles-down-new-york-governor-hochul-announces-micron-establish-25-billion"
+      },
+      {
+       "label": "Reuters: Micron plans $25 billion US chip packaging site in New York",
+       "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-18-11",
+     "category": "Policy",
+     "company": "TikTok",
+     "headline": "European Commission fines TikTok €1.91 billion under the Digital Services Act",
+     "summary": "The European Commission fined TikTok €1.91 billion for breaching the Digital Services Act, stating that TikTok neglected the harmful impact of its addictive design on the physical and mental well-being of users, in particular minors and vulnerable adults. The Commission named infinite scroll, autoplay, short videos and highly personalised feeds, and said TikTok must change the design of its service, including disabling key addictive features, implementing effective screen-time breaks and preventing minors from using the service at night. TikTok has until the end of May 2027 to submit an action plan to the Commission, and TikTok said it strongly disagrees with the decision and will appeal it before the EU courts.",
+     "why": "The decision turns platform design choices such as infinite scroll and autoplay into regulated product requirements for large services operating in the EU.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "European Commission: Commission fines TikTok €1.91 billion for breaching the Digital Services Act",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854"
+      },
+      {
+       "label": "BleepingComputer: TikTok fined in Europe over addictive design",
+       "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+      },
+      {
+       "label": "Channel News Asia: EU fines TikTok over harmful impact on users",
+       "url": "https://www.channelnewsasia.com/world/eu-fines-tiktok-harmful-impact-6723076"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-18-12",
+     "category": "Policy",
+     "company": "U.S. Department of Commerce",
+     "headline": "US Commerce Secretary says a chip location-tracking rule is being drafted",
+     "summary": "U.S. Commerce Secretary Howard Lutnick told a Senate Banking Committee hearing on 17 December that his department is drafting a rule requiring chipmakers to place location verification software on their chips and to shut down products that arrive in China. Lutnick said: \"I think we have a rule coming out within the next couple of weeks that will require a chipmaker to put location verification software on their chips.\" Senators questioned Lutnick over the handling of suspected diversion of Nvidia AI chips to China through Singapore-based Megaspeed, and Lutnick said Nvidia has sold about 127,000 H200 chips to Chinese entities with his department’s approval.",
+     "why": "Location verification built into AI chips would change how export controls are enforced in hardware and software shipped worldwide.",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "Reuters: Lutnick says chip-tracking requirement in the works",
+       "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/"
+      },
+      {
+       "label": "Reuters: Nvidia shares jump as Lutnick defends China chip controls",
+       "url": "https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

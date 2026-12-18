@@ -4,8 +4,26 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 01:28:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:30:02 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>PHP patches 15 security flaws, including five rated critical</title>
+      <link>https://signal.luzovi.com/brief/2026-12-18/07/</link>
+      <guid isPermaLink="false">brief-2026-12-18-07</guid>
+      <pubDate>Fri, 18 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>The PHP development team has fixed 15 security flaws across supported versions, five of them rated critical with CVSS scores of 9.2 to 9.3. The fixes are in PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1, and two of the critical flaws are in the Apache module, where they have been present since 2003 and 2005. The other critical issues cover SQL injection through a charset escaping bypass, shell command injection through legacy charsets, and memory corruption in the OPcache JIT. Why it matters for tech: PHP runs a large share of the web, so prompt upgrades matter most for servers using the Apache module, OPcache JIT or the affected charset configurations.</description>
+      <content:encoded><![CDATA[<p>The PHP development team has fixed 15 security flaws across supported versions, five of them rated critical with CVSS scores of 9.2 to 9.3. The fixes are in PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1, and two of the critical flaws are in the Apache module, where they have been present since 2003 and 2005. The other critical issues cover SQL injection through a charset escaping bypass, shell command injection through legacy charsets, and memory corruption in the OPcache JIT.</p><p><strong>Why it matters for tech:</strong> PHP runs a large share of the web, so prompt upgrades matter most for servers using the Apache module, OPcache JIT or the affected charset configurations.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html">The Hacker News: PHP patches 5 critical flaws</a></li><li><a href="https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/">BleepingComputer: PHP fixes two critical RCE flaws in Apache mod_php</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Redis says an attacker took backup data from 26 customer databases</title>
+      <link>https://signal.luzovi.com/brief/2026-12-18/08/</link>
+      <guid isPermaLink="false">brief-2026-12-18-08</guid>
+      <pubDate>Fri, 18 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Redis says an attacker used compromised GitHub tokens on 14 December to add malicious workflows to public and internal repositories, exposing a limited number of credentials. The attacker retrieved 8.4 MB of backup data from 26 entry-level Redis databases purchased through third-party services in Redis-managed storage, and Redis says it has contacted the owners of all affected databases. In an update on 17 December, Redis said its review of software releases was complete and that the attacker did not modify, replace or publish any Redis software. Why it matters for tech: A breach of build and release systems forces every downstream user to verify packages and signing keys, even when the customer data taken is limited.</description>
+      <content:encoded><![CDATA[<p>Redis says an attacker used compromised GitHub tokens on 14 December to add malicious workflows to public and internal repositories, exposing a limited number of credentials. The attacker retrieved 8.4 MB of backup data from 26 entry-level Redis databases purchased through third-party services in Redis-managed storage, and Redis says it has contacted the owners of all affected databases. In an update on 17 December, Redis said its review of software releases was complete and that the attacker did not modify, replace or publish any Redis software.</p><p><strong>Why it matters for tech:</strong> A breach of build and release systems forces every downstream user to verify packages and signing keys, even when the customer data taken is limited.</p><p>Source: </p><ul><li><a href="https://redis.io/blog/security-incident-redis-development-systems-122026/">Redis: Security incident in development systems</a></li><li><a href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/">BleepingComputer: Redis suffers security breach exposing customer database backups</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Cisco discloses an actively exploited CVSS 10.0 remote code flaw in ASA and FTD VPN servers</title>
       <link>https://signal.luzovi.com/brief/2026-12-17/07/</link>
