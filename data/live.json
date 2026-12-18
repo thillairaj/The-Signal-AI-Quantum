@@ -1,28 +1,8 @@
 {
-  "updated": "2026-12-18T11:59:48+05:30",
-  "next_update": "2026-12-18T14:00:00+05:30",
+  "updated": "2026-12-18T13:59:00+05:30",
+  "next_update": "2026-12-18T16:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-17-04",
-      "published": "2026-12-17T12:00:00+05:30",
-      "category": "Cloud & DevOps",
-      "company": "Microsoft",
-      "headline": "Microsoft 365 sign-in disruption lasts about seven hours before services are restored",
-      "what": "Microsoft confirmed on 17 December that users of Microsoft 365 were repeatedly prompted to sign in again or received HTTP 503 errors. Complaints began around midday IST, with users in several Indian cities reporting login failures and reports also coming from the United States and Europe. Microsoft tracked the incident as MO1596765, said at 16:02 IST that its automatic retry mechanisms were helping restore access, and at 19:01 IST said service functionality was fully restored after a period of monitoring. The company has not disclosed the cause or said how many users were affected.",
-      "why": "Microsoft 365 is used by millions of businesses, government offices and educational institutions, so a sign-in failure blocks access to email, files and meetings even when the underlying applications are running. The disruption is the third Microsoft cloud incident in a week, after an Azure Storage failure on 13 December and other incidents since 12 November, and is likely to draw further scrutiny of the reliability of Microsoft's cloud operations.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "NDTV Profit",
-          "url": "https://www.ndtvprofit.com/technology/microsoft-365-services-fully-restored-after-hours-long-sign-in-outage-says-company-12478870"
-        },
-        {
-          "label": "Inc42",
-          "url": "https://inc42.com/buzz/microsoft-365-sees-another-global-outage-third-within-a-week/"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-17-05",
       "published": "2026-12-17T18:00:00+05:30",
@@ -108,6 +88,30 @@
         {
           "label": "GI Partners via PR Newswire",
           "url": "https://www.prnewswire.com/news-releases/gi-partners-to-sell-aras-to-renesas-for-2-25-billion-302971420.html"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-18-04",
+      "published": "2026-12-18T06:00:00+05:30",
+      "category": "AI",
+      "company": "Hyundai Motor Group",
+      "headline": "Hyundai Motor Group raises Saemangeum AI data centre investment to 10 trillion won",
+      "what": "Hyundai Motor Group said on 18 December that it has signed investment agreements with South Korean government agencies and regional authorities to build an AI data centre in Saemangeum, North Jeolla Province, and has raised the planned investment to 10 trillion won, about $7.5 billion, from 5.8 trillion won. The increase followed a funding commitment from the state backed National Growth Fund last month and overseas investment that the company did not detail. Construction is planned to begin in March 2027, with commercial operations targeted for 2029, ahead of an earlier target of early 2030. A group company, HMG AI Data Center, will build and operate the facility, and HMG AI Factory will provide GPU based computing services, with capacity equivalent to about 50,000 GPUs planned in phases. Hyundai also agreed to invest 344.2 billion won in a first phase 200 megawatt solar power facility, with construction scheduled from December 2027 to the end of 2029.",
+      "why": "The centre is intended as a hub for Hyundai's own physical AI work, including autonomous driving, robotics and AI based manufacturing, rather than as a general cloud service. The larger budget shows the cost of securing power, cooling and large scale computing equipment for such projects, and the overall Saemangeum investment is now expected to rise to 13.2 trillion won from 9 trillion won. The project still needs regulatory approvals before construction starts, and the overseas investors and their terms have not been disclosed.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20261218002900320?section=economy-finance/economy"
+        },
+        {
+          "label": "Korea Herald",
+          "url": "https://www.koreaherald.com/article/print/10973818"
+        },
+        {
+          "label": "Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261218/hyundai-signs-agreements-for-75-bil-ai-data-center-project-in-saemangeum"
         }
       ]
     }
