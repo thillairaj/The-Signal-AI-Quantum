@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T05:57:37+05:30",
-  "next_update": "2026-12-18T08:00:00+05:30",
+  "updated": "2026-12-18T08:00:05+05:30",
+  "next_update": "2026-12-18T10:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -68,6 +68,26 @@
         {
           "label": "Morningstar (Dow Jones)",
           "url": "https://www.morningstar.com/news/dow-jones/202612179260/micron-1q-revenue-growth-soars-buyback-authorization-boosted-by-36-billion"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-18-02",
+      "published": "2026-12-18T06:00:00+05:30",
+      "category": "AI",
+      "company": "Thinking Machines Lab",
+      "headline": "Thinking Machines Lab opens a limited preview of its Inkling Interaction real-time model",
+      "what": "Thinking Machines Lab released a limited public preview of Inkling Interaction on 17 December in the United States, about seven months after first showing the technology. The model works with voice, video and screen sharing, listens and speaks at the same time, and can pass longer tasks to background agents while a conversation continues. It has about 410 billion total parameters and about 11.6 billion active parameters. The free web demo allows sessions of up to six minutes, up to 15 times a day, and developers who want to build on the model must join a waitlist for the Interaction API. On the company's own speech to speech index it scored 86.9 against 86.6 for Google's Gemini 4 Live, while starting to speak more slowly, at about 0.55 seconds against 0.41 seconds.",
+      "why": "Real-time interaction is a contested area for AI assistants, and a model that stays present during a conversation while other agents work in parallel is a different design from turn based chat. Access is still narrow, the benchmark figures come from the company itself, and the company notes limits including checking video only once per second in the demo, so wider developer access will be the clearer test.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Thinking Machines Lab",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
         }
       ]
     }
