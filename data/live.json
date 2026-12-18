@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T21:58:00+05:30",
-  "next_update": "2026-12-19T00:00:00+05:30",
+  "updated": "2026-12-19T02:01:50+05:30",
+  "next_update": "2026-12-19T04:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -108,6 +108,66 @@
         {
           "label": "arXiv",
           "url": "https://arxiv.org/abs/2612.28634"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-18-06",
+      "published": "2026-12-18T20:00:00+05:30",
+      "category": "AI",
+      "company": "Google",
+      "headline": "Google releases Gemini Helium, a faster lightweight model replacing Gemini Hydrogen",
+      "what": "Google introduced Gemini Helium on 18 December, about a month after Gemini Hydrogen, as its model for high volume workloads, parallel subagents and complex everyday tasks. Google said Helium matches Hydrogen's top intelligence score at its default thinking setting while using over 40 percent fewer output tokens, lowers estimated live coding costs by 20 to 30 percent at medium thinking in its internal tests, and completes coding turns up to two times faster at the highest thinking level. On the Artificial Analysis Intelligence Index v5.1 it scored 55 at that level, up from 50 for Hydrogen. Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, the same as Hydrogen, with a 1 million token context window. It is rolling out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business and the Gemini app, and for Google AI Pro and Ultra subscribers in AI Mode in Google Search, and it becomes the default model for the Gemini agent.",
+      "why": "Lightweight models carry much of the everyday traffic in AI products, so a model that does the same work with fewer tokens at the same price lowers the cost of running agents and subagents at scale. The performance figures come from Google and from benchmarks it selected, and independent testing will show how the gains hold up on other workloads. The release also continues a rapid replacement cycle, with Hydrogen superseded a little over a month after its launch.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+        },
+        {
+          "label": "9to5Google",
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-18-07",
+      "published": "2026-12-18T20:00:00+05:30",
+      "category": "AI",
+      "company": "OpenAI",
+      "headline": "OpenAI releases GPT-Live-1.2, adding live video to ChatGPT voice conversations",
+      "what": "OpenAI released GPT-Live-1.2 on 18 December, a voice model that can listen, speak and process live video at the same time. In ChatGPT on iOS and Android, Plus, Pro, Business and Enterprise users can share their phone camera or screen during a voice conversation, and GPT-Live-1.2 is now the default voice model for those plans. A lighter variant, GPT-Live-1.2 Quip, is the default for Free and Go users. OpenAI also added 15 new voices in ChatGPT, taking the total to 41 voices across 11 languages, and made the model available to developers through its API with full duplex video support and a new setting that controls how quickly the model responds. The company said the model scored higher than or tied every other model it evaluated on four of five video benchmarks and higher than every other model on four of five voice benchmarks.",
+      "why": "Voice assistants that can also see change what a conversation can do, from step by step guidance on a physical task to reading text aloud or describing surroundings for people who are blind or have low vision, an area OpenAI said it tested with the Be My Eyes app. The benchmark results are OpenAI's own, and live video raises the stakes for mistakes, since the model can miss quick movements or misread small text while sounding confident. Rival real time models from Google and Thinking Machines Lab were also updated this week, so the contest in live interaction is tightening.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-18-08",
+      "published": "2026-12-18T22:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Microsoft",
+      "headline": "Microsoft brings its post-quantum cryptography target forward to the end of 2027",
+      "what": "Microsoft said on 18 December that it is accelerating its move to stronger cryptography, bringing forward its target for transitioning critical products and services to hybrid cryptography to the end of 2027, from 2029. Hybrid cryptography combines classical algorithms with post-quantum algorithms, which are designed to withstand attacks from future quantum computers. Microsoft said recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind classical cryptography, and Reuters reported the move followed a warning from the US National Security Agency that advances in AI posed a significant threat to cryptography. Microsoft also joined the Post-Quantum Cryptography Alliance, a Linux Foundation project, to work on a standard for changing cryptographic algorithms through a configuration update rather than rewriting applications. It said it would publish an updated plan and roadmap in late January 2027 and introduce new tools in early 2027 to help organisations find outdated encryption.",
+      "why": "Cryptography protects data, identities and digital infrastructure, and replacing algorithms across products, services and customer systems is a long programme of work, so moving the target by two years is a significant commitment. The stated reason is also a shift in the threat: AI systems finding weaknesses in classical cryptography, alongside the longer standing quantum computing risk. Other large technology companies have backed faster post-quantum adoption in a joint statement, and Microsoft said the transition depends on interoperability and shared standards across the industry.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/"
         }
       ]
     }
