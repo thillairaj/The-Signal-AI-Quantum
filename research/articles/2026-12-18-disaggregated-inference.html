@@ -1,0 +1,17 @@
+<p><em>Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</em></p>
+
+<p>On December 16, Gimlet Labs put a split inference cluster into production: NVIDIA GB300 NVL72 racks read each prompt, Cerebras CS-3 systems write the reply. Cerebras claims up to 1,600 tokens per second per user on Muse Spark Open, with six times the throughput of a homogeneous Cerebras deployment. Those are vendor figures, but the architecture behind them is the real story.</p>
+
+<h3>Two jobs with opposite appetites</h3>
+
+<p>Answering a prompt is two different jobs. Prefill processes the whole input at once, in parallel, and builds the KV cache, the working memory of the conversation. It is compute bound: more arithmetic per second means a faster first token.</p>
+
+<p>Decode then generates one token at a time, and each step must stream the model weights from memory again. It is memory bandwidth bound: the arithmetic units mostly wait on data. Running both phases on one chip forces a compromise, and a long prefill can stall the steady token stream of users already mid-answer.</p>
+
+<h3>The handoff is the price</h3>
+
+<p>Disaggregated inference separates the phases into their own pools, sized independently: prefill capacity for prompt load, decode capacity for concurrency. The cost is the seam. The KV cache built during prefill must move to the decode worker before generation can start, which is why NVIDIA's Dynamo documentation treats fast KV transfer, over NVLink or RDMA networking, as the critical path rather than a tuning detail.</p>
+
+<p>Amazon reached the same split with different silicon on December 1: Trainium3 handles prefill, a new SRAM based chip takes over decode, because on-chip memory feeds weights far faster than external HBM. Amazon says its Ergo model rose from over 400 to up to 2,200 output tokens per second, in limited preview.</p>
+
+<p>The split is not free: two fleets to balance, a cache to ship, a scheduler to hide the join. It pays when prompts and answers are both long, and when agents make many model calls per task. Then the seam, not the chip, becomes the product.</p>

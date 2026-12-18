@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" class="sgp sgp-article">
+<head>
+<meta charset="UTF-8">
+<script src="../../assets/signal-theme.js?v=20261126t"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Are AI Answers Now Split Across Two Different Chips? · The Signal</title>
+<meta name="description" content="Prefill reads, decode writes, and each wants different silicon.">
+<link rel="canonical" href="https://signal.luzovi.com/research/2026-12-18-disaggregated-inference/">
+<link rel="alternate" type="application/rss+xml" title="The Signal: Articles" href="https://signal.luzovi.com/articles.xml">
+<link rel="stylesheet" href="../../assets/signal-follow.css?v=20261126g">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal">
+<meta property="og:title" content="Why Are AI Answers Now Split Across Two Different Chips?">
+<meta property="og:description" content="Prefill reads, decode writes, and each wants different silicon.">
+<meta property="og:url" content="https://signal.luzovi.com/research/2026-12-18-disaggregated-inference/">
+<meta property="og:image" content="https://signal.luzovi.com/research/cards/edition-28.png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.ap-weekly{max-width:1060px;margin:18px auto 0;padding:0 20px;font:600 13px var(--font-body)}
+.ap-weekly a{color:var(--muted);text-decoration:none}
+.ap-weekly a:hover{color:var(--ink)}
+.ap-wrap{max-width:1060px;margin:0 auto;padding:28px 20px 8px}
+.ap-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.ap-brand{font-family:var(--font-display);font-weight:800;font-size:26px;color:var(--ink);text-decoration:none}
+.ap-brand em{color:#B8860B;font-style:italic}
+.ap-back{font:600 13px var(--font-body);color:var(--muted);text-decoration:none}
+.ap-back:hover{color:var(--ink)}
+.ap-foot{max-width:1060px;margin:34px auto 0;padding:18px 20px 30px;border-top:1px solid var(--border);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ap-foot a{color:var(--muted)}
+</style>
+<link rel="stylesheet" href="../../assets/signal-shell.css?v=20261126k">
+<link rel="stylesheet" href="../../assets/signal-pages.css">
+<link rel="stylesheet" href="../../assets/signal-brand.css?v=20261125">
+<meta name="sg-stage" content="2">
+<link rel="stylesheet" href="../../assets/signal-themes.css?v=20261126t">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#3F7D20">
+
+<meta name="signal-build" content="2026-11-07.footer1">
+<link rel="stylesheet" href="../../assets/signal-footer.css?v=2026-11-07.footer1">
+</head>
+<body>
+<div class="ap-wrap">
+  <h1 class="research-title">Why Are <span class="sg-t sg-t-ai">AI Answers Now Split Across Two Different Chips</span>?</h1>
+  <p class="research-sub">Prefill reads, decode writes, and each wants different silicon.</p>
+  <p class="research-date">18 Dec 2026 · By The Signal</p>
+  <div class="research-share" id="artShare"></div>
+  <div class="research-layout">
+    <div class="research-main">
+      <div class="research-body"><p>On December 16, Gimlet Labs put a split inference cluster into production: NVIDIA GB300 NVL72 racks read each prompt, Cerebras CS-3 systems write the reply. Cerebras claims up to 1,600 tokens per second per user on Muse Spark Open, with six times the throughput of a homogeneous Cerebras deployment. Those are vendor figures, but the architecture behind them is the real story.</p>
+
+<h3>Two jobs with opposite appetites</h3>
+
+<p>Answering a prompt is two different jobs. Prefill processes the whole input at once, in parallel, and builds the KV cache, the working memory of the conversation. It is compute bound: more arithmetic per second means a faster first token.</p>
+
+<p>Decode then generates one token at a time, and each step must stream the model weights from memory again. It is memory bandwidth bound: the arithmetic units mostly wait on data. Running both phases on one chip forces a compromise, and a long prefill can stall the steady token stream of users already mid-answer.</p>
+
+<h3>The handoff is the price</h3>
+
+<p>Disaggregated inference separates the phases into their own pools, sized independently: prefill capacity for prompt load, decode capacity for concurrency. The cost is the seam. The KV cache built during prefill must move to the decode worker before generation can start, which is why NVIDIA's Dynamo documentation treats fast KV transfer, over NVLink or RDMA networking, as the critical path rather than a tuning detail.</p>
+
+<p>Amazon reached the same split with different silicon on December 1: Trainium3 handles prefill, a new SRAM based chip takes over decode, because on-chip memory feeds weights far faster than external HBM. Amazon says its Ergo model rose from over 400 to up to 2,200 output tokens per second, in limited preview.</p>
+
+<p>The split is not free: two fleets to balance, a cache to ship, a scheduler to hide the join. It pays when prompts and answers are both long, and when agents make many model calls per task. Then the seam, not the chip, becomes the product.</p>
+</div>
+      <p class="sgp-note">Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</p><h3 class="research-sources-h">Sources</h3><ul class="research-sources"><li><a href="https://www.cerebras.ai/blog/gimlet-labs-deploys-ultrafast-inference-cluster-powered-by-nvidia-and-cerebras-into-production" target="_blank" rel="noopener">Cerebras: Gimlet Labs Deploys Ultrafast Inference Cluster Powered by NVIDIA and Cerebras into Production (Dec 16, 2026)</a></li><li><a href="https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference" target="_blank" rel="noopener">NVIDIA Newsroom: Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference (Dec 1, 2026)</a></li><li><a href="https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip" target="_blank" rel="noopener">Amazon: Trainium3SR, Trainium4, Graviton5, and Nitro v7 Explained (Dec 1, 2026)</a></li><li><a href="https://docs.nvidia.com/dynamo/v1.3.0/user-guides/disaggregated-serving" target="_blank" rel="noopener">NVIDIA Dynamo Documentation: Disaggregated Serving</a></li></ul>
+    </div>
+    <aside class="research-rail">
+      <img src="../../research/cards/edition-28.webp" alt="Why Are AI Answers Now Split Across Two Different Chips? cover" style="width:100%;border-radius:12px">
+    </aside>
+  </div>
+</div>
+
+<section class="sg-fsec" id="follow-feeds" aria-labelledby="fsArticle">
+  <div class="sg-fsec-hd"><span class="sg-fsec-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.8" fill="currentColor" stroke="none"/></svg></span><h2 id="fsArticle">Follow in a news reader</h2></div>
+  <p class="sg-fsec-how">Tap to copy, then paste it into your reader app. For example: Feedly or Inoreader (web, iPhone, Android), NetNewsWire (iPhone), Feeder (Android), or any news-reader app.</p>
+  <div class="sg-frow1">
+    <button type="button" class="sg-fchip" data-url="https://signal.luzovi.com/articles.xml" aria-label="Copy the All articles feed link"><span class="sg-fdot" style="--dot:var(--sg-ink)"></span><span class="sg-fname"><span class="l">All articles</span><span class="s">All articles</span></span><span class="sg-fcp"><svg class="cy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span></button>
+  </div>
+</section>
+<footer class="ap-foot">
+  <span>The Signal · Research Notes</span>
+  
+</footer>
+<script src="../../assets/signal-share.js?v=20261216a"></script>
+<script>
+(function () {
+  var A = { id: "2026-12-18-disaggregated-inference", title: "Why Are AI Answers Now Split Across Two Different Chips?", subtitle: "Prefill reads, decode writes, and each wants different silicon." };
+  var url = SignalShare.BASE + "/research/" + A.id + "/";
+  var caption = SignalShare.articleCaption(A.title, A.subtitle, url);
+  window.__articleCaption = caption;
+  window.__articleUrl = url;
+  var spec = { title: A.title, line: A.subtitle, link: url, caption: caption,
+    tags: "#TheSignal " + SignalShare.topicHashtag(A.title + " " + A.subtitle),
+    image: SignalShare.cardImage({ type: "Article \u00b7 Research Notes", tech: "ai", heading: A.title, body: A.subtitle, source: "Research Notes" }, A.id + ".png") };
+  window.__articleSpec = spec;
+  document.getElementById("artShare").appendChild(SignalShare.shareButton(spec));
+})();
+</script>
+<script src="../../assets/signal-listen.js?v=20261201b"></script>
+<script src="../../assets/signal-follow.js?v=20261126g"></script>
+<script src="../../assets/signal-shell.js?v=20261126k" defer></script>
+<footer class="signal-footer">
+  <div class="sf-follow"><span class="sf-label">Follow along</span><span class="sf-links"><a class="sf-link" href="https://www.linkedin.com/company/luzovi/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Luzovi</a><a class="sf-link" href="https://www.linkedin.com/in/thillairaj" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Thillai Raj</a><a class="sf-link" href="https://www.linkedin.com/showcase/qu-bits/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>QuBits · Quantum &amp; AI</a><a class="sf-link" href="https://www.linkedin.com/showcase/agentic-ai-architect/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Agentic AI Architect</a></span></div>
+  <p class="sf-copy">© 2026 The Signal</p>
+  <p class="sf-tag">Learn it. Then share it.</p>
+</footer>
+<script src="../../assets/version-check.js?v=2026-11-07.footer1"></script>
+</body>
+</html>
