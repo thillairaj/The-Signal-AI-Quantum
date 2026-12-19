@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T10:17:39+05:30",
-  "next_update": "2026-12-19T12:00:00+05:30",
+  "updated": "2026-12-19T11:59:22+05:30",
+  "next_update": "2026-12-19T14:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -136,6 +136,26 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/quest-diagnostics-says-over-2-million-people-hit-by-october-data-breach-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-19-04",
+      "published": "2026-12-19T10:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "AdvancedMD",
+      "headline": "AdvancedMD keeps healthcare software for about 65,000 US practitioners offline over a security concern",
+      "what": "AdvancedMD said late on 18 December US time that its platform would likely remain offline through at least the end of Saturday 19 December, extending an outage that began on 17 December. The company took its systems offline as a precaution while it investigates what it called a security concern, paused sign-ins, and said it has no restoration time yet. The outage covers electronic health records, e-prescribing, telehealth, patient portals, scheduling, practice management, claims and third-party interfaces. TechCrunch reported that the electronic health record software is used by about 65,000 practitioners across more than 14,000 medical practices in the United States, and that AdvancedMD is working with external cybersecurity specialists. Healthcare data platform Redox disabled its connections to AdvancedMD as a precaution. AdvancedMD has not described the concern or said whether systems were compromised or patient information was affected.",
+      "why": "When the system holding schedules, charts, prescriptions and billing is unavailable for several days, medical practices have to fall back on manual workarounds for care and for revenue, and some linked services may stay disconnected even after the main platform returns. The extension into the weekend also shows the investigation had not reached the point where the company could name a restoration time. The cause remains unstated, so the incident should not be described as a confirmed attack or data breach on the evidence published so far.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "AdvancedMD Status",
+          "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
         }
       ]
     }
