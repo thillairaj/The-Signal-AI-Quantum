@@ -1,28 +1,8 @@
 {
-  "updated": "2026-12-19T21:58:21+05:30",
-  "next_update": "2026-12-20T00:00:00+05:30",
+  "updated": "2026-12-19T23:58:44+05:30",
+  "next_update": "2026-12-20T02:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-18-08",
-      "published": "2026-12-18T22:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Microsoft",
-      "headline": "Microsoft brings its post-quantum cryptography target forward to the end of 2027",
-      "what": "Microsoft said on 18 December that it is accelerating its move to stronger cryptography, bringing forward its target for transitioning critical products and services to hybrid cryptography to the end of 2027, from 2029. Hybrid cryptography combines classical algorithms with post-quantum algorithms, which are designed to withstand attacks from future quantum computers. Microsoft said recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind classical cryptography, and Reuters reported the move followed a warning from the US National Security Agency that advances in AI posed a significant threat to cryptography. Microsoft also joined the Post-Quantum Cryptography Alliance, a Linux Foundation project, to work on a standard for changing cryptographic algorithms through a configuration update rather than rewriting applications. It said it would publish an updated plan and roadmap in late January 2027 and introduce new tools in early 2027 to help organisations find outdated encryption.",
-      "why": "Cryptography protects data, identities and digital infrastructure, and replacing algorithms across products, services and customer systems is a long programme of work, so moving the target by two years is a significant commitment. The stated reason is also a shift in the threat: AI systems finding weaknesses in classical cryptography, alongside the longer standing quantum computing risk. Other large technology companies have backed faster post-quantum adoption in a joint statement, and Microsoft said the transition depends on interoperability and shared standards across the industry.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Microsoft Security Blog",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-19-01",
       "published": "2026-12-19T02:00:00+05:30",
