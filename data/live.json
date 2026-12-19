@@ -1,28 +1,8 @@
 {
-  "updated": "2026-12-19T17:58:23+05:30",
-  "next_update": "2026-12-19T20:00:00+05:30",
+  "updated": "2026-12-19T19:58:01+05:30",
+  "next_update": "2026-12-19T22:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-18-05",
-      "published": "2026-12-18T18:00:00+05:30",
-      "category": "Quantum",
-      "company": "Alice & Bob",
-      "headline": "Alice & Bob paper cuts the logical qubits needed to factor RSA-2048 to about 1,200 in its smallest version",
-      "what": "Alice & Bob released a paper on 18 December, titled Shor Cuts, that lowers the estimated resources Shor's algorithm needs to factor a 2048-bit RSA key. Its faster version needs 1,388 logical qubits, down from the previous best estimate of 1,432, and about 5.53 billion expected Toffoli gates, down from 6.56 billion. A smaller version needs about 1,200 logical qubits at close to four times the gate count. The gains come from classical pre-processing that uses the known structure of RSA keys, storing intermediate results in the phase of the quantum state instead of a separate register, and a new classical method for combining the results of repeated runs, cutting the average number of runs from 9.2 to about 8.",
-      "why": "RSA-2048 remains widely used to protect internet traffic, so lower resource estimates are one input into how quickly organisations move to post-quantum cryptography. The company said the paper does not make RSA vulnerable today, because running the algorithm still requires a fault-tolerant quantum computer far larger than any that exists. Logical qubits are error-corrected qubits, each built from many physical qubits, so the figures describe a future machine rather than current hardware.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Alice & Bob",
-          "url": "https://alice-bob.com/newsroom/shor-cuts-alice-bob/"
-        },
-        {
-          "label": "arXiv",
-          "url": "https://arxiv.org/abs/2612.28634"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-18-06",
       "published": "2026-12-18T20:00:00+05:30",
