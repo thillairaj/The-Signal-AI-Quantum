@@ -4,8 +4,26 @@
     <title>Signal Brief · Quantum</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 01:30:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:30:18 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/quantum.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Alice &amp; Bob cuts the logical qubits estimated for factoring RSA-2048</title>
+      <link>https://signal.luzovi.com/brief/2026-12-19/03/</link>
+      <guid isPermaLink="false">brief-2026-12-19-03</guid>
+      <pubDate>Sat, 19 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Alice &amp; Bob has published research, called Shor Cuts, that lowers the estimated logical resources Shor's algorithm needs to factor a 2048-bit RSA key. Its time-efficient design needs 1,388 logical qubits, down from 1,432 in the previous estimate it compares against, while a space-efficient variant needs about 1,200 logical qubits at the cost of many more Toffoli gates. The company notes that running the algorithm still requires a fault-tolerant quantum computer far larger than any that exists today. Why it matters for tech: Lower resource estimates for breaking RSA shorten the planning horizon for migrating systems to post-quantum cryptography.</description>
+      <content:encoded><![CDATA[<p>Alice &amp; Bob has published research, called Shor Cuts, that lowers the estimated logical resources Shor's algorithm needs to factor a 2048-bit RSA key. Its time-efficient design needs 1,388 logical qubits, down from 1,432 in the previous estimate it compares against, while a space-efficient variant needs about 1,200 logical qubits at the cost of many more Toffoli gates. The company notes that running the algorithm still requires a fault-tolerant quantum computer far larger than any that exists today.</p><p><strong>Why it matters for tech:</strong> Lower resource estimates for breaking RSA shorten the planning horizon for migrating systems to post-quantum cryptography.</p><p>Source: </p><ul><li><a href="https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/">The Quantum Insider: Alice &amp; Bob reduces logical qubit requirements for RSA-2048 factoring</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Quantum Machines and Elevate Quantum plan an open IBM Falcon testbed in New Mexico</title>
+      <link>https://signal.luzovi.com/brief/2026-12-19/04/</link>
+      <guid isPermaLink="false">brief-2026-12-19-04</guid>
+      <pubDate>Sat, 19 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Quantum Machines and Elevate Quantum have announced a quantum testbed in Albuquerque, New Mexico, combining a 27-qubit IBM Quantum Falcon chip with Quantum Machines' control electronics. Startups, researchers and industry partners will be able to test components, control systems and pulse-level software integrations on the IBM hardware, with commercial testbed services due to start in January 2027. Elevate Quantum will host and operate the system. Why it matters for tech: An open testbed lets component and control suppliers validate parts on established quantum hardware without building a full system of their own.</description>
+      <content:encoded><![CDATA[<p>Quantum Machines and Elevate Quantum have announced a quantum testbed in Albuquerque, New Mexico, combining a 27-qubit IBM Quantum Falcon chip with Quantum Machines' control electronics. Startups, researchers and industry partners will be able to test components, control systems and pulse-level software integrations on the IBM hardware, with commercial testbed services due to start in January 2027. Elevate Quantum will host and operate the system.</p><p><strong>Why it matters for tech:</strong> An open testbed lets component and control suppliers validate parts on established quantum hardware without building a full system of their own.</p><p>Source: </p><ul><li><a href="https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/">The Quantum Insider: Quantum Machines and Elevate Quantum plan IBM Falcon testbed in New Mexico</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>ORCA Computing raises £32 million to deploy more photonic quantum systems in data centres</title>
       <link>https://signal.luzovi.com/brief/2026-12-18/03/</link>

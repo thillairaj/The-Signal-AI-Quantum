@@ -4,8 +4,26 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 01:30:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:30:18 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>OpenAI makes GPT-Live-1.2 the default voice model, adding live video</title>
+      <link>https://signal.luzovi.com/brief/2026-12-19/01/</link>
+      <guid isPermaLink="false">brief-2026-12-19-01</guid>
+      <pubDate>Sat, 19 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>OpenAI has released GPT-Live-1.2, a voice model that can listen, speak and process live video or a shared phone screen at the same time. It is now the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT, with live video and screen sharing on iOS and Android, and developers can use it through the OpenAI API. OpenAI also added 15 new voices, taking ChatGPT to 41 voices across 11 languages. Why it matters for tech: Voice agents that can see a screen or camera feed can guide troubleshooting and form filling step by step, rather than relying on spoken description alone.</description>
+      <content:encoded><![CDATA[<p>OpenAI has released GPT-Live-1.2, a voice model that can listen, speak and process live video or a shared phone screen at the same time. It is now the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT, with live video and screen sharing on iOS and Android, and developers can use it through the OpenAI API. OpenAI also added 15 new voices, taking ChatGPT to 41 voices across 11 languages.</p><p><strong>Why it matters for tech:</strong> Voice agents that can see a screen or camera feed can guide troubleshooting and form filling step by step, rather than relying on spoken description alone.</p><p>Source: </p><ul><li><a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI: Introducing GPT-Live-1.2 with full-duplex video</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google launches Gemini Helium for high-volume coding and agent work</title>
+      <link>https://signal.luzovi.com/brief/2026-12-19/02/</link>
+      <guid isPermaLink="false">brief-2026-12-19-02</guid>
+      <pubDate>Sat, 19 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google has introduced Gemini Helium, a fast model for high-volume workloads, parallel subagents and everyday tasks, priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1 million-token context window. Google says that at its default thinking setting Helium matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens, and scores 55 against Hydrogen's 50 on the Artificial Analysis Intelligence Index v5.1 at its highest thinking level. It is rolling out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business and the Gemini app. Why it matters for tech: Cheaper output tokens at similar quality change the cost maths for running many coding subagents in parallel.</description>
+      <content:encoded><![CDATA[<p>Google has introduced Gemini Helium, a fast model for high-volume workloads, parallel subagents and everyday tasks, priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1 million-token context window. Google says that at its default thinking setting Helium matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens, and scores 55 against Hydrogen's 50 on the Artificial Analysis Intelligence Index v5.1 at its highest thinking level. It is rolling out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business and the Gemini app.</p><p><strong>Why it matters for tech:</strong> Cheaper output tokens at similar quality change the cost maths for running many coding subagents in parallel.</p><p>Source: </p><ul><li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google: Gemini Helium, fast AI for high-volume workloads</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Google releases an open biomedical embedding model that runs inside hospital systems</title>
       <link>https://signal.luzovi.com/brief/2026-12-18/01/</link>

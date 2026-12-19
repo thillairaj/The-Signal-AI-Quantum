@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 01:30:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:30:18 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Azure Databricks private network gateway reaches general availability</title>
+      <link>https://signal.luzovi.com/brief/2026-12-19/05/</link>
+      <guid isPermaLink="false">brief-2026-12-19-05</guid>
+      <pubDate>Sat, 19 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Microsoft has made the private network gateway for Azure Databricks generally available. The gateway connects Azure Databricks serverless compute to resources in a customer's virtual network, and to networks connected to it, through a single managed gateway. Microsoft's documentation notes that the feature requires the Premium plan and that billing for it began on 1 December 2026. Why it matters for tech: Serverless data workloads can reach private enterprise systems through one managed connection instead of per-resource network plumbing.</description>
+      <content:encoded><![CDATA[<p>Microsoft has made the private network gateway for Azure Databricks generally available. The gateway connects Azure Databricks serverless compute to resources in a customer's virtual network, and to networks connected to it, through a single managed gateway. Microsoft's documentation notes that the feature requires the Premium plan and that billing for it began on 1 December 2026.</p><p><strong>Why it matters for tech:</strong> Serverless data workloads can reach private enterprise systems through one managed connection instead of per-resource network plumbing.</p><p>Source: </p><ul><li><a href="https://azure.microsoft.com/updates?id=583590">Microsoft Azure Updates: Generally available, Azure Databricks private network gateway</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>GitHub rolls back a network change after push and LFS errors</title>
+      <link>https://signal.luzovi.com/brief/2026-12-19/06/</link>
+      <guid isPermaLink="false">brief-2026-12-19-06</guid>
+      <pubDate>Sat, 19 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>GitHub says some users encountered errors when pushing commits or using Git Large File Storage starting around 19:55 UTC on 18 December. The errors followed a network infrastructure change GitHub made to curb abusive traffic. Error rates fell as the change was rolled back, and GitHub says the rollback was complete at approximately 20:13 UTC. Why it matters for tech: Even a short push outage stalls continuous integration and release pipelines that depend on GitHub as their source of truth.</description>
+      <content:encoded><![CDATA[<p>GitHub says some users encountered errors when pushing commits or using Git Large File Storage starting around 19:55 UTC on 18 December. The errors followed a network infrastructure change GitHub made to curb abusive traffic. Error rates fell as the change was rolled back, and GitHub says the rollback was complete at approximately 20:13 UTC.</p><p><strong>Why it matters for tech:</strong> Even a short push outage stalls continuous integration and release pipelines that depend on GitHub as their source of truth.</p><p>Source: </p><ul><li><a href="https://www.githubstatus.com/incidents/clgx3d626whl">GitHub Status: Incident with GitHub services, 18 December 2026</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>PostgreSQL 19 reaches Cloud SQL in preview with autoscaling I/O and online repacking</title>
       <link>https://signal.luzovi.com/brief/2026-12-18/05/</link>

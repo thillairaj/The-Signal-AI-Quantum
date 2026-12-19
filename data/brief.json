@@ -8814,6 +8814,195 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "id": "brief-2026-12-19-01",
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI makes GPT-Live-1.2 the default voice model, adding live video",
+     "summary": "OpenAI has released GPT-Live-1.2, a voice model that can listen, speak and process live video or a shared phone screen at the same time. It is now the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT, with live video and screen sharing on iOS and Android, and developers can use it through the OpenAI API. OpenAI also added 15 new voices, taking ChatGPT to 41 voices across 11 languages.",
+     "why": "Voice agents that can see a screen or camera feed can guide troubleshooting and form filling step by step, rather than relying on spoken description alone.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
+       "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-19-02",
+     "category": "AI",
+     "company": "Google",
+     "headline": "Google launches Gemini Helium for high-volume coding and agent work",
+     "summary": "Google has introduced Gemini Helium, a fast model for high-volume workloads, parallel subagents and everyday tasks, priced at $1.50 per million input tokens and $7.50 per million output tokens with a 1 million-token context window. Google says that at its default thinking setting Helium matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens, and scores 55 against Hydrogen's 50 on the Artificial Analysis Intelligence Index v5.1 at its highest thinking level. It is rolling out in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business and the Gemini app.",
+     "why": "Cheaper output tokens at similar quality change the cost maths for running many coding subagents in parallel.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "Google: Gemini Helium, fast AI for high-volume workloads",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-19-03",
+     "category": "Quantum",
+     "company": "Alice & Bob",
+     "headline": "Alice & Bob cuts the logical qubits estimated for factoring RSA-2048",
+     "summary": "Alice & Bob has published research, called Shor Cuts, that lowers the estimated logical resources Shor's algorithm needs to factor a 2048-bit RSA key. Its time-efficient design needs 1,388 logical qubits, down from 1,432 in the previous estimate it compares against, while a space-efficient variant needs about 1,200 logical qubits at the cost of many more Toffoli gates. The company notes that running the algorithm still requires a fault-tolerant quantum computer far larger than any that exists today.",
+     "why": "Lower resource estimates for breaking RSA shorten the planning horizon for migrating systems to post-quantum cryptography.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "The Quantum Insider: Alice & Bob reduces logical qubit requirements for RSA-2048 factoring",
+       "url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-19-04",
+     "category": "Quantum",
+     "company": "Quantum Machines",
+     "headline": "Quantum Machines and Elevate Quantum plan an open IBM Falcon testbed in New Mexico",
+     "summary": "Quantum Machines and Elevate Quantum have announced a quantum testbed in Albuquerque, New Mexico, combining a 27-qubit IBM Quantum Falcon chip with Quantum Machines' control electronics. Startups, researchers and industry partners will be able to test components, control systems and pulse-level software integrations on the IBM hardware, with commercial testbed services due to start in January 2027. Elevate Quantum will host and operate the system.",
+     "why": "An open testbed lets component and control suppliers validate parts on established quantum hardware without building a full system of their own.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "The Quantum Insider: Quantum Machines and Elevate Quantum plan IBM Falcon testbed in New Mexico",
+       "url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-19-05",
+     "category": "Cloud & DevOps",
+     "company": "Microsoft",
+     "headline": "Azure Databricks private network gateway reaches general availability",
+     "summary": "Microsoft has made the private network gateway for Azure Databricks generally available. The gateway connects Azure Databricks serverless compute to resources in a customer's virtual network, and to networks connected to it, through a single managed gateway. Microsoft's documentation notes that the feature requires the Premium plan and that billing for it began on 1 December 2026.",
+     "why": "Serverless data workloads can reach private enterprise systems through one managed connection instead of per-resource network plumbing.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "Microsoft Azure Updates: Generally available, Azure Databricks private network gateway",
+       "url": "https://azure.microsoft.com/updates?id=583590"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-19-06",
+     "category": "Cloud & DevOps",
+     "company": "GitHub",
+     "headline": "GitHub rolls back a network change after push and LFS errors",
+     "summary": "GitHub says some users encountered errors when pushing commits or using Git Large File Storage starting around 19:55 UTC on 18 December. The errors followed a network infrastructure change GitHub made to curb abusive traffic. Error rates fell as the change was rolled back, and GitHub says the rollback was complete at approximately 20:13 UTC.",
+     "why": "Even a short push outage stalls continuous integration and release pipelines that depend on GitHub as their source of truth.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "GitHub Status: Incident with GitHub services, 18 December 2026",
+       "url": "https://www.githubstatus.com/incidents/clgx3d626whl"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-19-07",
+     "category": "Cybersecurity",
+     "company": "CISA",
+     "headline": "CISA adds 10 actively exploited Mitel and Acronis flaws to its catalog",
+     "summary": "The US Cybersecurity and Infrastructure Security Agency has added 10 vulnerabilities to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation. Eight entries affect Mitel MiCollab and MiVoice products, covering issues such as SQL injection, OS command injection and hard-coded credentials, and two affect Acronis Backup. CISA says federal civilian agencies must prioritise rapid remediation of catalog flaws on publicly exposed assets under Binding Operational Directive 26-04, and encourages all organisations to do the same.",
+     "why": "A catalog listing based on observed exploitation is a direct patch-now signal for anyone running these phone-system and backup products.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "CISA: CISA adds 10 known exploited vulnerabilities to catalog",
+       "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-19-08",
+     "category": "Cybersecurity",
+     "company": "ServiceNow",
+     "headline": "ServiceNow patches a critical AI Platform flaw exploited in attacks",
+     "summary": "ServiceNow has shipped updates fixing three security flaws in the ServiceNow AI Platform, including CVE-2026-138442, a sandbox escape flaw rated 9.3 on the CVSS scale that could let an unauthenticated user execute arbitrary code on an affected instance. ServiceNow says it detected limited exploitation of the flaw before remediation and notified affected customers directly. It has deployed the update to hosted instances and advises self-hosted customers to apply the patched releases promptly.",
+     "why": "An unauthenticated code-execution flaw in a widely used enterprise workflow platform puts connected business data and automations at risk until patched.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "The Hacker News: Critical ServiceNow AI Platform bug exploited in attacks",
+       "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-19-09",
+     "category": "Cybersecurity",
+     "company": "FreshBooks",
+     "headline": "FreshBooks stays offline after isolating systems over a security threat",
+     "summary": "FreshBooks says it identified a security threat targeting its system on 17 December and isolated its systems as a precaution, leaving customers unable to access accounts for more than 24 hours. The outage affects its accounting platform, payment processing, payroll, mobile apps, website, billing and support services. FreshBooks says it has found no indication so far that customer account information was impacted, and is targeting restoration over the weekend without a definitive timeline.",
+     "why": "When a cloud accounting platform goes fully offline, small businesses lose invoicing, payments and payroll in one stroke, with no local fallback.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "BleepingComputer: FreshBooks takes accounting platform offline after security threat",
+       "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-19-10",
+     "category": "Industry",
+     "company": "Meta",
+     "headline": "Meta starts rolling out Muse on its AI smart glasses in the US",
+     "summary": "Meta is rolling out its Muse personal AI agent on its AI smart glasses in the US as a beta feature, letting users wake the glasses by saying their Muse's name. Meta's help page says the beta covers users aged 18 and over using English, excluding Illinois and Texas, and requires both the Meta AI app and the Muse app. Some Meta AI features, including calling, WhatsApp and live AI, are not supported with Muse during the beta.",
+     "why": "Putting a named personal agent on glasses moves the assistant from the phone screen to hands-free, camera-aware interaction.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "The Verge: You can talk to Muse on Meta's AI smart glasses now",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+      },
+      {
+       "label": "Meta: How to use Muse on your AI glasses (beta)",
+       "url": "https://www.meta.com/en-gb/help/ai-glasses/1391796469223757/"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-19-11",
+     "category": "Policy",
+     "company": "UK Government",
+     "headline": "UK plan sets out chip clusters and a publicly controlled sovereign AI capability",
+     "summary": "The UK government has published a ten-year plan that sets out a national industrial programme to establish chip manufacturing clusters in Northern Ireland, Scotland, Wales and the North East of England. The plan also covers a secure, publicly controlled sovereign AI capability, with the public taking a share of the returns, according to the government announcement. It commits to a ten-year procurement plan for frontier technologies, including energy, semiconductors, quantum and engineering technology.",
+     "why": "Chip clusters plus long-term government procurement shape where semiconductor and quantum suppliers site plants and hire in the UK.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "GOV.UK: Tech, defence and skilled jobs for Northern Ireland at the heart of the PM's 10-year plan",
+       "url": "https://www.gov.uk/government/news/rebuildingindustrial-strength-tech-defence-and-skilled-jobs-for-northern-ireland-at-the-heart-of-pms-10-year-plan"
+      }
+     ]
+    },
+    {
+     "id": "brief-2026-12-19-12",
+     "category": "Policy",
+     "company": "European Commission",
+     "headline": "EU leaders mark signature of the EU-India free trade agreement",
+     "summary": "European Commission President Ursula von der Leyen and European Council President Antonio Costa met Indian Prime Minister Narendra Modi in Brussels on 16 December and commended the signature of the EU-India Free Trade Agreement, the Commission said in a statement on 18 December. The Commission says the agreement liberalises trade for over 96% of EU exports to India and that the two sides are strengthening cooperation on research, AI and semiconductors. The statement also says India joins Horizon Europe, the EU research and innovation programme.",
+     "why": "The agreement's services, digital trade and research provisions affect market access for Indian and European technology firms.",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "European Commission: EU leaders mark signature of EU-India free trade agreement",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
+      }
+     ]
+    }
+   ]
   }
  ]
 }
