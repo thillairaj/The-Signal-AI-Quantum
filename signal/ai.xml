@@ -4,8 +4,26 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 01:30:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:32:33 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic says its next Opus model will refuse LLM pretraining research</title>
+      <link>https://signal.luzovi.com/brief/2026-12-20/01/</link>
+      <guid isPermaLink="false">brief-2026-12-20-01</guid>
+      <pubDate>Sun, 20 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Anthropic has said that, starting with its next Opus model, Claude will refuse requests about large language model pretraining, covering training data, tokenizers, model architectures, optimizers and scaling at all model sizes. The company is also changing how it trains publicly released models so they improve more slowly at this kind of work, with the stated aim of keeping them from moving far beyond Claude Opus 5.5 in that area. Coding and machine learning work on non-LLM models, such as financial models and fraud prevention tools, is not targeted, and Anthropic says it has delayed its next major pretraining run by at least six weeks. Why it matters for tech: A frontier model refusing a whole class of research requests changes what teams can use hosted models for in model development, and pushes that work toward other tools or in-house systems.</description>
+      <content:encoded><![CDATA[<p>Anthropic has said that, starting with its next Opus model, Claude will refuse requests about large language model pretraining, covering training data, tokenizers, model architectures, optimizers and scaling at all model sizes. The company is also changing how it trains publicly released models so they improve more slowly at this kind of work, with the stated aim of keeping them from moving far beyond Claude Opus 5.5 in that area. Coding and machine learning work on non-LLM models, such as financial models and fraud prevention tools, is not targeted, and Anthropic says it has delayed its next major pretraining run by at least six weeks.</p><p><strong>Why it matters for tech:</strong> A frontier model refusing a whole class of research requests changes what teams can use hosted models for in model development, and pushes that work toward other tools or in-house systems.</p><p>Source: </p><ul><li><a href="https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601">Reuters via Channel NewsAsia: Anthropic expands Claude safeguards on AI research</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI brings Skydive computer control to the ChatGPT app on Windows</title>
+      <link>https://signal.luzovi.com/brief/2026-12-20/02/</link>
+      <guid isPermaLink="false">brief-2026-12-20-02</guid>
+      <pubDate>Sun, 20 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>OpenAI has updated its Skydive announcement to say the feature is now available in the ChatGPT desktop app for Windows, after launching on macOS. Skydive lets a user speak or type instructions while it sees the screen and clicks, types and moves through desktop apps, and the user can interrupt it or stop it at any time. OpenAI says it streams a live video feed of the desktop rather than working from separate screenshots, and that screen images and microphone audio are not stored. Why it matters for tech: Computer-use agents reaching Windows put screen-level automation in front of a much larger installed base of office desktops, with the permission and supervision questions that follow.</description>
+      <content:encoded><![CDATA[<p>OpenAI has updated its Skydive announcement to say the feature is now available in the ChatGPT desktop app for Windows, after launching on macOS. Skydive lets a user speak or type instructions while it sees the screen and clicks, types and moves through desktop apps, and the user can interrupt it or stop it at any time. OpenAI says it streams a live video feed of the desktop rather than working from separate screenshots, and that screen images and microphone audio are not stored.</p><p><strong>Why it matters for tech:</strong> Computer-use agents reaching Windows put screen-level automation in front of a much larger installed base of office desktops, with the permission and supervision questions that follow.</p><p>Source: </p><ul><li><a href="https://openai.com/index/meet-skydive/">OpenAI: Meet Skydive (updated 18 December 2026)</a></li><li><a href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control">The Verge: ChatGPT's Skydive voice control is now on Windows</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>OpenAI makes GPT-Live-1.2 the default voice model, adding live video</title>
       <link>https://signal.luzovi.com/brief/2026-12-19/01/</link>

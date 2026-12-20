@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 01:30:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:32:33 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SageMaker AI inference recommendations now accept numeric targets</title>
+      <link>https://signal.luzovi.com/brief/2026-12-20/05/</link>
+      <guid isPermaLink="false">brief-2026-12-20-05</guid>
+      <pubDate>Sun, 20 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Amazon SageMaker AI Generative AI Inference Recommendations now lets teams set a numeric target for a recommendation job, such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker benchmarks the model on up to three instance types and marks each configuration MET or NOT_MET with its measured value and estimated cost, listing configurations that meet the target first in order of cost. The capability is available in seven AWS Regions, including Singapore and Tokyo, with no additional charge for the targets themselves. Why it matters for tech: Stating a service-level target as a number, rather than asking for lowest cost or latency in the abstract, ties instance selection directly to the budget and latency a production endpoint has to meet.</description>
+      <content:encoded><![CDATA[<p>Amazon SageMaker AI Generative AI Inference Recommendations now lets teams set a numeric target for a recommendation job, such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker benchmarks the model on up to three instance types and marks each configuration MET or NOT_MET with its measured value and estimated cost, listing configurations that meet the target first in order of cost. The capability is available in seven AWS Regions, including Singapore and Tokyo, with no additional charge for the targets themselves.</p><p><strong>Why it matters for tech:</strong> Stating a service-level target as a number, rather than asking for lowest cost or latency in the abstract, ties instance selection directly to the budget and latency a production endpoint has to meet.</p><p>Source: </p><ul><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/">AWS: SageMaker AI Inference Recommendations adds numeric performance targets</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>GitHub AI Scan adds alerts for weak and classical cryptography</title>
+      <link>https://signal.luzovi.com/brief/2026-12-20/06/</link>
+      <guid isPermaLink="false">brief-2026-12-20-06</guid>
+      <pubDate>Sun, 20 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>GitHub has put new AI Scan detections into public preview that flag selected uses of weak cryptography and of classical cryptography that may need review during a move to post-quantum cryptography. Each alert points to the relevant code or configuration, explains why it was flagged and recommends what to investigate or change, and GitHub says the alerts are a starting point rather than a complete cryptographic inventory or compliance assessment. The detections are enabled by default for repositories using AI Scan on GitHub.com and are not available on GitHub Enterprise Server. Why it matters for tech: Finding where classical cryptography actually secures a connection or a signature, rather than where an algorithm name merely appears, is the inventory work a post-quantum migration depends on.</description>
+      <content:encoded><![CDATA[<p>GitHub has put new AI Scan detections into public preview that flag selected uses of weak cryptography and of classical cryptography that may need review during a move to post-quantum cryptography. Each alert points to the relevant code or configuration, explains why it was flagged and recommends what to investigate or change, and GitHub says the alerts are a starting point rather than a complete cryptographic inventory or compliance assessment. The detections are enabled by default for repositories using AI Scan on GitHub.com and are not available on GitHub Enterprise Server.</p><p><strong>Why it matters for tech:</strong> Finding where classical cryptography actually secures a connection or a signature, rather than where an algorithm name merely appears, is the inventory work a post-quantum migration depends on.</p><p>Source: </p><ul><li><a href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/">GitHub Changelog: AI Scan adds alerts for weak and classical cryptography</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Azure Databricks private network gateway reaches general availability</title>
       <link>https://signal.luzovi.com/brief/2026-12-19/05/</link>

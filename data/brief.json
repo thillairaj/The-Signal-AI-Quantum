@@ -9003,6 +9003,215 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "category": "AI",
+     "company": "Anthropic",
+     "headline": "Anthropic says its next Opus model will refuse LLM pretraining research",
+     "id": "brief-2026-12-20-01",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "Reuters via Channel NewsAsia: Anthropic expands Claude safeguards on AI research",
+       "url": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601"
+      }
+     ],
+     "summary": "Anthropic has said that, starting with its next Opus model, Claude will refuse requests about large language model pretraining, covering training data, tokenizers, model architectures, optimizers and scaling at all model sizes. The company is also changing how it trains publicly released models so they improve more slowly at this kind of work, with the stated aim of keeping them from moving far beyond Claude Opus 5.5 in that area. Coding and machine learning work on non-LLM models, such as financial models and fraud prevention tools, is not targeted, and Anthropic says it has delayed its next major pretraining run by at least six weeks.",
+     "why": "A frontier model refusing a whole class of research requests changes what teams can use hosted models for in model development, and pushes that work toward other tools or in-house systems."
+    },
+    {
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI brings Skydive computer control to the ChatGPT app on Windows",
+     "id": "brief-2026-12-20-02",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "OpenAI: Meet Skydive (updated 18 December 2026)",
+       "url": "https://openai.com/index/meet-skydive/"
+      },
+      {
+       "label": "The Verge: ChatGPT's Skydive voice control is now on Windows",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      }
+     ],
+     "summary": "OpenAI has updated its Skydive announcement to say the feature is now available in the ChatGPT desktop app for Windows, after launching on macOS. Skydive lets a user speak or type instructions while it sees the screen and clicks, types and moves through desktop apps, and the user can interrupt it or stop it at any time. OpenAI says it streams a live video feed of the desktop rather than working from separate screenshots, and that screen images and microphone audio are not stored.",
+     "why": "Computer-use agents reaching Windows put screen-level automation in front of a much larger installed base of office desktops, with the permission and supervision questions that follow."
+    },
+    {
+     "category": "Quantum",
+     "company": "Microsoft",
+     "headline": "Microsoft brings its post-quantum cryptography target forward to end-2027",
+     "id": "brief-2026-12-20-03",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "Microsoft: Microsoft responds to AI advances with an accelerated post-quantum cryptography timeline",
+       "url": "https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/"
+      },
+      {
+       "label": "Quantum Computing Report: Microsoft accelerates post-quantum cryptography transition to end of 2027",
+       "url": "https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/"
+      }
+     ],
+     "summary": "Microsoft has moved its target for transitioning critical products and services to hybrid cryptography with post-quantum cryptography from 2029 to the end of 2027. The company links the change to recent findings from frontier AI labs that, in its account, show AI speeding up research into the mathematics behind current cryptography. Microsoft says organisations should inventory where they use cryptography, modernise the systems that depend on it and prepare for new standards.",
+     "why": "A two-year acceleration by a platform vendor compresses the migration planning window for every enterprise running on its identity, cloud and endpoint stack."
+    },
+    {
+     "category": "Quantum",
+     "company": "Quantinuum",
+     "headline": "Quantinuum Helios studies run 3D physics simulations on up to 96 qubits",
+     "id": "brief-2026-12-20-04",
+     "source_date": "2026-12-19",
+     "sources": [
+      {
+       "label": "Quantum Computing Report: Quantinuum's three Helios preprints",
+       "url": "https://quantumcomputingreport.com/quantinuums-three-helios-preprints-signal-shift-from-2d-benchmarking-to-3d-physics-and-adaptive-execution/"
+      },
+      {
+       "label": "arXiv: Quantum simulation of monopole dynamics in three-dimensional spin ice",
+       "url": "https://arxiv.org/abs/2612.27222"
+      }
+     ],
+     "summary": "Three December preprints using Quantinuum's 98-qubit trapped-ion Helios processor report simulations in three dimensions: a spin-ice model on 96 qubits and a 3+1D lattice gauge theory encoded in 96 link qubits. A third study, on adaptive circuits, reports that eight spare ancilla qubits halved runtime and per-step error on a structured 64-qubit workload, and that hybrid compression let the 98-qubit machine sample from a 500-qubit circuit with up to 100 T gates. The work relies on all-to-all connectivity and measurement during a circuit run.",
+     "why": "Connectivity and mid-circuit measurement are being used to stretch a fixed qubit count, which matters for how much useful simulation a machine of this size can carry before fault tolerance."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "Amazon Web Services",
+     "headline": "SageMaker AI inference recommendations now accept numeric targets",
+     "id": "brief-2026-12-20-05",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "AWS: SageMaker AI Inference Recommendations adds numeric performance targets",
+       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/"
+      }
+     ],
+     "summary": "Amazon SageMaker AI Generative AI Inference Recommendations now lets teams set a numeric target for a recommendation job, such as p90 end-to-end latency of 8,500 milliseconds or less, at least 20 requests per second, or at most $1.00 per million output tokens. SageMaker benchmarks the model on up to three instance types and marks each configuration MET or NOT_MET with its measured value and estimated cost, listing configurations that meet the target first in order of cost. The capability is available in seven AWS Regions, including Singapore and Tokyo, with no additional charge for the targets themselves.",
+     "why": "Stating a service-level target as a number, rather than asking for lowest cost or latency in the abstract, ties instance selection directly to the budget and latency a production endpoint has to meet."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "GitHub",
+     "headline": "GitHub AI Scan adds alerts for weak and classical cryptography",
+     "id": "brief-2026-12-20-06",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "GitHub Changelog: AI Scan adds alerts for weak and classical cryptography",
+       "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+      }
+     ],
+     "summary": "GitHub has put new AI Scan detections into public preview that flag selected uses of weak cryptography and of classical cryptography that may need review during a move to post-quantum cryptography. Each alert points to the relevant code or configuration, explains why it was flagged and recommends what to investigate or change, and GitHub says the alerts are a starting point rather than a complete cryptographic inventory or compliance assessment. The detections are enabled by default for repositories using AI Scan on GitHub.com and are not available on GitHub Enterprise Server.",
+     "why": "Finding where classical cryptography actually secures a connection or a signature, rather than where an algorithm name merely appears, is the inventory work a post-quantum migration depends on."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "GitHub",
+     "headline": "Fake fix replies on GitHub issues are pushing malware, including on Codex and Claude Code",
+     "id": "brief-2026-12-20-07",
+     "source_date": "2026-12-19",
+     "sources": [
+      {
+       "label": "BleepingComputer: Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+       "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+      }
+     ],
+     "summary": "Attackers are replying to GitHub bug reports with tailored fake fixes that tell users to paste a PowerShell command that fetches and runs a malware loader, BleepingComputer reports. A researcher counted 50 malicious comments from 36 accounts across 45 repositories, including OpenAI's Codex and Anthropic's Claude Code, with each reply reusing error strings and version numbers from the original report. In at least one case the developer who filed the report appears to have run the command, and the final payload has not yet been determined.",
+     "why": "Issue threads for popular developer tools are now a delivery channel that borrows the trust of the project itself, so pasted fix commands need the same scrutiny as any other untrusted code."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Linux",
+     "headline": "Critical Linux kernel TCP flaw can be triggered without Multipath TCP, lab test shows",
+     "id": "brief-2026-12-20-08",
+     "source_date": "2026-12-19",
+     "sources": [
+      {
+       "label": "The Hacker News: Google finds new way to trigger critical Linux kernel flaw without Multipath TCP",
+       "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+      }
+     ],
+     "summary": "Google Project Zero researcher Jann Horn has published a lab test that triggered the critical Linux kernel flaw CVE-2026-98432 over a single ordinary TCP connection, without Multipath TCP. The flaw is a use-after-free race in IPv4 TCP connection setup, present since kernel 4.4 and rated 9.8 out of 10, and a kernel fix has been available since October. Horn ran the test on a modified kernel with a widened timing window and does not claim the technique is practical for real attacks, and no attacks using the flaw have been reported.",
+     "why": "Hosts that were cleared because Multipath TCP was switched off need the same kernel check as any other unpatched machine accepting inbound IPv4 connections."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Konami",
+     "headline": "Konami says breach may have exposed up to 2.24 million store accounts",
+     "id": "brief-2026-12-20-09",
+     "source_date": "2026-12-19",
+     "sources": [
+      {
+       "label": "BleepingComputer: Konami breach impacts up to 2.24 million accounts dating back to 2003",
+       "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+      }
+     ],
+     "summary": "Konami has disclosed that attackers accessed systems behind its Japanese online store, Konami Style, and that up to 2.24 million customer registration records and up to 6 million shipping transaction records dating from 24 July 2003 to 16 December 2026 may have leaked. The registration data includes names, dates of birth, phone numbers, addresses, email addresses, purchase history and login IDs, but not passwords, and Konami says no credit card information was leaked. Some already-sold digital game codes may also have been obtained, and the company says it blocked the attackers, suspended the service and reported the incident to Japan's Personal Information Protection Commission.",
+     "why": "Long-retained customer records turn a single store intrusion into a two-decade identity dataset, which raises the value of retention limits alongside access controls."
+    },
+    {
+     "category": "Industry",
+     "company": "Meta",
+     "headline": "Louisiana regulators approve seven gas plants for Meta's Hyperion data centre",
+     "id": "brief-2026-12-20-10",
+     "source_date": "2026-12-18",
+     "sources": [
+      {
+       "label": "Entergy: Meta's data center in Richland Parish brings $4B in customer benefits",
+       "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills"
+      },
+      {
+       "label": "The Verge: Meta's massive AI data center is putting Congress' new permitting law to the test",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+      }
+     ],
+     "summary": "The Louisiana Public Service Commission has approved Entergy Louisiana's plan to build seven additional generation units, about 5,300 megawatts, plus three batteries, to serve Meta's Richland Parish data centre, Entergy said in a release dated the day of the vote. Entergy says the agreement includes Meta minimum bill obligations for 20 years and more than $4 billion in projected customer benefits, including lower bills averaging $100 a year once the project is taking full power. The Verge reports the 4-1 vote is being contested under a federal permitting law signed earlier in December that bars charging other customers the incremental cost of serving a data centre, a reading the commission majority did not accept and the Sierra Club disputes.",
+     "why": "Power procurement at this scale is now a regulatory question about who carries grid costs, and the terms set here are a reference point for other hyperscale builds."
+    },
+    {
+     "category": "Policy",
+     "company": "Federal Trade Commission",
+     "headline": "FTC and DOJ say reverse acquihires can require merger filings",
+     "id": "brief-2026-12-20-11",
+     "source_date": "2026-12-17",
+     "sources": [
+      {
+       "label": "FTC: Joint Policy Statement on the Reportability of Reverse Acquihire Transactions (PDF)",
+       "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/joint-ftc-doj-reverse-acquihire-statement.pdf"
+      },
+      {
+       "label": "The Verge: FTC and DOJ say that reverse acquihires need to go through antitrust review",
+       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      }
+     ],
+     "summary": "The Federal Trade Commission and the Department of Justice issued a joint policy statement on 17 December 2026 on reverse acquihire transactions, in which a firm licenses another firm's technology and hires its key employees without buying the company. The agencies state they ordinarily treat such a transaction as an acquisition of assets under the Hart-Scott-Rodino Act when it contains both a technology transfer and a transfer of key employees knowledgeable about that technology, and that parties must submit HSR filings when the statutory reporting thresholds are met. The statement does not address non-exclusive licences without a talent transfer, or talent transfers without a technology transfer.",
+     "why": "AI talent-and-licence deals structured to avoid a merger filing now carry a stated filing test, which affects how large technology firms structure startup team acquisitions."
+    },
+    {
+     "category": "Policy",
+     "company": "Taiwan Ministry of Economic Affairs",
+     "headline": "Taiwan says it is investigating firms named on a new US entity list",
+     "id": "brief-2026-12-20-12",
+     "source_date": "2026-12-19",
+     "sources": [
+      {
+       "label": "Reuters: Taiwan to investigate companies named in new US tech blacklist",
+       "url": "https://www.reuters.com/world/asia-pacific/taiwan-investigate-companies-named-new-us-tech-blacklist-2026-12-19/"
+      },
+      {
+       "label": "Federal Register: Additions and Revisions to the Entity List (2026-26009)",
+       "url": "https://www.federalregister.gov/d/2026-26009"
+      }
+     ],
+     "summary": "Taiwan's economy ministry said on Saturday that it is analysing export data for, and visiting, Taiwanese companies added to a US trade blacklist, in order to determine whether they violated Taiwan's trade regulations, Reuters reports. The US Commerce Department added 47 entities to its entity list, including three Chinese firms and, on the Taiwan side, 10 companies and two individuals, over national security and diversion concerns, according to the Federal Register notice. The ministry said some of the listed Taiwanese entities and individuals have already been indicted by Taiwan prosecutors in related cases, and that it is working with the US on unlawful conduct.",
+     "why": "Entity-list additions reach cloud and logistics firms in third countries, so suppliers and GPU cloud customers face licence checks that extend beyond the named firms' home markets."
+    }
+   ]
   }
  ]
 }

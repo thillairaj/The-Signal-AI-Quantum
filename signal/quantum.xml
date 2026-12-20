@@ -4,8 +4,26 @@
     <title>Signal Brief · Quantum</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 01:30:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:32:33 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/quantum.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft brings its post-quantum cryptography target forward to end-2027</title>
+      <link>https://signal.luzovi.com/brief/2026-12-20/03/</link>
+      <guid isPermaLink="false">brief-2026-12-20-03</guid>
+      <pubDate>Sun, 20 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Microsoft has moved its target for transitioning critical products and services to hybrid cryptography with post-quantum cryptography from 2029 to the end of 2027. The company links the change to recent findings from frontier AI labs that, in its account, show AI speeding up research into the mathematics behind current cryptography. Microsoft says organisations should inventory where they use cryptography, modernise the systems that depend on it and prepare for new standards. Why it matters for tech: A two-year acceleration by a platform vendor compresses the migration planning window for every enterprise running on its identity, cloud and endpoint stack.</description>
+      <content:encoded><![CDATA[<p>Microsoft has moved its target for transitioning critical products and services to hybrid cryptography with post-quantum cryptography from 2029 to the end of 2027. The company links the change to recent findings from frontier AI labs that, in its account, show AI speeding up research into the mathematics behind current cryptography. Microsoft says organisations should inventory where they use cryptography, modernise the systems that depend on it and prepare for new standards.</p><p><strong>Why it matters for tech:</strong> A two-year acceleration by a platform vendor compresses the migration planning window for every enterprise running on its identity, cloud and endpoint stack.</p><p>Source: </p><ul><li><a href="https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/">Microsoft: Microsoft responds to AI advances with an accelerated post-quantum cryptography timeline</a></li><li><a href="https://quantumcomputingreport.com/microsoft-accelerates-post-quantum-cryptography-transition-to-end-of-2027-citing-ai-driven-cryptographic-threats/">Quantum Computing Report: Microsoft accelerates post-quantum cryptography transition to end of 2027</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Quantinuum Helios studies run 3D physics simulations on up to 96 qubits</title>
+      <link>https://signal.luzovi.com/brief/2026-12-20/04/</link>
+      <guid isPermaLink="false">brief-2026-12-20-04</guid>
+      <pubDate>Sun, 20 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Three December preprints using Quantinuum's 98-qubit trapped-ion Helios processor report simulations in three dimensions: a spin-ice model on 96 qubits and a 3+1D lattice gauge theory encoded in 96 link qubits. A third study, on adaptive circuits, reports that eight spare ancilla qubits halved runtime and per-step error on a structured 64-qubit workload, and that hybrid compression let the 98-qubit machine sample from a 500-qubit circuit with up to 100 T gates. The work relies on all-to-all connectivity and measurement during a circuit run. Why it matters for tech: Connectivity and mid-circuit measurement are being used to stretch a fixed qubit count, which matters for how much useful simulation a machine of this size can carry before fault tolerance.</description>
+      <content:encoded><![CDATA[<p>Three December preprints using Quantinuum's 98-qubit trapped-ion Helios processor report simulations in three dimensions: a spin-ice model on 96 qubits and a 3+1D lattice gauge theory encoded in 96 link qubits. A third study, on adaptive circuits, reports that eight spare ancilla qubits halved runtime and per-step error on a structured 64-qubit workload, and that hybrid compression let the 98-qubit machine sample from a 500-qubit circuit with up to 100 T gates. The work relies on all-to-all connectivity and measurement during a circuit run.</p><p><strong>Why it matters for tech:</strong> Connectivity and mid-circuit measurement are being used to stretch a fixed qubit count, which matters for how much useful simulation a machine of this size can carry before fault tolerance.</p><p>Source: </p><ul><li><a href="https://quantumcomputingreport.com/quantinuums-three-helios-preprints-signal-shift-from-2d-benchmarking-to-3d-physics-and-adaptive-execution/">Quantum Computing Report: Quantinuum's three Helios preprints</a></li><li><a href="https://arxiv.org/abs/2612.27222">arXiv: Quantum simulation of monopole dynamics in three-dimensional spin ice</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Alice &amp; Bob cuts the logical qubits estimated for factoring RSA-2048</title>
       <link>https://signal.luzovi.com/brief/2026-12-19/03/</link>
