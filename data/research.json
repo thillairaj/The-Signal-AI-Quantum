@@ -1,6 +1,29 @@
 {
   "articles": [
     {
+      "id": "2026-12-21-agent-quantum-calibration-trust",
+      "title": "Why Can an AI Agent Calibrate a Quantum Chip but Not Be Trusted With a Contract?",
+      "subtitle": "Quantum control has a scoreboard. Enterprise agents mostly do not.",
+      "date": "2026-12-21",
+      "kind": "Deep Dive",
+      "card": "research/cards/edition-29.webp",
+      "body": "research/articles/2026-12-21-agent-quantum-calibration-trust.html",
+      "sources": [
+        {
+          "label": "Quantum Machines: Quanta, Agentic AI for Quantum Control (Dec 8, 2026)",
+          "url": "https://www.quantum-machines.co/press-release/quanta-agentic-ai-quantum-control/"
+        },
+        {
+          "label": "EY: Trust in Agentic AI survey (Dec 3, 2026)",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth"
+        },
+        {
+          "label": "Quantinuum: First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding (Dec 2, 2026)",
+          "url": "https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding"
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-disaggregated-inference",
       "title": "Why Are AI Answers Now Split Across Two Different Chips?",
       "subtitle": "Prefill reads, decode writes, and each wants different silicon.",
@@ -805,5 +828,5 @@
       "title": "Where Does Value Accrue in the AI Stack?"
     }
   ],
-  "generated_at": "2026-12-18T04:15:23Z"
+  "generated_at": "2026-12-21T04:16:39Z"
 }

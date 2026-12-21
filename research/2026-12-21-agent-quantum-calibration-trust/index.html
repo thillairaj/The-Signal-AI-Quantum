@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" class="sgp sgp-article">
+<head>
+<meta charset="UTF-8">
+<script src="../../assets/signal-theme.js?v=20261126t"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Can an AI Agent Calibrate a Quantum Chip but Not Be Trusted With a Contract? · The Signal</title>
+<meta name="description" content="Quantum control has a scoreboard. Enterprise agents mostly do not.">
+<link rel="canonical" href="https://signal.luzovi.com/research/2026-12-21-agent-quantum-calibration-trust/">
+<link rel="alternate" type="application/rss+xml" title="The Signal: Articles" href="https://signal.luzovi.com/articles.xml">
+<link rel="stylesheet" href="../../assets/signal-follow.css?v=20261126g">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal">
+<meta property="og:title" content="Why Can an AI Agent Calibrate a Quantum Chip but Not Be Trusted With a Contract?">
+<meta property="og:description" content="Quantum control has a scoreboard. Enterprise agents mostly do not.">
+<meta property="og:url" content="https://signal.luzovi.com/research/2026-12-21-agent-quantum-calibration-trust/">
+<meta property="og:image" content="https://signal.luzovi.com/research/cards/edition-29.png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.ap-weekly{max-width:1060px;margin:18px auto 0;padding:0 20px;font:600 13px var(--font-body)}
+.ap-weekly a{color:var(--muted);text-decoration:none}
+.ap-weekly a:hover{color:var(--ink)}
+.ap-wrap{max-width:1060px;margin:0 auto;padding:28px 20px 8px}
+.ap-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.ap-brand{font-family:var(--font-display);font-weight:800;font-size:26px;color:var(--ink);text-decoration:none}
+.ap-brand em{color:#B8860B;font-style:italic}
+.ap-back{font:600 13px var(--font-body);color:var(--muted);text-decoration:none}
+.ap-back:hover{color:var(--ink)}
+.ap-foot{max-width:1060px;margin:34px auto 0;padding:18px 20px 30px;border-top:1px solid var(--border);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ap-foot a{color:var(--muted)}
+</style>
+<link rel="stylesheet" href="../../assets/signal-shell.css?v=20261126k">
+<link rel="stylesheet" href="../../assets/signal-pages.css">
+<link rel="stylesheet" href="../../assets/signal-brand.css?v=20261125">
+<meta name="sg-stage" content="2">
+<link rel="stylesheet" href="../../assets/signal-themes.css?v=20261126t">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#3F7D20">
+
+<meta name="signal-build" content="2026-11-07.footer1">
+<link rel="stylesheet" href="../../assets/signal-footer.css?v=2026-11-07.footer1">
+</head>
+<body>
+<div class="ap-wrap">
+  <h1 class="research-title">Why Can an AI Agent Calibrate a <span class="sg-t sg-t-quantum">Quantum Chip but Not Be Trusted</span> With a Contract?</h1>
+  <p class="research-sub">Quantum control has a scoreboard. Enterprise agents mostly do not.</p>
+  <p class="research-date">21 Dec 2026 · By The Signal</p>
+  <div class="research-share" id="artShare"></div>
+  <div class="research-layout">
+    <div class="research-main">
+      <div class="research-body"><p>On December 8, Quantum Machines launched Quanta, an agentic AI system built into its quantum control platform. The company says Quanta can take a quantum processing unit it has never seen, in a raw and uncharacterised state, and bring it to calibrated gate operations with no human intervention. Five days earlier, EY published its first Trust in Agentic AI survey. It found that 41 percent of organisations let AI agents make or approve material business decisions, including initiating financial transactions and signing contracts, while only 6 percent report monitoring, detection and recovery across most or all of their agents. Put together, the two announcements ask an uncomfortable question. Why does an agent look trustworthy inside a quantum machine, and so much less trustworthy inside a company?</p>
+
+<h3>What the quantum agent is actually doing</h3>
+
+<p>Quanta is not a chatbot attached to a laboratory. It is an intelligence layer across Quantum Machines' controllers, orchestration platform and calibration software, with low-latency access to the hardware and the live state of the system. It reads each measurement, works out why a step failed, and decides what to run next. In early demonstrations at the company's lab at IQCC, it produced 99.9 percent median single-qubit fidelity and reached 98.7 percent two-qubit fidelity, which the company says beat static calibration workflows.</p>
+
+<p>Calibration is hard, but bounded. Qubits vary and drift, so no fixed script suffices. Yet every step produces a measurement that can be scored. A gate either reaches the required fidelity or it does not. A failed step can usually be diagnosed and retried. The agent's authority is narrow, its feedback is fast, and its success criterion is physical rather than a matter of opinion.</p>
+
+<p>Quantinuum's December 2 result shows the same pattern at a different layer of the stack. Its Helios computer, connected through NVIDIA NVQLink to Grace Hopper architecture, ran what the company believes is the first universal fault-tolerant logical computation guided by real-time GPU decoding. Bring's code encoded eight logical qubits into 30 physical qubits, and seven measurement-based decisions created 128 possible paths, each requiring the decoder to answer in time for Helios to choose its next operation. In a separate benchmarking experiment, decoding reduced the effective logical error rate from 10.79 percent to 0.719 percent per operation layer, roughly a 15-fold improvement. It works because the loop is closed: sense, decide, act, measure again, against a deadline and an error budget.</p>
+
+<h3>What the enterprise numbers say</h3>
+
+<p>The EY survey, conducted with Oxford Economics among 1,754 senior business and government leaders, describes almost the opposite architecture. Eighty-three percent of organisations use agents for lower-risk internal tasks and 60 percent for customer-facing work. Authority has moved faster than control: 41 percent allow material decisions, 21 percent allow agents to initiate financial transactions, and 19 percent allow them to sign and execute contracts. Yet 99 percent reported an agent issue or near miss requiring intervention or remediation in the past 12 months. Only 52 percent apply live monitoring to most or all agents, and 65 percent say they can immediately halt an agent or revoke its access.</p>
+
+<p>EY is careful about what its figures prove. The results are self-reported and unweighted, the survey did not measure the severity of each issue, and comparisons between groups show correlation, not causation. The 6 percent with a chain of control delegate more confidently and report more savings, though that shows correlation, not proof that controls caused the gains.</p>
+
+<h3>The difference is the scoreboard</h3>
+
+<p>The wrong conclusion is that quantum teams have solved agent trust and enterprise teams have not. Quantum Machines' fidelity figures are company-reported from early demonstrations, not independently reproduced results across the industry, and calibration remains far narrower than running a business process. The right conclusion is about task design. A quantum calibration agent operates where four conditions hold: the state of the system is measurable, the next action is constrained, failure is detectable quickly, and recovery usually means running another experiment. An enterprise agent approving a payment or a contract often has none of those protections. The relevant state sits across documents, inboxes and systems of record. The action may be irreversible. Failure may surface weeks later, in an audit, a complaint or a loss, long after the agent has reported success.</p>
+
+<p>That distinction changes what good agent architecture means. Model quality is not the control plane. The control plane is permissions tied to consequence, live observability of actions, a tested way to halt and revoke, and recovery rehearsed in advance. That mirrors, in organisational form, what quantum control does in hardware: bounded authority, continuous measurement, and correction while the system is still live.</p>
+
+<p>So the lesson from December is not to hand contracts to the system that calibrates qubits. It is to notice why that system can be left alone with a chip. It has a scoreboard, a deadline and a way back from failure. Most enterprise agents have a prompt, a tool list and a hope. Until they have the other three, autonomy will keep outrunning trust, and the 99 percent figure will keep looking less like bad luck and more like a design choice.</p>
+</div>
+      <p class="sgp-note">Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</p><h3 class="research-sources-h">Sources</h3><ul class="research-sources"><li><a href="https://www.quantum-machines.co/press-release/quanta-agentic-ai-quantum-control/" target="_blank" rel="noopener">Quantum Machines: Quanta, Agentic AI for Quantum Control (Dec 8, 2026)</a></li><li><a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth" target="_blank" rel="noopener">EY: Trust in Agentic AI survey (Dec 3, 2026)</a></li><li><a href="https://www.quantinuum.com/press-releases/quantinuum-demonstrates-first-fault-tolerant-quantum-computation-enabled-by-real-time-gpu-decoding" target="_blank" rel="noopener">Quantinuum: First Fault-Tolerant Quantum Computation Enabled by Real-Time GPU Decoding (Dec 2, 2026)</a></li></ul>
+    </div>
+    <aside class="research-rail">
+      <img src="../../research/cards/edition-29.webp" alt="Why Can an AI Agent Calibrate a Quantum Chip but Not Be Trusted With a Contract? cover" style="width:100%;border-radius:12px">
+    </aside>
+  </div>
+</div>
+
+<section class="sg-fsec" id="follow-feeds" aria-labelledby="fsArticle">
+  <div class="sg-fsec-hd"><span class="sg-fsec-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.8" fill="currentColor" stroke="none"/></svg></span><h2 id="fsArticle">Follow in a news reader</h2></div>
+  <p class="sg-fsec-how">Tap to copy, then paste it into your reader app. For example: Feedly or Inoreader (web, iPhone, Android), NetNewsWire (iPhone), Feeder (Android), or any news-reader app.</p>
+  <div class="sg-frow1">
+    <button type="button" class="sg-fchip" data-url="https://signal.luzovi.com/articles.xml" aria-label="Copy the All articles feed link"><span class="sg-fdot" style="--dot:var(--sg-ink)"></span><span class="sg-fname"><span class="l">All articles</span><span class="s">All articles</span></span><span class="sg-fcp"><svg class="cy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span></button>
+  </div>
+</section>
+<footer class="ap-foot">
+  <span>The Signal · Research Notes</span>
+  
+</footer>
+<script src="../../assets/signal-share.js?v=20261216a"></script>
+<script>
+(function () {
+  var A = { id: "2026-12-21-agent-quantum-calibration-trust", title: "Why Can an AI Agent Calibrate a Quantum Chip but Not Be Trusted With a Contract?", subtitle: "Quantum control has a scoreboard. Enterprise agents mostly do not." };
+  var url = SignalShare.BASE + "/research/" + A.id + "/";
+  var caption = SignalShare.articleCaption(A.title, A.subtitle, url);
+  window.__articleCaption = caption;
+  window.__articleUrl = url;
+  var spec = { title: A.title, line: A.subtitle, link: url, caption: caption,
+    tags: "#TheSignal " + SignalShare.topicHashtag(A.title + " " + A.subtitle),
+    image: SignalShare.cardImage({ type: "Article \u00b7 Research Notes", tech: "ai", heading: A.title, body: A.subtitle, source: "Research Notes" }, A.id + ".png") };
+  window.__articleSpec = spec;
+  document.getElementById("artShare").appendChild(SignalShare.shareButton(spec));
+})();
+</script>
+<script src="../../assets/signal-listen.js?v=20261201b"></script>
+<script src="../../assets/signal-follow.js?v=20261126g"></script>
+<script src="../../assets/signal-shell.js?v=20261126k" defer></script>
+<footer class="signal-footer">
+  <div class="sf-follow"><span class="sf-label">Follow along</span><span class="sf-links"><a class="sf-link" href="https://www.linkedin.com/company/luzovi/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Luzovi</a><a class="sf-link" href="https://www.linkedin.com/in/thillairaj" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Thillai Raj</a><a class="sf-link" href="https://www.linkedin.com/showcase/qu-bits/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>QuBits · Quantum &amp; AI</a><a class="sf-link" href="https://www.linkedin.com/showcase/agentic-ai-architect/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Agentic AI Architect</a></span></div>
+  <p class="sf-copy">© 2026 The Signal</p>
+  <p class="sf-tag">Learn it. Then share it.</p>
+</footer>
+<script src="../../assets/version-check.js?v=2026-11-07.footer1"></script>
+</body>
+</html>
