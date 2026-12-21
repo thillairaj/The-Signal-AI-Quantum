@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 01:32:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:30:46 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google open-sources SpannerCG, a code graph tool for coding agents</title>
+      <link>https://signal.luzovi.com/brief/2026-12-21/05/</link>
+      <guid isPermaLink="false">brief-2026-12-21-05</guid>
+      <pubDate>Mon, 21 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Google Cloud has released SpannerCG, an open-source code-graph indexer and Model Context Protocol tool that stores repository structure, symbol definitions, call paths and cross-repository dependencies in Cloud Spanner. Google said internal A/B tests against standard agent file search showed up to 50 percent fewer tokens and up to 65 percent fewer tool calls. The code is published under the MIT licence, with plugins for Claude Code, Google Antigravity and OpenAI Codex, and Google said source files stay in the customer environment while graph metadata sits in a customer-managed Spanner instance. Why it matters for tech: Token cost in coding agents is driven heavily by repeated code search, so a shared, queryable code graph changes the economics of large-repository agent work.</description>
+      <content:encoded><![CDATA[<p>Google Cloud has released SpannerCG, an open-source code-graph indexer and Model Context Protocol tool that stores repository structure, symbol definitions, call paths and cross-repository dependencies in Cloud Spanner. Google said internal A/B tests against standard agent file search showed up to 50 percent fewer tokens and up to 65 percent fewer tool calls. The code is published under the MIT licence, with plugins for Claude Code, Google Antigravity and OpenAI Codex, and Google said source files stay in the customer environment while graph metadata sits in a customer-managed Spanner instance.</p><p><strong>Why it matters for tech:</strong> Token cost in coding agents is driven heavily by repeated code search, so a shared, queryable code graph changes the economics of large-repository agent work.</p><p>Source: </p><ul><li><a href="https://github.com/cloudspannerecosystem/spannercg">Google Cloud: SpannerCG repository on GitHub</a></li><li><a href="https://www.aidose.in/news/google-open-sources-spannercg-coding-agent-token-use">AI Dose: Google open-sources SpannerCG to cut coding agent token use</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Bun 1.5 opens the ahead-of-time compiler behind Claude Code's memory cut</title>
+      <link>https://signal.luzovi.com/brief/2026-12-21/06/</link>
+      <guid isPermaLink="false">brief-2026-12-21-06</guid>
+      <pubDate>Mon, 21 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Bun 1.5 adds bun compile, an ahead-of-time compiler that turns JavaScript and TypeScript, including npm packages, into a native executable. The Bun team said compiling Claude Code ahead of time cut its memory and CPU use by 40 percent each, improved startup by 20 percent and shrank the binary by 22 percent. The release also makes production mode the default for Bun.serve() and bun build, which the team lists as a breaking change. Why it matters for tech: A compiler already running inside a widely used coding agent gives JavaScript teams production numbers to judge, rather than synthetic benchmarks alone.</description>
+      <content:encoded><![CDATA[<p>Bun 1.5 adds bun compile, an ahead-of-time compiler that turns JavaScript and TypeScript, including npm packages, into a native executable. The Bun team said compiling Claude Code ahead of time cut its memory and CPU use by 40 percent each, improved startup by 20 percent and shrank the binary by 22 percent. The release also makes production mode the default for Bun.serve() and bun build, which the team lists as a breaking change.</p><p><strong>Why it matters for tech:</strong> A compiler already running inside a widely used coding agent gives JavaScript teams production numbers to judge, rather than synthetic benchmarks alone.</p><p>Source: </p><ul><li><a href="https://bun.sh/blog/bun-v1.5">Bun Blog: Bun 1.5</a></li><li><a href="https://thenewstack.io/bun-javascript-aot-compiler/">The New Stack: Bun 1.5, the compiler behind Claude Code's 40% memory cut</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>SageMaker AI inference recommendations now accept numeric targets</title>
       <link>https://signal.luzovi.com/brief/2026-12-20/05/</link>

@@ -4,8 +4,26 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 01:32:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:30:46 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Exalate restores Zendesk sync after a cloud breach that cut four platforms</title>
+      <link>https://signal.luzovi.com/brief/2026-12-21/07/</link>
+      <guid isPermaLink="false">brief-2026-12-21-07</guid>
+      <pubDate>Mon, 21 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Exalate said an unauthorised party reached part of its cloud hosting environment on 16 December, with database access running into the early hours of 17 December, and that a full backup of each node was created during the intrusion. Atlassian, Salesforce, ServiceNow and Zendesk disabled the Exalate apps and revoked access tokens as a precaution, pausing synchronisation between those systems. In a 20 December update, Exalate said the Zendesk integration was restored while Jira Cloud and Salesforce integrations remained unavailable. Why it matters for tech: Integration connectors hold credentials into several business systems at once, so a breach at the connector forces token revocation and outage decisions across every connected platform.</description>
+      <content:encoded><![CDATA[<p>Exalate said an unauthorised party reached part of its cloud hosting environment on 16 December, with database access running into the early hours of 17 December, and that a full backup of each node was created during the intrusion. Atlassian, Salesforce, ServiceNow and Zendesk disabled the Exalate apps and revoked access tokens as a precaution, pausing synchronisation between those systems. In a 20 December update, Exalate said the Zendesk integration was restored while Jira Cloud and Salesforce integrations remained unavailable.</p><p><strong>Why it matters for tech:</strong> Integration connectors hold credentials into several business systems at once, so a breach at the connector forces token revocation and outage decisions across every connected platform.</p><p>Source: </p><ul><li><a href="https://status.exalate.com/incidents/l5vdzxzzg0pr">Exalate Status: Security incident affecting Exalate Cloud</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Russian national sentenced to 100 months over oil and gas control-system attacks</title>
+      <link>https://signal.luzovi.com/brief/2026-12-21/08/</link>
+      <guid isPermaLink="false">brief-2026-12-21-08</guid>
+      <pubDate>Mon, 21 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>A U.S. federal court sentenced Artem Vladimirovich Revenskii to 100 months in prison for conspiring with Sector16, a group the Department of Justice described as Russian government-sponsored, to attack oil and gas infrastructure systems in the United States, Ukraine and elsewhere in Europe. The department said the activity between February and October 2025 targeted industrial control and SCADA systems, and that Revenskii also took part in a hotel reservation fraud scheme using stolen payment and identity data. He pleaded guilty in May to wire fraud conspiracy, conspiracy to damage a protected computer and aggravated identity theft. Why it matters for tech: The case documents access to energy-sector control systems being traded and funded as a service, which is the threat model operators of industrial networks have to plan against.</description>
+      <content:encoded><![CDATA[<p>A U.S. federal court sentenced Artem Vladimirovich Revenskii to 100 months in prison for conspiring with Sector16, a group the Department of Justice described as Russian government-sponsored, to attack oil and gas infrastructure systems in the United States, Ukraine and elsewhere in Europe. The department said the activity between February and October 2025 targeted industrial control and SCADA systems, and that Revenskii also took part in a hotel reservation fraud scheme using stolen payment and identity data. He pleaded guilty in May to wire fraud conspiracy, conspiracy to damage a protected computer and aggravated identity theft.</p><p><strong>Why it matters for tech:</strong> The case documents access to energy-sector control systems being traded and funded as a service, which is the threat model operators of industrial networks have to plan against.</p><p>Source: </p><ul><li><a href="https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas">U.S. Department of Justice: Russian national sentenced for cyberattacks on oil and gas infrastructure</a></li><li><a href="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/">BleepingComputer: Hacker sentenced for Russian-backed attacks on U.S. energy sector</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Fake fix replies on GitHub issues are pushing malware, including on Codex and Claude Code</title>
       <link>https://signal.luzovi.com/brief/2026-12-20/07/</link>
