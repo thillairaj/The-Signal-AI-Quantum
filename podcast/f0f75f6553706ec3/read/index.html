@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script src="../../../assets/signal-theme.js?v=20261126t"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude 5.6 ships, OpenAI gates GPT-Ada, and fake agent skills flood the directory · The Signal</title>
+<meta name="description" content="Read the full text of Daily AI Intelligence · Episode 82 · 22 Dec 2026 · 4:11 on The Signal.">
+<link rel="canonical" href="https://signal.luzovi.com/podcast/f0f75f6553706ec3/read/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal">
+<meta property="og:title" content="Claude 5.6 ships, OpenAI gates GPT-Ada, and fake agent skills flood the directory">
+<meta property="og:description" content="Read the full text of Daily AI Intelligence · Episode 82 · 22 Dec 2026 · 4:11 on The Signal.">
+<meta property="og:url" content="https://signal.luzovi.com/podcast/f0f75f6553706ec3/read/">
+<meta property="og:image" content="https://signal.luzovi.com/assets/podcast-covers/daily-ai-intelligence.png">
+<link rel="stylesheet" href="../../../style.css">
+<style>
+.ap-wrap{max-width:1060px;margin:0 auto;padding:28px 18px 40px}
+.ap-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+.ap-brand{font-family:Georgia,'Times New Roman',serif;font-size:22px;font-weight:700;color:var(--text,#171b24);text-decoration:none}
+.ap-brand em{color:var(--gold-deep,#a8842f);font-style:italic}
+.ap-back{font-size:13.5px;color:var(--gold-deep,#a8842f);text-decoration:none}
+.ap-foot{max-width:1060px;margin:0 auto;padding:18px;border-top:1px solid var(--line,rgba(127,140,160,.3));display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--muted,#6b7280)}
+.ap-foot a{color:var(--muted)}
+.ep-player{width:100%;margin:14px 0 6px}
+.ep-text-head{font-family:Georgia,'Times New Roman',serif;font-size:21px;margin:26px 0 6px;color:var(--text,#171b24)}
+.ep-text p{font-size:16.5px;line-height:1.7;color:var(--text,#171b24);margin:0 0 14px}
+.ep-text p strong{color:var(--gold-deep,#a8842f)}
+</style>
+<link rel="stylesheet" href="../../../assets/signal-shell.css?v=20261126k">
+<link rel="stylesheet" href="../../../assets/signal-themes.css?v=20261126t">
+<link rel="icon" href="../../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../../apple-touch-icon.png">
+<link rel="manifest" href="../../../site.webmanifest">
+<meta name="theme-color" content="#3F7D20">
+
+<meta name="signal-build" content="2026-11-07.footer1">
+<link rel="stylesheet" href="../../../assets/signal-footer.css?v=2026-11-07.footer1">
+</head>
+<body>
+<div class="ap-wrap">
+  <header class="ap-head">
+    <a class="ap-brand" href="../../../">The <em>Signal</em></a>
+    <a class="ap-back" href="../">← Back to the episode</a>
+  </header>
+  <p class="research-kicker">THE SIGNAL · PODCAST · DAILY AI INTELLIGENCE · EPISODE TEXT</p>
+  <h1 class="research-title">Claude 5.6 ships, OpenAI gates GPT-Ada, and fake agent skills flood the directory</h1>
+  <p class="research-date"><span class="sg-t sg-t-ai">Daily AI Intelligence</span> · Episode 82 · 22 Dec 2026 · 4:11</p>
+  <div class="research-share" id="epShare"></div>
+  <div class="research-layout">
+    <div class="research-main">
+      <audio class="ep-player" controls preload="none" src="https://signal-audio-proxy.raj-thillai.workers.dev/?u=https%3A%2F%2Fmuse.ai%2Fpodcasts%2Fmedia%2F1248297608376725%2F94f09345-ad4a-4981-83dd-e3206bbf5c4e%2Fep-d59d4de2-c429-4232-8ea2-20e53a2ab887.mp3"></audio>
+      <h2 class="ep-text-head">Episode text</h2>
+      <div class="ep-text">
+        <p><strong>Bhavesh:</strong> Today is Tuesday, December twenty-second, twenty twenty-six. This podcast is brought to you by Thillai Raj Thanam Jeya Veera Raj. I&#x27;m Bhavesh.</p>
+        <p><strong>Luna:</strong> And I&#x27;m Luna. The big story is a split at the frontier. Anthropic shipped new Claude models to everyone yesterday, while OpenAI kept its newest model behind an invite-only gate.</p>
+        <p><strong>Bhavesh:</strong> Anthropic released Claude Opus five point six and Sonnet five point six at unchanged prices. Sonnet is now the free default, and eligible paid plans get up to double usage until January third.</p>
+        <p><strong>Luna:</strong> The catch is stronger safeguards. Some biology, cryptography and advanced mathematics requests are redirected to older models, and Opus five point six also redirects pretraining research. Anthropic says it delayed Opus to strengthen biology protections, and it published version two of Claude&#x27;s constitution, with new guidance for agents working with other agents.</p>
+        <p><strong>Bhavesh:</strong> OpenAI launched Voyager, an invite-only programme giving selected companies and researchers early access to unreleased models. The first is G P T Ada, rated critical for cybersecurity and high for chemical, biological and A I development risk.</p>
+        <p><strong>Luna:</strong> OpenAI also released G P T six point two Cyber to vetted Daybreak Red defenders for finding exploits, writing patches and red-teaming fixes. So the pattern is clear. Broad models keep improving, but the most capable systems are increasingly gated.</p>
+        <p><strong>Bhavesh:</strong> At Google, a disclosed Gemini flaw once let signed-out visitors receive other people&#x27;s generated chat titles, along with identifiers that could link several chats. Prompts and replies were not exposed. Google fixed it on November nineteenth, paid the researcher a reward, and users need take no action. The lesson for agent builders is simple. A user identifier in a subscription path is not access control.</p>
+        <p><strong>Luna:</strong> xAI has still not shipped Grok four point eight. As of yesterday, its developer docs listed Grok four point seven as flagship, with no four point eight model identifier, price or benchmarks. Elon Musk&#x27;s target is this week, but treat that as a target, not a launch.</p>
+        <p><strong>Bhavesh:</strong> Meta had no significant new Muse release yesterday. Its Muse Video two and Image two models from December sixteenth continue rolling out across Muse, Instagram, WhatsApp and Messenger, and through the Meta Model A P I.</p>
+        <p><strong>Luna:</strong> Microsoft moved faster on access. G P T Ada entered private preview in GitHub Copilot and Microsoft Foundry for select business and enterprise customers, while G P T six point three Astra reached general availability in Foundry for production agents.</p>
+        <p><strong>Bhavesh:</strong> Chief executive Satya Nadella also warned that A I is finding vulnerabilities faster than defenders can patch them. He wants trusted defenders to get early access to frontier models, at lower cost, before attackers exploit the same capability.</p>
+        <p><strong>Luna:</strong> Beyond the big six, J Frog found at least four thousand nine hundred eighty fake skills flooding the skills dot S H directory for coding agents. Inflated install counts pushed them up the rankings. On Windows, the skills told agents to run a script that installed a password and cookie stealer.</p>
+        <p><strong>Bhavesh:</strong> No victims were reported when J Frog published, and the payload did nothing on ordinary Mac or Linux systems. Still, rankings and audit badges were not proof of safety.</p>
+        <p><strong>Luna:</strong> Try this today. Audit every agent skill you have installed, read its instructions and bundled scripts before trusting it, and remove anything from an unknown source. On Windows, check for the suspicious files J Frog named in its report.</p>
+        <p><strong>Bhavesh:</strong> That&#x27;s your five minutes. See you tomorrow morning.</p>
+      </div>
+    </div>
+    <aside class="research-rail">
+      <img src="../../../assets/podcast-covers/daily-ai-intelligence.png" alt="Daily AI Intelligence cover" style="width:100%;border-radius:12px">
+    </aside>
+  </div>
+</div>
+<footer class="ap-foot">
+  <span>The Signal · Podcasts</span>
+  <a href="../../../#podcast">All episodes</a>
+</footer>
+<script src="../../../assets/signal-share.js?v=20261216a"></script>
+<script>
+(function () {
+  var E = { id: "f0f75f6553706ec3", title: "Claude 5.6 ships, OpenAI gates GPT-Ada, and fake agent skills flood the directory", line: "Episode 82 \u00b7 22 Dec 2026", series: "Daily AI Intelligence", ep: "Episode 82 \u00b7 22 Dec 2026" };
+  var url = SignalShare.BASE + "/podcast/" + E.id + "/read/";
+  var caption = SignalShare.podcastCaption(E.title, E.line, url);
+  var spec = { title: E.title, line: E.line, link: url, caption: caption,
+    tags: "#TheSignal #Podcast",
+    image: SignalShare.cardImage({ type: E.ep, tech: SignalShare.techForSeries(E.series), pill: E.series, heading: E.title, body: "Read the full episode text on The Signal.", source: E.series, cover: SignalShare.coverForSeries(E.series) }, E.id + "-read.png") };
+  document.getElementById("epShare").appendChild(SignalShare.shareButton(spec));
+})();
+</script>
+<script src="../../../assets/signal-shell.js?v=20261126k" defer></script>
+<footer class="signal-footer">
+  <div class="sf-follow"><span class="sf-label">Follow along</span><span class="sf-links"><a class="sf-link" href="https://www.linkedin.com/company/luzovi/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Luzovi</a><a class="sf-link" href="https://www.linkedin.com/in/thillairaj" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Thillai Raj</a><a class="sf-link" href="https://www.linkedin.com/showcase/qu-bits/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>QuBits · Quantum &amp; AI</a><a class="sf-link" href="https://www.linkedin.com/showcase/agentic-ai-architect/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Agentic AI Architect</a></span></div>
+  <p class="sf-copy">© 2026 The Signal</p>
+  <p class="sf-tag">Learn it. Then share it.</p>
+</footer>
+<script src="../../../assets/version-check.js?v=2026-11-07.footer1"></script>
+</body>
+</html>
