@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-22T08:02:50+05:30",
-  "next_update": "2026-12-22T10:00:00+05:30",
+  "updated": "2026-12-22T12:03:48+05:30",
+  "next_update": "2026-12-22T14:00:00+05:30",
   "delay_hours": 2,
   "items": [
+    {
+      "id": "live-2026-12-22-04",
+      "published": "2026-12-22T10:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "India Meteorological Department",
+      "headline": "India weather agency confirms cyber attack disrupted its websites for over a week",
+      "what": "The India Meteorological Department has confirmed that its websites had been malfunctioning for over a week because of a cyber attack. Director General M. Mohapatra told The Hindu on Tuesday that data was not compromised, while public access to weather information continues to be affected. The department has not yet given further detail on the attack or a restoration time.",
+      "why": "The national weather agency is a primary public source for forecasts and warnings in India, so a disruption lasting more than a week affects how people reach that information even though the department says its data was not compromised.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-22-03",
+      "published": "2026-12-22T08:00:00+05:30",
+      "category": "AI",
+      "company": "Moonshot AI",
+      "headline": "Moonshot AI launches Kimi K3.2 Flash, a faster low cost model with 1 million token context",
+      "what": "Moonshot AI has released Kimi K3.2 Flash, its first model in the Flash tier, in Kimi Work, Kimi Code, Kimi.ai and the Kimi app, with rollout to all users expected within 12 hours. The model accepts text, image and video input with a 1 million token context window and is aimed at document processing, research and video editing. Moonshot lists planned API prices of $0.30 per million input tokens and $1.20 per million output tokens, with API access and open weights due in the coming weeks. The company says the model is adapted for Huawei Ascend 950DT and T-Head Zhenwu M890 chips.",
+      "why": "A frontier lab pricing a long context multimodal model at this level lowers the cost of high volume agent and document work, and tuning it for Chinese made chips shows model releases adapting to tighter access to US chips.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Moonshot AI",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        },
+        {
+          "label": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/info-tech/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability/article71843776.ece"
+        }
+      ]
+    },
     {
       "id": "live-2026-12-22-01",
       "published": "2026-12-22T02:00:00+05:30",
