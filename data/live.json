@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-22T12:03:48+05:30",
-  "next_update": "2026-12-22T14:00:00+05:30",
+  "updated": "2026-12-22T20:01:35+05:30",
+  "next_update": "2026-12-22T22:00:00+05:30",
   "delay_hours": 2,
   "items": [
+    {
+      "id": "live-2026-12-22-05",
+      "published": "2026-12-22T16:00:00+05:30",
+      "category": "Cloud & DevOps",
+      "company": "Microsoft",
+      "headline": "Microsoft confirms major Xbox sign-in outage across consoles, PC and cloud gaming",
+      "what": "Microsoft has confirmed a major Xbox sign-in outage that began at 4:00 PM IST on Tuesday, 22 December. Its Xbox status page lists the incident under account and profile services and says players may be unable to sign-in, may be disconnected while signed in, and may lose access to most games, apps and social features that require sign-in. The outage covers Xbox consoles, Xbox on Windows, Android and Apple devices, web services and cloud gaming. Microsoft said in updates through early evening IST that it was working on the issue, without giving a cause or a restoration time.",
+      "why": "Sign in is the gate to most of the Xbox service, so a fault there locks players out across every platform even while other Xbox service categories are listed as running. It is a wide outage at a major consumer service in the days before Christmas.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Xbox Status",
+          "url": "https://support.xbox.com/en-CA/xbox-live-status"
+        },
+        {
+          "label": "NDTV",
+          "url": "https://www.ndtv.com/world-news/microsoft-confirms-xbox-sign-in-outage-hitting-consoles-pc-and-cloud-gaming-12499650"
+        },
+        {
+          "label": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Xbox-Live-and-Xbox-Cloud-Gaming-hit-by-widespread-outage.1486281.0.html"
+        }
+      ]
+    },
     {
       "id": "live-2026-12-22-04",
       "published": "2026-12-22T10:00:00+05:30",
@@ -72,62 +96,6 @@
         {
           "label": "Apple",
           "url": "https://support.apple.com/en-my/150281"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-21-01",
-      "published": "2026-12-21T18:00:00+05:30",
-      "category": "AI",
-      "company": "OpenAI",
-      "headline": "OpenAI opens its internal Voyager models to a small group of outside organisations",
-      "what": "OpenAI has launched Voyager, a programme giving selected companies and researchers access to advanced models it uses internally, starting with GPT-Ada. The company says GPT-Ada is used for work such as chip design, software engineering, robotics and forecasting, and that it has passed its full safety, security and alignment testing, including checks by independent evaluators.",
-      "why": "Access to frontier models is moving toward selective, paid arrangements rather than broad public launches, which changes who can build on the strongest systems and on what terms.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/voyager"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-21-02",
-      "published": "2026-12-21T18:00:00+05:30",
-      "category": "Quantum",
-      "company": "Pasqal and FPT Corporation",
-      "headline": "Pasqal and FPT agree to deploy a 140-qubit quantum computer in Vietnam",
-      "what": "Pasqal and FPT Corporation have signed a seven-year agreement to install a 140-qubit neutral-atom Orion Gamma system at the FPT AI Factory in Vietnam, with operation expected in 2027. The system is planned to work alongside FPT GPU infrastructure and support quantum computing services for customers across Asia.",
-      "why": "It would be Vietnam's first quantum computer above 100 qubits and Pasqal's first commercial quantum computer sale and deployment in Asia, a concrete step in commercial neutral-atom systems spreading beyond their home markets.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "The Quantum Insider",
-          "url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-21-03",
-      "published": "2026-12-21T18:00:00+05:30",
-      "category": "Industry",
-      "company": "Trane Technologies",
-      "headline": "Trane Technologies agrees to buy Baltimore Aircoil for $6.75 billion",
-      "what": "Trane Technologies has agreed to acquire Baltimore Aircoil Company from Amsted Industries for $6.75 billion, or $6.23 billion after tax benefits. The deal adds heat rejection technology used in commercial, industrial and data centre cooling, and is expected to close late in the second quarter of 2027, subject to regulatory approvals.",
-      "why": "Cooling has become a central constraint for data centre growth, and large acquisitions in thermal management show how much of the AI infrastructure buildout now sits outside the chip and server makers.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Trane Technologies",
-          "url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/trane-technologies-buy-baltimore-aircoil-675-billion-2026-12-21/"
         }
       ]
     }
