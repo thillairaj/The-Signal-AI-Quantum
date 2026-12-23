@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-24T00:00:20+05:30",
-  "next_update": "2026-12-24T02:00:00+05:30",
+  "updated": "2026-12-24T04:01:15+05:30",
+  "next_update": "2026-12-24T06:00:00+05:30",
   "delay_hours": 2,
-  "items": []
+  "items": [
+    {
+      "id": "live-2026-12-23-02",
+      "published": "2026-12-23T18:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Palo Alto Networks",
+      "headline": "Palo Alto Networks to acquire Terra Security for AI led penetration testing",
+      "what": "Palo Alto Networks said on Wednesday, 23 December, that it intends to acquire Terra Security, whose AI agents run continuous penetration testing and red teaming across web, API, AI, cloud, identity and network surfaces. The companies did not disclose financial terms. Calcalist reported a value of about 550 million dollars, which neither company has confirmed. The deal is expected to close in Palo Alto Networks fiscal third quarter of 2027, subject to customary closing conditions, and Terra is to be integrated into its Cortex platform after closing.",
+      "why": "The deal puts continuous AI led attack simulation inside one of the largest cybersecurity platforms, as defenders respond to attackers using AI agents to find and chain exploitable flaws faster than periodic testing can catch them.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Palo Alto Networks via PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+        }
+      ]
+    }
+  ]
 }
