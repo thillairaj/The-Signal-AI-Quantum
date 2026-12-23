@@ -4,7 +4,7 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 01:30:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:19:14 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Vercel removes 9,100 malicious AI agent skills from skills.sh</title>
@@ -32,6 +32,24 @@
       <category>Cybersecurity</category>
       <description>Ivanti suspended all IT Service Management cloud environments on 21 December after malicious activity that began in its Washington data centre region spread to additional environments around 20 December. The company said it was aware of a handful of customers whose data may have been impacted, had contacted them, and had no restoration time it could stand behind. Microsoft separately linked related abuse of Ivanti service principals and application credentials in Microsoft Entra ID tenants to a campaign it tracks as Storm-3429, involving mailbox searches and persistence. Why it matters for tech: IT service platforms hold privileged integrations into identity and mail systems, so containing one SaaS tenant can require shutting the service and rotating connected credentials.</description>
       <content:encoded><![CDATA[<p>Ivanti suspended all IT Service Management cloud environments on 21 December after malicious activity that began in its Washington data centre region spread to additional environments around 20 December. The company said it was aware of a handful of customers whose data may have been impacted, had contacted them, and had no restoration time it could stand behind. Microsoft separately linked related abuse of Ivanti service principals and application credentials in Microsoft Entra ID tenants to a campaign it tracks as Storm-3429, involving mailbox searches and persistence.</p><p><strong>Why it matters for tech:</strong> IT service platforms hold privileged integrations into identity and mail systems, so containing one SaaS tenant can require shutting the service and rotating connected credentials.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/">BleepingComputer: Ivanti shuts down ITSM cloud services after AI-driven cyberattack</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI releases GPT-6.2 Cyber to select Daybreak Red customers</title>
+      <link>https://signal.luzovi.com/brief/2026-12-22/06/</link>
+      <guid isPermaLink="false">brief-2026-12-22-06</guid>
+      <pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>OpenAI introduced GPT-6.2 Cyber on 21 December for finding exploits, patching associated bugs and testing whether its own patches hold. Access is limited to select Daybreak Red customers, including through Amazon Bedrock. OpenAI reported 82.7 percent arbitrary code execution on ExploitBench Plus, compared with 63.5 percent for Gemini Titanium in its published table. Why it matters for tech: Vetted access to stronger exploit-finding models changes patch prioritisation for defenders who can use them, and raises the bar for binary analysis.</description>
+      <content:encoded><![CDATA[<p>OpenAI introduced GPT-6.2 Cyber on 21 December for finding exploits, patching associated bugs and testing whether its own patches hold. Access is limited to select Daybreak Red customers, including through Amazon Bedrock. OpenAI reported 82.7 percent arbitrary code execution on ExploitBench Plus, compared with 63.5 percent for Gemini Titanium in its published table.</p><p><strong>Why it matters for tech:</strong> Vetted access to stronger exploit-finding models changes patch prioritisation for defenders who can use them, and raises the bar for binary analysis.</p><p>Source: </p><ul><li><a href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI: Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak</a></li><li><a href="https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/">SiliconANGLE: OpenAI launches GPT-6.2 Cyber</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eight exploited Mitel MiCollab flaws reached their federal remediation date</title>
+      <link>https://signal.luzovi.com/brief/2026-12-22/07/</link>
+      <guid isPermaLink="false">brief-2026-12-22-07</guid>
+      <pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>CISA added eight Mitel MiCollab and MiVoice vulnerabilities to its Known Exploited Vulnerabilities catalog on 18 December, with a remediation date of 21 December for United States federal civilian agencies. Mitel confirmed active exploitation of the eight flaws and advised upgrading MiCollab to 10.3 HF1. The listed flaws include unrestricted file upload rated CVSS 9.9 and operating-system command injection flaws. Why it matters for tech: Confirmed exploitation in a widely deployed communications platform makes version checks and upgrade scheduling urgent for operators still on affected releases.</description>
+      <content:encoded><![CDATA[<p>CISA added eight Mitel MiCollab and MiVoice vulnerabilities to its Known Exploited Vulnerabilities catalog on 18 December, with a remediation date of 21 December for United States federal civilian agencies. Mitel confirmed active exploitation of the eight flaws and advised upgrading MiCollab to 10.3 HF1. The listed flaws include unrestricted file upload rated CVSS 9.9 and operating-system command injection flaws.</p><p><strong>Why it matters for tech:</strong> Confirmed exploitation in a widely deployed communications platform makes version checks and upgrade scheduling urgent for operators still on affected releases.</p><p>Source: </p><ul><li><a href="https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html">Security Affairs: CISA adds Acronis and Mitel flaws to KEV catalog</a></li></ul>]]></content:encoded>
     </item>
     <item>
       <title>Exalate restores Zendesk sync after a cloud breach that cut four platforms</title>

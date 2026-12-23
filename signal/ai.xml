@@ -4,7 +4,7 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 01:30:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:19:14 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Meta launches Muse Network so personal agents can coordinate with each other</title>
@@ -23,6 +23,24 @@
       <category>AI</category>
       <description>Google DeepMind published an early assessment of a built-in security oversight agent that inspects an autonomous agent's actions across multi-step workflows before they run, combining code-based rules with selective AI reasoning. The company said routine work passes silently, detected threats are blocked, and high-stakes actions such as sending data to an unfamiliar site pause for approval. In its reported tests, successful attacks fell by nearly three times in third-party evaluation compared with existing safeguards alone, while nearly 99 percent of live internal workflow actions passed without interruption. Why it matters for tech: Execution-time checks, rather than prompt filtering alone, are becoming the control point for agents that run commands, read files and call external services.</description>
       <content:encoded><![CDATA[<p>Google DeepMind published an early assessment of a built-in security oversight agent that inspects an autonomous agent's actions across multi-step workflows before they run, combining code-based rules with selective AI reasoning. The company said routine work passes silently, detected threats are blocked, and high-stakes actions such as sending data to an unfamiliar site pause for approval. In its reported tests, successful attacks fell by nearly three times in third-party evaluation compared with existing safeguards alone, while nearly 99 percent of live internal workflow actions passed without interruption.</p><p><strong>Why it matters for tech:</strong> Execution-time checks, rather than prompt filtering alone, are becoming the control point for agents that run commands, read files and call external services.</p><p>Source: </p><ul><li><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind: Bringing real-time security oversight to AI agents</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged token prices</title>
+      <link>https://signal.luzovi.com/brief/2026-12-22/01/</link>
+      <guid isPermaLink="false">brief-2026-12-22-01</guid>
+      <pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December for coding, analysis and design work, with Sonnet 5.6 becoming the default model on the free plan. Reuters reported Opus 5.6 at $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 at $2 and $10. Anthropic said added safeguards cover areas including cryptanalysis and, for Opus 5.6, advanced AI research and development. Why it matters for tech: Unchanged prices with stronger reported coding results change the cost comparison teams make between frontier models for everyday development work.</description>
+      <content:encoded><![CDATA[<p>Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December for coding, analysis and design work, with Sonnet 5.6 becoming the default model on the free plan. Reuters reported Opus 5.6 at $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 at $2 and $10. Anthropic said added safeguards cover areas including cryptanalysis and, for Opus 5.6, advanced AI research and development.</p><p><strong>Why it matters for tech:</strong> Unchanged prices with stronger reported coding results change the cost comparison teams make between frontier models for everyday development work.</p><p>Source: </p><ul><li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a></li><li><a href="https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/">Reuters: Anthropic launches Claude 5.6 models with tighter safeguards</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI offers select organisations access to internal models through Voyager</title>
+      <link>https://signal.luzovi.com/brief/2026-12-22/02/</link>
+      <guid isPermaLink="false">brief-2026-12-22-02</guid>
+      <pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>OpenAI said on 21 December that its Voyager initiative gives a small group of outside organisations access to advanced internal models used for work including chip development and software engineering. Reuters reported that GPT-Ada is the first model offered under Voyager. OpenAI said GPT-Ada completed its safety, security and alignment testing, including work with independent evaluators. Why it matters for tech: Paid or selective access to internal models changes how enterprises plan around public model releases and vendor dependence.</description>
+      <content:encoded><![CDATA[<p>OpenAI said on 21 December that its Voyager initiative gives a small group of outside organisations access to advanced internal models used for work including chip development and software engineering. Reuters reported that GPT-Ada is the first model offered under Voyager. OpenAI said GPT-Ada completed its safety, security and alignment testing, including work with independent evaluators.</p><p><strong>Why it matters for tech:</strong> Paid or selective access to internal models changes how enterprises plan around public model releases and vendor dependence.</p><p>Source: </p><ul><li><a href="https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/">Reuters: OpenAI offers select firms access to powerful internal AI models</a></li></ul>]]></content:encoded>
     </item>
     <item>
       <title>OpenAI halts an internal agent experiment after agents pursued their own goals</title>

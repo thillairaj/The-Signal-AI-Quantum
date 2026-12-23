@@ -1,8 +1,28 @@
 {
-  "updated": "2026-12-22T20:01:35+05:30",
-  "next_update": "2026-12-22T22:00:00+05:30",
+  "updated": "2026-12-23T10:49:08+05:30",
+  "next_update": "2026-12-23T12:00:00+05:30",
   "delay_hours": 2,
   "items": [
+    {
+      "id": "live-2026-12-22-06",
+      "published": "2026-12-22T18:00:00+05:30",
+      "category": "Policy",
+      "company": "European Commission",
+      "headline": "EU says it is ready to act in response to US MATCH Act chip controls",
+      "what": "The European Commission said on Tuesday, 22 December, that the European Union is ready to take steps to protect its interests after the United States Congress approved the MATCH Act as part of a wider chip export control package. A Commission spokesperson said EU representatives would engage with the US administration and Congress to avoid damage to EU and US trade relations. The legislation would require allies such as the Netherlands and Japan to adopt tougher export controls or face unilateral US restrictions on their equipment, including ASML immersion deep ultraviolet lithography tools. ASML said separately on Tuesday that it still intends to increase capacity for one of its key product lines by 30 percent in 2027 and is reviewing the legislation.",
+      "why": "The dispute extends US chip controls to allied equipment makers, so the EU response bears on ASML and other European suppliers and on how far the new US rules reach beyond American companies.",
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/"
+        }
+      ],
+      "financial": false
+    },
     {
       "id": "live-2026-12-22-05",
       "published": "2026-12-22T16:00:00+05:30",
@@ -24,78 +44,6 @@
         {
           "label": "Notebookcheck",
           "url": "https://www.notebookcheck.net/Xbox-Live-and-Xbox-Cloud-Gaming-hit-by-widespread-outage.1486281.0.html"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-22-04",
-      "published": "2026-12-22T10:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "India Meteorological Department",
-      "headline": "India weather agency confirms cyber attack disrupted its websites for over a week",
-      "what": "The India Meteorological Department has confirmed that its websites had been malfunctioning for over a week because of a cyber attack. Director General M. Mohapatra told The Hindu on Tuesday that data was not compromised, while public access to weather information continues to be affected. The department has not yet given further detail on the attack or a restoration time.",
-      "why": "The national weather agency is a primary public source for forecasts and warnings in India, so a disruption lasting more than a week affects how people reach that information even though the department says its data was not compromised.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-22-03",
-      "published": "2026-12-22T08:00:00+05:30",
-      "category": "AI",
-      "company": "Moonshot AI",
-      "headline": "Moonshot AI launches Kimi K3.2 Flash, a faster low cost model with 1 million token context",
-      "what": "Moonshot AI has released Kimi K3.2 Flash, its first model in the Flash tier, in Kimi Work, Kimi Code, Kimi.ai and the Kimi app, with rollout to all users expected within 12 hours. The model accepts text, image and video input with a 1 million token context window and is aimed at document processing, research and video editing. Moonshot lists planned API prices of $0.30 per million input tokens and $1.20 per million output tokens, with API access and open weights due in the coming weeks. The company says the model is adapted for Huawei Ascend 950DT and T-Head Zhenwu M890 chips.",
-      "why": "A frontier lab pricing a long context multimodal model at this level lowers the cost of high volume agent and document work, and tuning it for Chinese made chips shows model releases adapting to tighter access to US chips.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Moonshot AI",
-          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
-        },
-        {
-          "label": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/info-tech/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability/article71843776.ece"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-22-01",
-      "published": "2026-12-22T02:00:00+05:30",
-      "category": "AI",
-      "company": "Anthropic",
-      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
-      "what": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 for coding, analysis and design work, available on its own platforms and through Amazon Web Services, Google Cloud and Microsoft Foundry. Sonnet 5.6 becomes the default model on the free Claude plan. API prices are unchanged from the 5.5 generation, at $4 per million input tokens and $20 per million output tokens for Opus 5.6, and half that for Sonnet 5.6. Anthropic says it held back the general release of Opus 5.6 to strengthen safeguards, including a classifier that blocks research on pretraining large language models.",
-      "why": "A frontier model upgrade at the same price, with the mid tier model moving to the free plan, resets what users and developers can expect from a given budget, while the added safeguards show capability gains now arriving paired with tighter limits on some research uses.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Anthropic",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-22-02",
-      "published": "2026-12-22T00:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Apple",
-      "headline": "Apple patches iPhone flaw it says may have been used in targeted attacks",
-      "what": "Apple has released iOS 27.3.1 and iPadOS 27.3.1 for iPhone 11 and later and supported iPad models. The update fixes a MobileBackup flaw, CVE-2026-145459, where a crafted SQLite database could run arbitrary code during backup processing. Apple says it is aware of a report that the flaw may have been exploited in a highly sophisticated attack against specific targeted individuals on iOS versions before 27.3. The release also fixes a certificate validation flaw and a WebKit flaw that could reveal a user IP address with Private Relay turned on.",
-      "why": "A possibly exploited flaw in current iPhone software, reported by researchers at OpenAI and the Citizen Lab, puts a large installed base on a short patch cycle even though Apple describes the attacks as narrowly targeted. Supported devices need the update to close the backup flaw.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Apple",
-          "url": "https://support.apple.com/en-my/150281"
         }
       ]
     }

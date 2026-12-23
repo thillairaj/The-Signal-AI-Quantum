@@ -9439,6 +9439,189 @@
    ]
   },
   {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "category": "AI",
+     "company": "Anthropic",
+     "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged token prices",
+     "id": "brief-2026-12-22-01",
+     "source_date": "2026-12-21",
+     "sources": [
+      {
+       "label": "Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+       "label": "Reuters: Anthropic launches Claude 5.6 models with tighter safeguards",
+       "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/"
+      }
+     ],
+     "summary": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December for coding, analysis and design work, with Sonnet 5.6 becoming the default model on the free plan. Reuters reported Opus 5.6 at $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 at $2 and $10. Anthropic said added safeguards cover areas including cryptanalysis and, for Opus 5.6, advanced AI research and development.",
+     "why": "Unchanged prices with stronger reported coding results change the cost comparison teams make between frontier models for everyday development work."
+    },
+    {
+     "category": "AI",
+     "company": "OpenAI",
+     "headline": "OpenAI offers select organisations access to internal models through Voyager",
+     "id": "brief-2026-12-22-02",
+     "source_date": "2026-12-21",
+     "sources": [
+      {
+       "label": "Reuters: OpenAI offers select firms access to powerful internal AI models",
+       "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
+      }
+     ],
+     "summary": "OpenAI said on 21 December that its Voyager initiative gives a small group of outside organisations access to advanced internal models used for work including chip development and software engineering. Reuters reported that GPT-Ada is the first model offered under Voyager. OpenAI said GPT-Ada completed its safety, security and alignment testing, including work with independent evaluators.",
+     "why": "Paid or selective access to internal models changes how enterprises plan around public model releases and vendor dependence."
+    },
+    {
+     "category": "Quantum",
+     "company": "Pasqal",
+     "headline": "Pasqal and FPT agree to deploy a 140-qubit system in Vietnam",
+     "id": "brief-2026-12-22-03",
+     "source_date": "2026-12-21",
+     "sources": [
+      {
+       "label": "FPT: Pasqal and FPT to deploy Vietnam quantum computer",
+       "url": "https://fptsoftware.com/newsroom/news-and-press-releases/press-release/pasqal-and-fpt-to-deploy-vietnam-first-100-qubit-quantum-computer"
+      },
+      {
+       "label": "Business Wire: Pasqal and FPT announcement",
+       "url": "https://www.businesswire.com/news/home/20261221089801/en/Pasqal-and-FPT-to-Deploy-Vietnams-First-100-Qubit-Quantum-Computer-and-Advance-the-Quantum-Computing-Ecosystem-Across-Asia"
+      }
+     ],
+     "summary": "Pasqal and FPT Corporation announced a seven-year agreement on 21 December covering deployment and acquisition of a Pasqal quantum processing unit at FPT AI Factory in Vietnam. The companies said the 140-qubit Orion Gamma neutral-atom system is due to become operational in 2027. The agreement also covers distribution of quantum computing as a service across Asia.",
+     "why": "A commercial system placed beside GPU infrastructure gives enterprises in the region a concrete route to test hybrid quantum and classical workflows."
+    },
+    {
+     "category": "Quantum",
+     "company": "Government of Canada",
+     "headline": "Canada proposes up to $200 million for Phase 2 of its Quantum Champions Program",
+     "id": "brief-2026-12-22-04",
+     "source_date": "2026-12-21",
+     "sources": [
+      {
+       "label": "Government of Canada: Canada advances to next phase of Quantum Champions Program",
+       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html"
+      },
+      {
+       "label": "Quantum Computing Report: Canada announces proposed Phase 2",
+       "url": "https://quantumcomputingreport.com/canada-announces-proposed-200m-cad-139-2m-usd-phase-2-of-the-canadian-quantum-champions-program/amp/"
+      }
+     ],
+     "summary": "The Government of Canada announced Phase 2 of the Canadian Quantum Champions Program on 21 December, with proposed contributions of up to $200 million. Phase 1 provided up to $92 million to Anyon Systems, Nord Quantique, Photonic and Xanadu Quantum Technologies. Companies that complete Phase 1 and meet eligibility requirements can be invited to apply for Phase 2, with intake and proposal review beginning in early 2027.",
+     "why": "Milestone-based public funding at this scale affects where fault-tolerant hardware teams hire, build facilities and seek follow-on capital."
+    },
+    {
+     "category": "Cloud & DevOps",
+     "company": "Vercel",
+     "headline": "Vercel CI tasks can use short-lived OIDC tokens for AWS, Google Cloud and Azure",
+     "id": "brief-2026-12-22-05",
+     "source_date": "2026-12-21",
+     "sources": [
+      {
+       "label": "Vercel: CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+       "url": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc"
+      }
+     ],
+     "summary": "Vercel said on 21 December that CI tasks can authenticate to AWS, Google Cloud and Azure with short-lived OpenID Connect tokens instead of stored cloud access keys. A task tagged for a provider receives credentials in the location its SDKs and command-line tools already check. Each token lasts one hour and identifies the team, repository, branch and task.",
+     "why": "Removing long-lived cloud keys from CI secrets reduces a common credential-leak path in build pipelines."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "OpenAI",
+     "headline": "OpenAI releases GPT-6.2 Cyber to select Daybreak Red customers",
+     "id": "brief-2026-12-22-06",
+     "source_date": "2026-12-21",
+     "sources": [
+      {
+       "label": "OpenAI: Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+       "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      },
+      {
+       "label": "SiliconANGLE: OpenAI launches GPT-6.2 Cyber",
+       "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/"
+      }
+     ],
+     "summary": "OpenAI introduced GPT-6.2 Cyber on 21 December for finding exploits, patching associated bugs and testing whether its own patches hold. Access is limited to select Daybreak Red customers, including through Amazon Bedrock. OpenAI reported 82.7 percent arbitrary code execution on ExploitBench Plus, compared with 63.5 percent for Gemini Titanium in its published table.",
+     "why": "Vetted access to stronger exploit-finding models changes patch prioritisation for defenders who can use them, and raises the bar for binary analysis."
+    },
+    {
+     "category": "Cybersecurity",
+     "company": "Mitel",
+     "headline": "Eight exploited Mitel MiCollab flaws reached their federal remediation date",
+     "id": "brief-2026-12-22-07",
+     "source_date": "2026-12-21",
+     "sources": [
+      {
+       "label": "Security Affairs: CISA adds Acronis and Mitel flaws to KEV catalog",
+       "url": "https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+      }
+     ],
+     "summary": "CISA added eight Mitel MiCollab and MiVoice vulnerabilities to its Known Exploited Vulnerabilities catalog on 18 December, with a remediation date of 21 December for United States federal civilian agencies. Mitel confirmed active exploitation of the eight flaws and advised upgrading MiCollab to 10.3 HF1. The listed flaws include unrestricted file upload rated CVSS 9.9 and operating-system command injection flaws.",
+     "why": "Confirmed exploitation in a widely deployed communications platform makes version checks and upgrade scheduling urgent for operators still on affected releases."
+    },
+    {
+     "category": "Industry",
+     "company": "Trane Technologies",
+     "headline": "Trane Technologies agrees to buy Baltimore Aircoil for $6.75 billion",
+     "id": "brief-2026-12-22-08",
+     "source_date": "2026-12-21",
+     "sources": [
+      {
+       "label": "Trane Technologies press release via Business Wire",
+       "url": "https://www.businesswire.com/news/home/20261220830146/en/"
+      },
+      {
+       "label": "Reuters: Trane Technologies to buy Baltimore Aircoil for $6.75 billion",
+       "url": "https://www.reuters.com/legal/transactional/trane-technologies-buy-baltimore-aircoil-675-billion-2026-12-21/"
+      }
+     ],
+     "summary": "Trane Technologies announced a definitive agreement on 21 December to acquire Baltimore Aircoil Company from Amsted Industries for $6.75 billion, or $6.23 billion net of tax benefits. Trane said the purchase adds heat-rejection products including cooling towers and hybrid coolers for commercial, industrial and data centre markets. The company stated a closing timetable of late in the second quarter of 2027, subject to closing conditions and regulatory approvals.",
+     "why": "Data centre cooling capacity is now a capital-allocation issue for AI infrastructure, and consolidation affects supply and service options for operators."
+    },
+    {
+     "category": "Policy",
+     "company": "United States Congress",
+     "headline": "United States House passes AI chip export controls package 331 to 0",
+     "id": "brief-2026-12-22-09",
+     "source_date": "2026-12-21",
+     "sources": [
+      {
+       "label": "U.S. House Clerk: Vote details, Export Controls Modernization Act",
+       "url": "https://clerk.house.gov/Votes/2026382"
+      },
+      {
+       "label": "Nextgov: Congress passes AI chip export controls package",
+       "url": "https://www.nextgov.com/artificial-intelligence/2026/12/congress-passes-ai-chip-export-controls-package/417940/"
+      }
+     ],
+     "summary": "The United States House of Representatives passed the Export Controls Modernization Act on 21 December by 331 votes to 0, after Senate approval on 20 December. The House Clerk recorded 166 Republican and 165 Democratic votes in favour, with 101 members not voting. The package covers advanced AI chip exports, chip location verification and chipmaking equipment controls, and the bill now goes to the President.",
+     "why": "Export rules for advanced chips and chipmaking equipment affect procurement, data centre planning and compliance work for technology companies operating across borders."
+    },
+    {
+     "category": "Policy",
+     "company": "NVIDIA",
+     "headline": "Four senators ask the Justice Department to scrutinise NVIDIA's Hugging Face acquisition",
+     "id": "brief-2026-12-22-10",
+     "source_date": "2026-12-21",
+     "sources": [
+      {
+       "label": "Senator Warren: Call on DOJ to scrutinize NVIDIA acquisition of Hugging Face",
+       "url": "https://www.warren.senate.gov/newsroom/press-releases/warren-schumer-cantwell-schiff-call-on-doj-to-scrutinize-nvidias-acquisition-of-hugging-face-and-block-transaction-if-it-finds-violations-of-antitrust-law/"
+      },
+      {
+       "label": "Reuters: Warren urges DOJ scrutiny of Nvidia Hugging Face acquisition",
+       "url": "https://www.reuters.com/legal/litigation/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-2026-12-21/"
+      }
+     ],
+     "summary": "Senators Elizabeth Warren, Chuck Schumer, Maria Cantwell and Adam Schiff asked the Department of Justice Antitrust Division on 21 December to scrutinise NVIDIA's planned acquisition of Hugging Face and block the transaction if it violates antitrust law. Their statement put the acquisition value at almost $13 billion, based on NVIDIA's 3 September announcement. Reuters reported that Hugging Face chief executive Clement Delangue said NVIDIA had committed in a Securities and Exchange Commission filing to keep the platform neutral and open.",
+     "why": "Antitrust review of a model distribution platform affects developer choice, switching costs and hardware neutrality in the AI stack."
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "items": [
     {
