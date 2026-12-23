@@ -1,49 +1,25 @@
 {
-  "updated": "2026-12-23T10:49:08+05:30",
-  "next_update": "2026-12-23T12:00:00+05:30",
+  "updated": "2026-12-23T22:51:38+05:30",
+  "next_update": "2026-12-24T00:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
-      "id": "live-2026-12-22-06",
-      "published": "2026-12-22T18:00:00+05:30",
-      "category": "Policy",
-      "company": "European Commission",
-      "headline": "EU says it is ready to act in response to US MATCH Act chip controls",
-      "what": "The European Commission said on Tuesday, 22 December, that the European Union is ready to take steps to protect its interests after the United States Congress approved the MATCH Act as part of a wider chip export control package. A Commission spokesperson said EU representatives would engage with the US administration and Congress to avoid damage to EU and US trade relations. The legislation would require allies such as the Netherlands and Japan to adopt tougher export controls or face unilateral US restrictions on their equipment, including ASML immersion deep ultraviolet lithography tools. ASML said separately on Tuesday that it still intends to increase capacity for one of its key product lines by 30 percent in 2027 and is reviewing the legislation.",
-      "why": "The dispute extends US chip controls to allied equipment makers, so the EU response bears on ASML and other European suppliers and on how far the new US rules reach beyond American companies.",
+      "id": "live-2026-12-22-07",
+      "published": "2026-12-22T22:00:00+05:30",
+      "category": "Industry",
+      "company": "NVIDIA",
+      "headline": "S&P cuts NVIDIA long term credit rating to AA- with a negative outlook",
+      "what": "S&P Global Ratings lowered its long term issuer credit rating on NVIDIA by one notch, to AA- from AA, on Tuesday, 22 December, and kept a negative outlook. The agency cited weaknesses in management oversight and internal controls, including disclosed material weaknesses in financial reporting controls, while NVIDIA faces federal and state investigations into export compliance, management conduct and internal controls. S&P said NVIDIA market position and financial strength remained strong, and the new rating stays among its highest investment grade ratings. NVIDIA shares were already down nearly 5 percent on Tuesday after the US House of Representatives approved legislation tightening restrictions on advanced chip exports to China.",
+      "why": "A rating cut with a negative outlook can raise borrowing costs over time and affect companies that rely on NVIDIA financial support, even though S&P said the company financial strength remained strong.",
+      "financial": true,
       "sources": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/eu-ready-act-response-us-match-act-commission-says-2026-12-22/"
+          "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/asml-continue-expansion-plans-despite-us-match-act-2026-12-22/"
-        }
-      ],
-      "financial": false
-    },
-    {
-      "id": "live-2026-12-22-05",
-      "published": "2026-12-22T16:00:00+05:30",
-      "category": "Cloud & DevOps",
-      "company": "Microsoft",
-      "headline": "Microsoft confirms major Xbox sign-in outage across consoles, PC and cloud gaming",
-      "what": "Microsoft has confirmed a major Xbox sign-in outage that began at 4:00 PM IST on Tuesday, 22 December. Its Xbox status page lists the incident under account and profile services and says players may be unable to sign-in, may be disconnected while signed in, and may lose access to most games, apps and social features that require sign-in. The outage covers Xbox consoles, Xbox on Windows, Android and Apple devices, web services and cloud gaming. Microsoft said in updates through early evening IST that it was working on the issue, without giving a cause or a restoration time.",
-      "why": "Sign in is the gate to most of the Xbox service, so a fault there locks players out across every platform even while other Xbox service categories are listed as running. It is a wide outage at a major consumer service in the days before Christmas.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Xbox Status",
-          "url": "https://support.xbox.com/en-CA/xbox-live-status"
-        },
-        {
-          "label": "NDTV",
-          "url": "https://www.ndtv.com/world-news/microsoft-confirms-xbox-sign-in-outage-hitting-consoles-pc-and-cloud-gaming-12499650"
-        },
-        {
-          "label": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/Xbox-Live-and-Xbox-Cloud-Gaming-hit-by-widespread-outage.1486281.0.html"
+          "label": "Reuters via DZRH",
+          "url": "https://www.dzrh.com.ph/post/sandp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny"
         }
       ]
     }
