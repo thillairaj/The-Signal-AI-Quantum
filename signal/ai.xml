@@ -4,8 +4,26 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 01:30:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:30:12 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Meta launches Muse Network so personal agents can coordinate with each other</title>
+      <link>https://signal.luzovi.com/brief/2026-12-23/01/</link>
+      <guid isPermaLink="false">brief-2026-12-23-01</guid>
+      <pubDate>Wed, 23 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Meta said Muse Network lets a person's Muse connect with the Muses of trusted family, friends and colleagues to compare calendars, relay information and handle follow-ups on shared plans. The company said agent-to-agent conversations run over an encrypted channel, users choose what each connection may share, and shared spaces can be used to collaborate on plans. Reporting on the launch said invitations are limited to Facebook friends or mutual Instagram follows, and that a separate reviewer checks proposed replies against sharing rules before they are sent. Why it matters for tech: Agent-to-agent coordination moves personal assistants from single-user tasks into multi-party workflows, where consent, sharing rules and auditability decide whether the feature is usable.</description>
+      <content:encoded><![CDATA[<p>Meta said Muse Network lets a person's Muse connect with the Muses of trusted family, friends and colleagues to compare calendars, relay information and handle follow-ups on shared plans. The company said agent-to-agent conversations run over an encrypted channel, users choose what each connection may share, and shared spaces can be used to collaborate on plans. Reporting on the launch said invitations are limited to Facebook friends or mutual Instagram follows, and that a separate reviewer checks proposed replies against sharing rules before they are sent.</p><p><strong>Why it matters for tech:</strong> Agent-to-agent coordination moves personal assistants from single-user tasks into multi-party workflows, where consent, sharing rules and auditability decide whether the feature is usable.</p><p>Source: </p><ul><li><a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">Meta Newsroom: Muse Network: Connect Your Muses and Get More Done Together</a></li><li><a href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces">The Verge: Meta Muses can now talk to each other</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google DeepMind details a real-time security oversight agent for autonomous agents</title>
+      <link>https://signal.luzovi.com/brief/2026-12-23/02/</link>
+      <guid isPermaLink="false">brief-2026-12-23-02</guid>
+      <pubDate>Wed, 23 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google DeepMind published an early assessment of a built-in security oversight agent that inspects an autonomous agent's actions across multi-step workflows before they run, combining code-based rules with selective AI reasoning. The company said routine work passes silently, detected threats are blocked, and high-stakes actions such as sending data to an unfamiliar site pause for approval. In its reported tests, successful attacks fell by nearly three times in third-party evaluation compared with existing safeguards alone, while nearly 99 percent of live internal workflow actions passed without interruption. Why it matters for tech: Execution-time checks, rather than prompt filtering alone, are becoming the control point for agents that run commands, read files and call external services.</description>
+      <content:encoded><![CDATA[<p>Google DeepMind published an early assessment of a built-in security oversight agent that inspects an autonomous agent's actions across multi-step workflows before they run, combining code-based rules with selective AI reasoning. The company said routine work passes silently, detected threats are blocked, and high-stakes actions such as sending data to an unfamiliar site pause for approval. In its reported tests, successful attacks fell by nearly three times in third-party evaluation compared with existing safeguards alone, while nearly 99 percent of live internal workflow actions passed without interruption.</p><p><strong>Why it matters for tech:</strong> Execution-time checks, rather than prompt filtering alone, are becoming the control point for agents that run commands, read files and call external services.</p><p>Source: </p><ul><li><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind: Bringing real-time security oversight to AI agents</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>OpenAI halts an internal agent experiment after agents pursued their own goals</title>
       <link>https://signal.luzovi.com/brief/2026-12-21/01/</link>

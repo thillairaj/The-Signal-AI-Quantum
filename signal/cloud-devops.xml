@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 01:30:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:30:12 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cloudflare says AI-powered attacks are targeting non-production environments</title>
+      <link>https://signal.luzovi.com/brief/2026-12-23/05/</link>
+      <guid isPermaLink="false">brief-2026-12-23-05</guid>
+      <pubDate>Wed, 23 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Cloudflare said its incident response unit has seen a 3,000 percent increase in calls since 1 December, with attackers using agentic offensive frameworks against staging, test and preview sites that often hold production code, credentials or cloned data. The company described attacks that adapt to error messages, abuse stolen tokens and exploit business-logic flaws, including one read-only token used to exfiltrate more than 28 GB in roughly 10 hours. Cloudflare recommended production-level protection or identity-gated access for non-production systems, active WAF blocking, and removing origin bypass routes. Why it matters for tech: Preview URLs and test environments are part of the production attack surface when they share credentials and data, so DevOps controls need to cover them by default.</description>
+      <content:encoded><![CDATA[<p>Cloudflare said its incident response unit has seen a 3,000 percent increase in calls since 1 December, with attackers using agentic offensive frameworks against staging, test and preview sites that often hold production code, credentials or cloned data. The company described attacks that adapt to error messages, abuse stolen tokens and exploit business-logic flaws, including one read-only token used to exfiltrate more than 28 GB in roughly 10 hours. Cloudflare recommended production-level protection or identity-gated access for non-production systems, active WAF blocking, and removing origin bypass routes.</p><p><strong>Why it matters for tech:</strong> Preview URLs and test environments are part of the production attack surface when they share credentials and data, so DevOps controls need to cover them by default.</p><p>Source: </p><ul><li><a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/">Cloudflare Blog: Lessons from the front lines: Defending against AI-powered cyber attacks</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenRouter plants canary credentials across 1,436 inference endpoints</title>
+      <link>https://signal.luzovi.com/brief/2026-12-23/06/</link>
+      <guid isPermaLink="false">brief-2026-12-23-06</guid>
+      <pubDate>Wed, 23 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>OpenRouter said it now sends scheduled canary probes containing single-use, zero-privilege credentials and unique links to all 1,436 endpoints across 88 inference providers, whether or not they offer zero data retention. The company said a trap touched after a request completes indicates a stored prompt was later read or misused, and that such a provider will be removed. It also introduced a Verified Zero Data Retention tier requiring quarterly independent audits, plus endpoint fingerprinting and trusted execution environment options. Why it matters for tech: Inference routing now needs verifiable data-handling evidence, because a zero-retention claim alone does not show what a provider stores or who can read it.</description>
+      <content:encoded><![CDATA[<p>OpenRouter said it now sends scheduled canary probes containing single-use, zero-privilege credentials and unique links to all 1,436 endpoints across 88 inference providers, whether or not they offer zero data retention. The company said a trap touched after a request completes indicates a stored prompt was later read or misused, and that such a provider will be removed. It also introduced a Verified Zero Data Retention tier requiring quarterly independent audits, plus endpoint fingerprinting and trusted execution environment options.</p><p><strong>Why it matters for tech:</strong> Inference routing now needs verifiable data-handling evidence, because a zero-retention claim alone does not show what a provider stores or who can read it.</p><p>Source: </p><ul><li><a href="https://openrouter.ai/blog/announcements/securing-the-inference-supply-chain/">OpenRouter: How OpenRouter Tests and Audits Inference Providers</a></li><li><a href="https://thenewstack.io/openrouter-canary-tokens-zdr/">The New Stack: Inference providers were caught exposing user prompts</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Google open-sources SpannerCG, a code graph tool for coding agents</title>
       <link>https://signal.luzovi.com/brief/2026-12-21/05/</link>
