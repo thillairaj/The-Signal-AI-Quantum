@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-24T12:01:59+05:30",
-  "next_update": "2026-12-24T14:00:00+05:30",
+  "updated": "2026-12-24T20:00:42+05:30",
+  "next_update": "2026-12-24T22:00:00+05:30",
   "delay_hours": 2,
   "items": [
+    {
+      "id": "live-2026-12-24-04",
+      "published": "2026-12-24T16:00:00+05:30",
+      "category": "Policy",
+      "company": "Meta",
+      "headline": "Dutch court orders Meta to stop selling its smart glasses in the Netherlands",
+      "what": "The Amsterdam District Court ruled on Thursday, 24 December, that Meta must immediately halt sales of its camera equipped smart glasses in the Netherlands. In an interim ruling in a case brought by consumer association Consumentenbond and digital rights groups Offlimits and The Firewall, the court said the discreet design and an ineffective recording light made it easier to film people without their knowledge, and rejected the argument from Meta that users alone should bear responsibility for misuse. The court also barred Meta from processing recordings of people living in the Netherlands or using them to train artificial intelligence models, with penalties of 100,000 euros per day, capped at 10 million euros, for non compliance from 18 January. Meta said it fundamentally disagreed with the decision and would appeal.",
+      "why": "Although the order covers one country, it is among the widest restrictions yet placed on camera equipped smart glasses, and it sets a test for how European privacy rules are applied as Meta and its rivals try to make the devices a mass market product.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+        },
+        {
+          "label": "Channel News Asia, reporting Reuters",
+          "url": "https://www.channelnewsasia.com/business/dutch-court-orders-meta-halt-sales-smart-glasses-in-netherlands-6736061"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+        }
+      ]
+    },
     {
       "id": "live-2026-12-24-02",
       "published": "2026-12-24T04:00:00+05:30",
@@ -36,62 +60,6 @@
         {
           "label": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-23-02",
-      "published": "2026-12-23T18:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Palo Alto Networks",
-      "headline": "Palo Alto Networks to acquire Terra Security for AI led penetration testing",
-      "what": "Palo Alto Networks said on Wednesday, 23 December, that it intends to acquire Terra Security, whose AI agents run continuous penetration testing and red teaming across web, API, AI, cloud, identity and network surfaces. The companies did not disclose financial terms. Calcalist reported a value of about 550 million dollars, which neither company has confirmed. The deal is expected to close in Palo Alto Networks fiscal third quarter of 2027, subject to customary closing conditions, and Terra is to be integrated into its Cortex platform after closing.",
-      "why": "The deal puts continuous AI led attack simulation inside one of the largest cybersecurity platforms, as defenders respond to attackers using AI agents to find and chain exploitable flaws faster than periodic testing can catch them.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Palo Alto Networks via PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-terra-security-bringing-agentic-offensive-security-to-defenders-302974155.html"
-        },
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-23-05",
-      "published": "2026-12-23T16:00:00+05:30",
-      "category": "AI",
-      "company": "Cohere and Aleph Alpha",
-      "headline": "Cohere and Aleph Alpha complete their combination to form a sovereign AI company",
-      "what": "Cohere and Aleph Alpha said on Wednesday, 23 December, that their business combination has completed after all required regulatory approvals. The combined company will operate globally under the Cohere brand, anchored in Canada and Germany, combining Cohere enterprise AI platform and secure deployment work with Aleph Alpha research and its public sector and regulated industry customers in Europe. Aleph Alpha co chief executive Ilhan Scheer joins Cohere as chief operating officer and co-founder Samuel Weinbach joins as chief research officer. The companies did not disclose financial terms in the completion announcements.",
-      "why": "The closing creates a large AI provider built around national and organisational control of data and deployment, aimed at governments and regulated industries that want frontier models without giving up that control.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Aleph Alpha",
-          "url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-23-03",
-      "published": "2026-12-23T16:00:00+05:30",
-      "category": "Industry",
-      "company": "SpaceX and Nvidia",
-      "headline": "SpaceX reported to plan about 250 billion dollars of Nvidia chip purchases in 2027",
-      "what": "The New York Times reported on Wednesday, 23 December, citing several people familiar with the two companies, that SpaceX is on track to buy about 250 billion dollars of Nvidia chips in 2027. That would be roughly a third of Nvidia projected sales for the year and would make SpaceX its largest customer. The figure is a reported expectation, not a disclosed signed order, and neither company confirmed it in the reporting. SpaceX AI operations already run about two million advanced Nvidia chips in its data centres.",
-      "why": "If purchases reach that scale, a single customer would account for a large share of the leading AI chip supplier revenue, concentrating both supply and demand in one relationship.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "MarketWatch via Morningstar, reporting the New York Times",
-          "url": "https://www.morningstar.com/news/marketwatch/20261223100/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet"
-        },
-        {
-          "label": "TrendForce, reporting the New York Times",
-          "url": "https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027/"
         }
       ]
     }
