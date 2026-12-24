@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 15:10:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:31:35 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AWS Quick adds agentic migration for Tableau and Power BI dashboards</title>
+      <link>https://signal.luzovi.com/brief/2026-12-24/05/</link>
+      <guid isPermaLink="false">brief-2026-12-24-05</guid>
+      <pubDate>Thu, 24 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>AWS said BI migration in AWS Quick rebuilds a Tableau or Power BI dashboard as a Quick Sight analysis from a chat conversation, after the user approves a migration plan. The tool rebuilds sheets, charts, layout, calculated fields, filters and parameters, including Tableau level-of-detail expressions and Power BI DAX measures, and reports each item as migrated, approximated or not migrated. AWS said the underlying data must already exist in Quick datasets, row-level security is not migrated, and nothing is published until the user chooses to publish. Why it matters for tech: Dashboard rebuild effort is a common blocker in BI platform moves, and a plan-approval step keeps an agent's conversion auditable.</description>
+      <content:encoded><![CDATA[<p>AWS said BI migration in AWS Quick rebuilds a Tableau or Power BI dashboard as a Quick Sight analysis from a chat conversation, after the user approves a migration plan. The tool rebuilds sheets, charts, layout, calculated fields, filters and parameters, including Tableau level-of-detail expressions and Power BI DAX measures, and reports each item as migrated, approximated or not migrated. AWS said the underlying data must already exist in Quick datasets, row-level security is not migrated, and nothing is published until the user chooses to publish.</p><p><strong>Why it matters for tech:</strong> Dashboard rebuild effort is a common blocker in BI platform moves, and a plan-approval step keeps an agent's conversion auditable.</p><p>Source: </p><ul><li><a href="https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/">AWS Machine Learning Blog: Centralize your dashboards in AWS Quick with agentic BI migration</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Grafana patches a critical SQL Expressions flaw reachable by Viewer accounts</title>
+      <link>https://signal.luzovi.com/brief/2026-12-24/06/</link>
+      <guid isPermaLink="false">brief-2026-12-24-06</guid>
+      <pubDate>Thu, 24 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Grafana Labs patched CVE-2026-142621, a race condition in SQL Expressions rated 9.2 that could corrupt server memory, crash Grafana and could be used to execute arbitrary code as the Grafana process. The flaw is reachable by users with the Viewer role and by anonymous visitors where anonymous Viewer access is enabled, and SQL Expressions is enabled by default from Grafana 13.1.0. Reporting said fixed builds cover six release lines, disabling the sqlExpressions toggle prevents the issue, and CISA had recorded no known exploitation. Why it matters for tech: Read-only dashboard access is widely granted inside organisations, so a Viewer-reachable code execution flaw changes the patching priority for observability stacks.</description>
+      <content:encoded><![CDATA[<p>Grafana Labs patched CVE-2026-142621, a race condition in SQL Expressions rated 9.2 that could corrupt server memory, crash Grafana and could be used to execute arbitrary code as the Grafana process. The flaw is reachable by users with the Viewer role and by anonymous visitors where anonymous Viewer access is enabled, and SQL Expressions is enabled by default from Grafana 13.1.0. Reporting said fixed builds cover six release lines, disabling the sqlExpressions toggle prevents the issue, and CISA had recorded no known exploitation.</p><p><strong>Why it matters for tech:</strong> Read-only dashboard access is widely granted inside organisations, so a Viewer-reachable code execution flaw changes the patching priority for observability stacks.</p><p>Source: </p><ul><li><a href="https://grafana.com/security/security-advisories/cve-2026-142621/">Grafana Labs: CVE-2026-142621 RCE in SQL Expressions via Memory Corruption</a></li><li><a href="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html">The Hacker News: Grafana Patches Critical SQL Expressions Flaw</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Cloudflare says AI-powered attacks are targeting non-production environments</title>
       <link>https://signal.luzovi.com/brief/2026-12-23/05/</link>

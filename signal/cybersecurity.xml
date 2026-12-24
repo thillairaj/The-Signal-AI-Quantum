@@ -4,8 +4,35 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 15:10:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:31:35 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ServiceNow warns of an exploited AI Platform sandbox escape</title>
+      <link>https://signal.luzovi.com/brief/2026-12-24/07/</link>
+      <guid isPermaLink="false">brief-2026-12-24-07</guid>
+      <pubDate>Thu, 24 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>ServiceNow warned customers to patch CVE-2026-138442, a sandbox escape in its AI Platform that lets unauthenticated attackers bypass script sandbox restrictions and execute arbitrary code on unpatched instances. The company said it detected limited exploitation before remediation, updated hosted instances, provided the update to partners and self-hosted customers, and notified customers identified as affected. CISA added the flaw to its actively exploited catalog on Tuesday and ordered federal agencies to secure systems by Friday. Why it matters for tech: Enterprise workflow platforms concentrate identity, ticketing and automation data, so an unauthenticated sandbox escape there carries broad operational reach.</description>
+      <content:encoded><![CDATA[<p>ServiceNow warned customers to patch CVE-2026-138442, a sandbox escape in its AI Platform that lets unauthenticated attackers bypass script sandbox restrictions and execute arbitrary code on unpatched instances. The company said it detected limited exploitation before remediation, updated hosted instances, provided the update to partners and self-hosted customers, and notified customers identified as affected. CISA added the flaw to its actively exploited catalog on Tuesday and ordered federal agencies to secure systems by Friday.</p><p><strong>Why it matters for tech:</strong> Enterprise workflow platforms concentrate identity, ticketing and automation data, so an unauthenticated sandbox escape there carries broad operational reach.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/">BleepingComputer: ServiceNow warns of AI Platform zero-day exploited in attacks</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>DNSSEC validation flaw let resolvers authenticate forged answers</title>
+      <link>https://signal.luzovi.com/brief/2026-12-24/08/</link>
+      <guid isPermaLink="false">brief-2026-12-24-08</guid>
+      <pubDate>Thu, 24 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Researchers reported a DNSSEC validation flaw in which BIND, Knot Resolver and PowerDNS Recursor returned forged addresses for nonexistent names and marked the answers as authenticated. An attacker needed a DNSSEC-signed domain of their own, and the technique relied on aggressive synthesis, where a resolver reuses a cached proof that a range of names does not exist. The affected projects shipped fixes on 22 July, the researchers reported no attacks, and a proposed update to RFC 4035 and RFC 8198 would require a signature to authenticate only names within the zone that signed it. Why it matters for tech: Resolvers that vouch for forged answers undermine the trust signal client software uses to accept DNS results.</description>
+      <content:encoded><![CDATA[<p>Researchers reported a DNSSEC validation flaw in which BIND, Knot Resolver and PowerDNS Recursor returned forged addresses for nonexistent names and marked the answers as authenticated. An attacker needed a DNSSEC-signed domain of their own, and the technique relied on aggressive synthesis, where a resolver reuses a cached proof that a range of names does not exist. The affected projects shipped fixes on 22 July, the researchers reported no attacks, and a proposed update to RFC 4035 and RFC 8198 would require a signature to authenticate only names within the zone that signed it.</p><p><strong>Why it matters for tech:</strong> Resolvers that vouch for forged answers undermine the trust signal client software uses to accept DNS results.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html">The Hacker News: DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft urges upgrades for a critical Node.js JSON.parse flaw</title>
+      <link>https://signal.luzovi.com/brief/2026-12-24/09/</link>
+      <guid isPermaLink="false">brief-2026-12-24-09</guid>
+      <pubDate>Thu, 24 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Microsoft said CVE-2026-143945, disclosed by the Node.js project on 17 December and rated 9.8, is a memory corruption flaw in JSON.parse() in Node.js 26 that unauthenticated attackers can trigger by sending JSON to an affected application. Public proof-of-concept code can crash a vulnerable application with one request, while a privately reported code execution exploit required specific application and deployment conditions. Microsoft said it had not observed exploitation as of 22 December and that upgrading Node.js 26 to 26.15.1 or later, restarting processes and rebuilding containers is the fix. Why it matters for tech: JSON parsing sits on the request path of many internet-facing services, so runtime patching has to cover containers and bundled copies as well as servers.</description>
+      <content:encoded><![CDATA[<p>Microsoft said CVE-2026-143945, disclosed by the Node.js project on 17 December and rated 9.8, is a memory corruption flaw in JSON.parse() in Node.js 26 that unauthenticated attackers can trigger by sending JSON to an affected application. Public proof-of-concept code can crash a vulnerable application with one request, while a privately reported code execution exploit required specific application and deployment conditions. Microsoft said it had not observed exploitation as of 22 December and that upgrading Node.js 26 to 26.15.1 or later, restarting processes and rebuilding containers is the fix.</p><p><strong>Why it matters for tech:</strong> JSON parsing sits on the request path of many internet-facing services, so runtime patching has to cover containers and bundled copies as well as servers.</p><p>Source: </p><ul><li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/">Microsoft Security Blog: Defending against a critical JSON.parse vulnerability in Node.js</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Vercel removes 9,100 malicious AI agent skills from skills.sh</title>
       <link>https://signal.luzovi.com/brief/2026-12-23/07/</link>
