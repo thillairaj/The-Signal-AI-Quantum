@@ -1,8 +1,28 @@
 {
-  "updated": "2026-12-24T08:01:00+05:30",
-  "next_update": "2026-12-24T10:00:00+05:30",
+  "updated": "2026-12-24T12:01:59+05:30",
+  "next_update": "2026-12-24T14:00:00+05:30",
   "delay_hours": 2,
   "items": [
+    {
+      "id": "live-2026-12-24-02",
+      "published": "2026-12-24T04:00:00+05:30",
+      "category": "Industry",
+      "company": "SK hynix",
+      "headline": "SK hynix to commit 10 billion dollars to an AI and semiconductor fund in 2027",
+      "what": "SK hynix said in a regulatory filing on Thursday, 24 December, that it will invest 10 billion dollars, or 13.4 trillion won, during 2027 in artificial intelligence and semiconductor opportunities through a new externally managed fund. The South Korean memory chip maker said cash contributions will be paid in quarterly instalments from January to December 2027, an external asset manager will be selected, and the amount and timing may change with investment progress and business conditions. Its board approved the plan on Wednesday, 23 December, and the company said its shareholder return policy will remain unchanged.",
+      "why": "A commitment of this size from a leading memory chip supplier puts more capital behind AI and semiconductor companies at a time when demand for AI memory is driving record industry profits and large investment plans across the supply chain.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/"
+        },
+        {
+          "label": "Channel News Asia, reporting Reuters",
+          "url": "https://www.channelnewsasia.com/business/sk-hynix-invest-10-billion-ai-semiconductors-6735011"
+        }
+      ]
+    },
     {
       "id": "live-2026-12-24-01",
       "published": "2026-12-24T02:00:00+05:30",
@@ -40,6 +60,22 @@
       ]
     },
     {
+      "id": "live-2026-12-23-05",
+      "published": "2026-12-23T16:00:00+05:30",
+      "category": "AI",
+      "company": "Cohere and Aleph Alpha",
+      "headline": "Cohere and Aleph Alpha complete their combination to form a sovereign AI company",
+      "what": "Cohere and Aleph Alpha said on Wednesday, 23 December, that their business combination has completed after all required regulatory approvals. The combined company will operate globally under the Cohere brand, anchored in Canada and Germany, combining Cohere enterprise AI platform and secure deployment work with Aleph Alpha research and its public sector and regulated industry customers in Europe. Aleph Alpha co chief executive Ilhan Scheer joins Cohere as chief operating officer and co-founder Samuel Weinbach joins as chief research officer. The companies did not disclose financial terms in the completion announcements.",
+      "why": "The closing creates a large AI provider built around national and organisational control of data and deployment, aimed at governments and regulated industries that want frontier models without giving up that control.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Aleph Alpha",
+          "url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/"
+        }
+      ]
+    },
+    {
       "id": "live-2026-12-23-03",
       "published": "2026-12-23T16:00:00+05:30",
       "category": "Industry",
@@ -56,26 +92,6 @@
         {
           "label": "TrendForce, reporting the New York Times",
           "url": "https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-23-04",
-      "published": "2026-12-23T10:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Australian government agencies",
-      "headline": "Australian government agencies take online services offline until 4 January over cyberattack risk",
-      "what": "Several Australian federal online services were taken offline from Wednesday evening, 23 December, as a precaution over the holiday period, with services planned to return on 4 January. Affected services include those run by the financial regulator, the employment ministry, the treasury and the taxation office. The Australian Securities and Investments Commission said suspending its online registers, portals and transactional services from 5 pm on 23 December would reduce its attack surface. The move followed advice from the Australian Signals Directorate that reduced holiday staffing and monitoring could leave organisations more exposed, after a wave of cyberattacks this month that has hit more than 90 Australian organisations, according to a list compiled by cybersecurity company IronSights.",
-      "why": "Taking public services offline for more than a week is a defensive step, not a response to a confirmed breach of those agencies, and it shows how far organisations are now going to reduce exposure when monitoring staff are thin.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Channel News Asia, reporting AFP",
-          "url": "https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031"
-        },
-        {
-          "label": "iTnews",
-          "url": "https://www.itnews.com.au/news/asic-finance-ato-to-pause-some-online-services-for-over-a-week-631249"
         }
       ]
     }
