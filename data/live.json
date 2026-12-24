@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-24T20:00:42+05:30",
-  "next_update": "2026-12-24T22:00:00+05:30",
+  "updated": "2026-12-25T04:02:50+05:30",
+  "next_update": "2026-12-25T06:00:00+05:30",
   "delay_hours": 2,
   "items": [
+    {
+      "id": "live-2026-12-24-05",
+      "published": "2026-12-24T18:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Bank of India",
+      "headline": "Bank of India suspends online fund transfers after a suspected cyber incident",
+      "what": "Bank of India said in a stock exchange filing on Thursday, 24 December, that an attempted cyber security incident was detected in the transaction flow of its Universal Application and that the credentials of a few customers were suspected to have been compromised. As a precaution, the public sector bank temporarily suspended fund transfers and beneficiary additions across retail internet banking, retail mobile banking and corporate internet banking. It told customers its Omni retail and corporate internet banking services would stay unavailable until further notice, its Omni Neo mobile app would allow account viewing only, and QR payments were paused, with no restoration time given. The bank said a detailed assessment was under way and that, based on findings so far, the incident had no material impact on its domestic operations, financial performance or business continuity.",
+      "why": "A large public sector bank switching off transfers across all of its digital channels, rather than a single service, shows how a suspected credential compromise in one transaction system can force a wide shutdown while the bank checks how far the attempt reached.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-india-detects-cyber-incident-suspends-online-fund-transfers-and-beneficiary-additions/articleshow/137019366.cms"
+        },
+        {
+          "label": "CNBC-TV18",
+          "url": "https://www.cnbctv18.com/technology/bank-of-india-suspends-fund-transfers-beneficiary-additions-after-cyber-security-incident-20060548.htm"
+        },
+        {
+          "label": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/business/bank-of-india-suspends-online-fund-transfers-after-suspected-cyber-incident-12509957/amp/1"
+        }
+      ]
+    },
     {
       "id": "live-2026-12-24-04",
       "published": "2026-12-24T16:00:00+05:30",
@@ -44,22 +68,6 @@
         {
           "label": "Channel News Asia, reporting Reuters",
           "url": "https://www.channelnewsasia.com/business/sk-hynix-invest-10-billion-ai-semiconductors-6735011"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-24-01",
-      "published": "2026-12-24T02:00:00+05:30",
-      "category": "Policy",
-      "company": "OpenAI",
-      "headline": "OpenAI chief Sam Altman proposes a US federal agency to set AI capability limits",
-      "what": "OpenAI co-founder and chief executive Sam Altman called on Wednesday, 23 December, for a new United States federal agency to oversee the most advanced AI systems. He proposed that it focus only on the handful of companies building systems reasonably capable of causing catastrophic harm, set common capability limits, require safety cases before those limits are passed, and inspect development at the companies it regulates. He also said such an agency would eventually need to limit how capable AI can become relative to people, with those limits rising as human capability increases.",
-      "why": "A frontier AI company asking for binding national limits, rather than voluntary commitments alone, puts capability thresholds and government inspection at the centre of the debate over how the most powerful models should be governed.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
         }
       ]
     }
