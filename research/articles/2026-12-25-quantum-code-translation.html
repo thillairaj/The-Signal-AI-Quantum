@@ -1,0 +1,17 @@
+<p><em>Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</em></p>
+
+<p>On December 21, a Bremen-led team posted a preprint claiming it had moved a logical qubit from one quantum error-correcting code into a different one, on IQM's 54 qubit Emerald processor. Why need two codes at all?</p>
+
+<h3>Two codes, opposite strengths</h3>
+
+<p>A logical qubit spreads quantum information across many physical qubits, so errors can be detected without reading the data. The surface code is the storage workhorse: neighbour-only checks on a two-dimensional grid, decoded by fast, mature matching algorithms. Its weakness is computation, where several logical gates are awkward and expensive.</p>
+
+<p>The color code reverses the trade. It supports the full Clifford gate set transversally, applying a logical operation qubit by qubit across the patch, with a smaller footprint under the paper's assumptions. Its price is decoding: error patterns are harder to untangle, and near-optimal decoders are too slow for a machine cycling in about a microsecond. So compute where gates are cheap, park idle qubits where storage is cheap, and build a bus between them.</p>
+
+<h3>The crossing is teleportation, not copying</h3>
+
+<p>Quantum information cannot be copied, so the transfer uses lattice surgery. The patches merge along a seam, joint checks are measured for at least three rounds, then the source is measured and a classically controlled correction applied to the target. The state ends in the surface code; the original is destroyed.</p>
+
+<p>The numbers show how early this is. At distance 3, the smallest useful code size, logical error was 34.59 percent with no selection, falling to 4.94 percent only when keeping the 10 percent of runs the neural network decoder was most confident about. That demonstrates the mechanism, not a usable bus, in a preprint not yet peer-reviewed.</p>
+
+<p>The lasting contribution may be the accounting: an error model estimating when switching pays against the crossing cost. The design question is not which code wins, but where each earns its keep.</p>

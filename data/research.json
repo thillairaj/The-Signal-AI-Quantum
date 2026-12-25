@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "2026-12-25-quantum-code-translation",
+      "title": "Why Would a Quantum Computer Translate Between Two Error Codes?",
+      "subtitle": "Compute in one code, store in another, pay for the crossing.",
+      "date": "2026-12-25",
+      "kind": "Brief",
+      "card": "research/cards/edition-31.webp",
+      "body": "research/articles/2026-12-25-quantum-code-translation.html",
+      "sources": [
+        {
+          "label": "Hohenfeld et al.: Running the Quantum Bus: Color Code to Surface Code State Teleportation on a Superconducting Quantum Processor, arXiv:2612.33759 (Dec 21, 2026)",
+          "url": "https://arxiv.org/abs/2612.33759"
+        },
+        {
+          "label": "Low-overhead quantum computing with the color code, arXiv:2201.07806",
+          "url": "https://arxiv.org/pdf/2201.07806"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-mistral-discovery-open-science",
       "title": "Can Mistral Discovery Put Frontier Science on a Laptop?",
       "subtitle": "A dozen scientists, open weights, and who owns discovery.",
@@ -847,5 +866,5 @@
       "title": "Where Does Value Accrue in the AI Stack?"
     }
   ],
-  "generated_at": "2026-12-23T04:15:48Z"
+  "generated_at": "2026-12-25T04:16:03Z"
 }
