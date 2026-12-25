@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 01:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:32:45 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AWS AgentCore policy can call third-party guardrail providers before agent actions</title>
+      <link>https://signal.luzovi.com/brief/2026-12-25/05/</link>
+      <guid isPermaLink="false">brief-2026-12-25-05</guid>
+      <pubDate>Fri, 25 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>AWS said third-party guardrails in Amazon Bedrock AgentCore policy are generally available, letting teams apply existing security provider checks to prompts, model responses and tool interactions routed through an AgentCore gateway. Five providers are supported at launch: Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security and Zscaler AI Guard, with CrowdStrike support pre-announced. AWS said AgentCore policy makes the allow or deny decision, records decisions in observability tooling, and denies a request when a provider cannot be reached, times out or returns an error. Why it matters for tech: A gateway-level policy point lets security teams govern many agents with one control instead of wiring checks into each agent separately.</description>
+      <content:encoded><![CDATA[<p>AWS said third-party guardrails in Amazon Bedrock AgentCore policy are generally available, letting teams apply existing security provider checks to prompts, model responses and tool interactions routed through an AgentCore gateway. Five providers are supported at launch: Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security and Zscaler AI Guard, with CrowdStrike support pre-announced. AWS said AgentCore policy makes the allow or deny decision, records decisions in observability tooling, and denies a request when a provider cannot be reached, times out or returns an error.</p><p><strong>Why it matters for tech:</strong> A gateway-level policy point lets security teams govern many agents with one control instead of wiring checks into each agent separately.</p><p>Source: </p><ul><li><a href="https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/">AWS Machine Learning Blog: Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cloudflare resolves elevated errors creating Workers with static assets</title>
+      <link>https://signal.luzovi.com/brief/2026-12-25/06/</link>
+      <guid isPermaLink="false">brief-2026-12-25-06</guid>
+      <pubDate>Fri, 25 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Cloudflare reported elevated error rates on December 24 for requests to create a Worker with static assets or upload static assets, starting its investigation at 02:15 UTC. The company said it had identified the issue and was implementing a fix at 02:19 UTC. Cloudflare marked the incident resolved at 02:36 UTC. Why it matters for tech: Static-asset deployment errors block release pipelines even when already deployed Workers keep serving traffic.</description>
+      <content:encoded><![CDATA[<p>Cloudflare reported elevated error rates on December 24 for requests to create a Worker with static assets or upload static assets, starting its investigation at 02:15 UTC. The company said it had identified the issue and was implementing a fix at 02:19 UTC. Cloudflare marked the incident resolved at 02:36 UTC.</p><p><strong>Why it matters for tech:</strong> Static-asset deployment errors block release pipelines even when already deployed Workers keep serving traffic.</p><p>Source: </p><ul><li><a href="https://www.cloudflarestatus.com/incidents/hv3mif375if3">Cloudflare Status: Elevated errors when creating Workers with static assets</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>AWS Quick adds agentic migration for Tableau and Power BI dashboards</title>
       <link>https://signal.luzovi.com/brief/2026-12-24/05/</link>

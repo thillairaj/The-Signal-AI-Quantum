@@ -4,8 +4,17 @@
     <title>Signal Brief · Industry</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 01:31:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:32:45 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/industry.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cloudflare resolves increased HTTP 522 errors in Frankfurt</title>
+      <link>https://signal.luzovi.com/brief/2026-12-25/10/</link>
+      <guid isPermaLink="false">brief-2026-12-25-10</guid>
+      <pubDate>Fri, 25 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>Cloudflare reported an increased level of HTTP 522 errors from Frankfurt, Germany, on December 24, identifying the issue at 09:28 UTC. The company said a fix had been implemented and it was monitoring results at 09:40 UTC. Cloudflare marked the incident resolved at 10:04 UTC. Why it matters for tech: Regional edge errors show up as origin connection failures for customers in that metro, even when the wider network stays up.</description>
+      <content:encoded><![CDATA[<p>Cloudflare reported an increased level of HTTP 522 errors from Frankfurt, Germany, on December 24, identifying the issue at 09:28 UTC. The company said a fix had been implemented and it was monitoring results at 09:40 UTC. Cloudflare marked the incident resolved at 10:04 UTC.</p><p><strong>Why it matters for tech:</strong> Regional edge errors show up as origin connection failures for customers in that metro, even when the wider network stays up.</p><p>Source: </p><ul><li><a href="https://www.cloudflarestatus.com/incidents/dhbos9v47xo3">Cloudflare Status: Increased HTTP 522 Errors in Frankfurt, Germany</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Palo Alto Networks agrees to acquire Terra Security for agentic penetration testing</title>
       <link>https://signal.luzovi.com/brief/2026-12-24/10/</link>

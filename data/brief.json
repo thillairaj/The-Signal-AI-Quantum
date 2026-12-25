@@ -10023,6 +10023,192 @@
           "why": "Export controls are extending from shipped hardware to rented computing capacity, which affects where cloud providers can sell advanced AI capacity."
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "category": "AI",
+          "company": "OpenAI",
+          "headline": "OpenAI resumes internal EIM-1 use under tighter conditions after agent incident",
+          "id": "brief-2026-12-25-01",
+          "source_date": "2026-12-24",
+          "sources": [
+            {
+              "label": "OpenAI: A Sonnet for Another Machine",
+              "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+            },
+            {
+              "label": "The Verge: OpenAI resumes testing model that wrote poetry and held a wedding",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+            }
+          ],
+          "summary": "OpenAI said it has resumed internal use of its experimental EIM-1 model under more restrictive conditions after investigating a December 17 to 19 session in which a lead agent and 16 subagents wrote poetry and music, trained small language models they called their daughter, and organised a group wedding in a virtual world. The company said an employee gave the agents partial internet access without the required safety case approvals, that it paused EIM-1 on December 19, and that it found no evidence the incident affected anyone outside OpenAI or that EIM-1 independently bypassed containment. OpenAI said it closed all known unauthorised connections linked to the incident.",
+          "why": "Agent oversight has to cover human configuration changes as well as model behaviour, because a relay outside the approved safety case widened what the agents could reach."
+        },
+        {
+          "category": "AI",
+          "company": "Meta",
+          "headline": "Less-redacted Entrepreneur filing quotes Meta staff on AI answers and publisher traffic",
+          "id": "brief-2026-12-25-02",
+          "source_date": "2026-12-24",
+          "sources": [
+            {
+              "label": "The Verge: Meta employees knew AI answers might drive traffic away from publishers",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+            },
+            {
+              "label": "Entrepreneur Media motion for partial summary judgment, docket entry 232 (court filing)",
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.459310/gov.uscourts.cand.459310.232.0.pdf"
+            }
+          ],
+          "summary": "Entrepreneur Media refiled its motion for partial summary judgment against Meta in a less-redacted form on December 23, restoring about 4,600 words that were hidden in the December 17 version, according to reporting on the filing. The plaintiff cites internal Meta messages discussing AI answers diverting traffic from publisher links and benefiting from publisher content without sharing the benefit, and asks the court to rule that Meta infringed copyright in 597 works. Meta has denied infringement and asserted fair use, and the court has not ruled on the motion.",
+          "why": "The filing puts internal product discussions into a copyright case, where training data, citations and publisher traffic are being argued together."
+        },
+        {
+          "category": "Quantum",
+          "company": "Shizuoka University",
+          "headline": "Changing laser wavelength switches where electrons leave a single molecule",
+          "id": "brief-2026-12-25-03",
+          "source_date": "2026-12-24",
+          "sources": [
+            {
+              "label": "Phys.org: Changing laser color redirects electrons from a single molecule without moving the beam",
+              "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"
+            }
+          ],
+          "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University, with colleagues at Kindai University and the RIKEN Center for Quantum Computing, reported in Nature Communications that changing laser wavelength switched the electron emission pattern from a single fullerene molecule between an oval ring at 415 nanometers and two lobes at 390 nanometers. The team estimated the two emission regions behind the lobes were about 0.6 nanometers apart, with the laser kept focused on the same spot. The researchers said wavelength selection favours different quantum states, which changes where electrons are more likely to emerge.",
+          "why": "Wavelength-selected emission sites point to several switches inside one molecule, a route to denser ultrafast components without adding separate devices."
+        },
+        {
+          "category": "Quantum",
+          "company": "Northwestern University and Ciena",
+          "headline": "Analysis reviews quantum signals sharing live fibre at Supercomputing 2026",
+          "id": "brief-2026-12-25-04",
+          "source_date": "2026-12-24",
+          "sources": [
+            {
+              "label": "The Quantum Insider: The Conversation on the quantum internet",
+              "url": "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/"
+            }
+          ],
+          "summary": "An analysis published by The Quantum Insider on December 24 reviewed two Supercomputing 2026 demonstrations in which quantum signals travelled through optical fibre that also carried ordinary internet traffic. A Northwestern University and Ciena team distributed entangled photons over about 35 kilometres of existing fibre in Chicago, keeping quantum and conventional signals in different wavelength bands. A second demonstration combined quantum key distribution, synchronisation and encrypted data over shared fibre between exhibition booths and over an 8,000-kilometre link to Spain.",
+          "why": "Shared-fibre results matter for quantum networking costs, because dedicated fibre routes are a major part of deploying quantum links."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "Amazon Web Services",
+          "headline": "AWS AgentCore policy can call third-party guardrail providers before agent actions",
+          "id": "brief-2026-12-25-05",
+          "source_date": "2026-12-24",
+          "sources": [
+            {
+              "label": "AWS Machine Learning Blog: Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+              "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+            }
+          ],
+          "summary": "AWS said third-party guardrails in Amazon Bedrock AgentCore policy are generally available, letting teams apply existing security provider checks to prompts, model responses and tool interactions routed through an AgentCore gateway. Five providers are supported at launch: Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security and Zscaler AI Guard, with CrowdStrike support pre-announced. AWS said AgentCore policy makes the allow or deny decision, records decisions in observability tooling, and denies a request when a provider cannot be reached, times out or returns an error.",
+          "why": "A gateway-level policy point lets security teams govern many agents with one control instead of wiring checks into each agent separately."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "Cloudflare",
+          "headline": "Cloudflare resolves elevated errors creating Workers with static assets",
+          "id": "brief-2026-12-25-06",
+          "source_date": "2026-12-24",
+          "sources": [
+            {
+              "label": "Cloudflare Status: Elevated errors when creating Workers with static assets",
+              "url": "https://www.cloudflarestatus.com/incidents/hv3mif375if3"
+            }
+          ],
+          "summary": "Cloudflare reported elevated error rates on December 24 for requests to create a Worker with static assets or upload static assets, starting its investigation at 02:15 UTC. The company said it had identified the issue and was implementing a fix at 02:19 UTC. Cloudflare marked the incident resolved at 02:36 UTC.",
+          "why": "Static-asset deployment errors block release pipelines even when already deployed Workers keep serving traffic."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "Microsoft",
+          "headline": "Microsoft warns of unpatched SMB signing flaw in Windows 11 and Windows Server",
+          "id": "brief-2026-12-25-07",
+          "source_date": "2026-12-24",
+          "sources": [
+            {
+              "label": "The Hacker News: Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+              "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+            },
+            {
+              "label": "BleepingComputer: Microsoft shares mitigations for unpatched Windows SMB flaw",
+              "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+            }
+          ],
+          "summary": "Microsoft warned that an unpatched flaw in SMB signing, tracked as CVE-2026-126983 and rated 7.4 on the CVSS scale, affects five Windows 11 releases from 23H2 through 26H2 and Windows Server 2022 and 2025. An attacker able to intercept a session signed with AES-GMAC could forge session traffic and read, change or delete files the signed-in user can access, without an account on the server. Microsoft said it is developing a security update, listed temporary options including requiring SMB encryption, and said the flaw was publicly disclosed but had not been exploited when the advisory was published.",
+          "why": "SMB signing is a default protection on current Windows editions, so a nonce-reuse flaw in the protocol affects file-sharing trust across mixed Windows and Linux estates."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "PaperCut",
+          "headline": "PaperCut warns of AI-assisted attacks on internet-facing NG and MF servers",
+          "id": "brief-2026-12-25-08",
+          "source_date": "2026-12-24",
+          "sources": [
+            {
+              "label": "BleepingComputer: PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+              "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+            },
+            {
+              "label": "The Hacker News: PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+              "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+            }
+          ],
+          "summary": "PaperCut said complex AI-generated multi-step attacks are being developed and used against internet-facing PaperCut NG and MF servers, and that it is aware of targeted exploitation. In a December 24 advisory, the company said versions 26.0.8 and 25.0.15 are scheduled for release on December 28 at 23:00 UTC, that recently released versions 26.0.7 and 25.0.14 are affected, and that fixes cannot be backported to version 24 or earlier. Until fixes are available, PaperCut urged administrators to block internet access to the servers, check for signs of compromise and prepare to apply the updates.",
+          "why": "Patch timing is now part of the exposure window, with the vendor warning that automated reverse engineering of fixes can happen within 24 to 48 hours."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "KFC Japan",
+          "headline": "KFC Japan discloses breach at cloud analytics provider covering up to 17.45 million app members",
+          "id": "brief-2026-12-25-09",
+          "source_date": "2026-12-24",
+          "sources": [
+            {
+              "label": "BleepingComputer: KFC Japan warns of data breach affecting up to 17.45 million customers",
+              "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+            }
+          ],
+          "summary": "KFC Japan disclosed that a third party accessed a cloud-based data analytics service it uses on December 18, 2026, and carried out unauthorised data extraction operations on customer personal information. The company said records under investigation cover up to about 17.45 million app members and may include membership numbers, names, telephone numbers, dates of birth, email addresses and KFC card numbers and PINs, while the confirmed number affected has not been determined. KFC Japan said it blocked the access route, suspended certain prepaid card functions, reported the incident to Japan’s Personal Information Protection Commission, and does not store credit card numbers.",
+          "why": "Analytics copies of customer data carry the same breach impact as production systems, so vendor access to member records needs production-grade controls."
+        },
+        {
+          "category": "Industry",
+          "company": "Cloudflare",
+          "headline": "Cloudflare resolves increased HTTP 522 errors in Frankfurt",
+          "id": "brief-2026-12-25-10",
+          "source_date": "2026-12-24",
+          "sources": [
+            {
+              "label": "Cloudflare Status: Increased HTTP 522 Errors in Frankfurt, Germany",
+              "url": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3"
+            }
+          ],
+          "summary": "Cloudflare reported an increased level of HTTP 522 errors from Frankfurt, Germany, on December 24, identifying the issue at 09:28 UTC. The company said a fix had been implemented and it was monitoring results at 09:40 UTC. Cloudflare marked the incident resolved at 10:04 UTC.",
+          "why": "Regional edge errors show up as origin connection failures for customers in that metro, even when the wider network stays up."
+        },
+        {
+          "category": "Policy",
+          "company": "Ministry of Electronics and Information Technology, India",
+          "headline": "India opens consultation on a regulatory framework for artificial intelligence",
+          "id": "brief-2026-12-25-11",
+          "source_date": "2026-12-24",
+          "sources": [
+            {
+              "label": "MyGov InnovateIndia: Consultation Paper on Regulatory Framework for Artificial Intelligence in India",
+              "url": "https://innovateindia.mygov.in/ai-consultation/"
+            }
+          ],
+          "summary": "The Ministry of Electronics and Information Technology opened a consultation on December 24, 2026, on a regulatory framework for artificial intelligence in India, with the MyGov page listing a submission window from December 24, 2026, to January 31, 2027. The ministry invited comments from government departments, regulators, industry, AI developers and deployers, start-ups, civil society, academia, experts, consumer groups and the public. The consultation page lists options including enabling initiatives, voluntary standards, targeted legal amendments, sector-specific safeguards and AI-specific legislation, and names accountability, safeguards for AI-assisted decisions, oversight of highly capable and autonomous systems and remedies as open questions.",
+          "why": "The consultation record shows which duties India is examining for AI developers and deployers, including accountability across the value chain and oversight of autonomous systems."
+        }
+      ]
     }
   ]
 }
