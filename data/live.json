@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T16:04:18+05:30",
-  "next_update": "2026-12-26T18:00:00+05:30",
+  "updated": "2026-12-27T00:14:00+05:30",
+  "next_update": "2026-12-27T02:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -20,6 +20,62 @@
         {
           "label": "The Economic Times, reporting IANS",
           "url": "https://economictimes.indiatimes.com/news/india/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/articleshow/137054137.cms"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-26-02",
+      "published": "2026-12-26T14:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Blackboard",
+      "headline": "Blackboard takes its learning system offline worldwide over a security incident",
+      "what": "Blackboard said on Saturday that it is investigating a security incident affecting Blackboard LMS and has taken the learning management system offline as a precaution while it works to restore service safely. The company listed the incident as affecting its global software as a service platform. In a later Saturday update, Blackboard said the investigation remained ongoing and that it had made progress investigating and remediating the security issue that led to the shutdown. It did not give a restoration time, a cause, or a statement on whether data was accessed.",
+      "why": "Blackboard LMS is used by universities and colleges for courses and teaching material, so a global precautionary shutdown affects institutions in several regions at once and tests how quickly a vendor can verify safety before restoring a system that holds course and student activity.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Blackboard status page",
+          "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-26-03",
+      "published": "2026-12-26T20:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Rogers Communications",
+      "headline": "Rogers says intruder may have accessed internet and television customer details",
+      "what": "Rogers Communications said on Saturday that a third party gained unauthorised access to an internal system used by employees serving internet and television customers in Ontario, New Brunswick and Newfoundland and Labrador. The company said names, addresses, email addresses, phone numbers and account numbers may have been accessed. It said credit card numbers, other financial information, dates of birth and passwords were not involved. Rogers said it identified the incident on 20 December, secured the platform, began an investigation and engaged law enforcement. It has not said how many customers are affected.",
+      "why": "Contact details combined with account numbers can make fraudulent calls and messages appear genuine, so the unknown customer count and the six days between detection and public disclosure are the main points to watch in a major Canadian telecom incident.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-2026-12-26/"
+        },
+        {
+          "label": "The Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/canadian-media-company-rogers-communication-hacked-heres-what-we-know-about-it/articleshow/137068685.cms"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-26-04",
+      "published": "2026-12-26T22:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Orlando Health",
+      "headline": "Orlando Health says cyberattack using an AI enabled tool is believed contained",
+      "what": "Orlando Health said on Saturday that it believes a cyberattack against its systems is contained and that it is working with consultants to verify that systems are secure before planning restoration with application vendors, including Epic. The Florida health system took select technology systems offline on the evening of 20 December and said it was defending against Artex, which it described as an AI enabled hacking tool. Emergency rooms in Florida remained open, some MyChart features had returned, and appointment scheduling, bill payment and prescription refill requests were still unavailable. The organisation has not said how access was gained or whether patient or employee data was accessed.",
+      "why": "A week of disrupted hospital systems, with staff using paper processes, shows the operational effect of attacks built with AI enabled tooling on healthcare, and the verification step before restoration will determine whether electronic health records can return safely.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Orlando Health",
+          "url": "https://www.orlandohealth.com/updates"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
         }
       ]
     }
