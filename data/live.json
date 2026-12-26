@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-26T08:00:15+05:30",
-  "next_update": "2026-12-26T10:00:00+05:30",
+  "updated": "2026-12-26T12:25:29+05:30",
+  "next_update": "2026-12-26T14:00:00+05:30",
   "delay_hours": 2,
-  "items": []
+  "items": [
+    {
+      "id": "live-2026-12-26-01",
+      "published": "2026-12-26T10:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Government of Rajasthan",
+      "headline": "Rajasthan government websites remain offline after suspected ransomware threat",
+      "what": "Several Rajasthan government websites remained inaccessible on Saturday morning, two days after portals were taken offline as a precaution following detection of a suspected ransomware threat. Sites still down included the state government main portal, the Chief Minister Office, the Finance Department, the State Assembly and the State Election Commission, along with district administration sites including Jaipur and Jodhpur. The state information technology department said more than 300 services at the Bhamashah State Data Centre were running, major citizen services such as e-Mitra, SSO, Jan Aadhaar and e-PDS were operational, and websites were being restored in phases after security checks, with system logs shared with CERT-In and no timeline given for full restoration.",
+      "why": "A precautionary shutdown lasting into a third day across state and district portals shows how a suspected ransomware threat can disrupt government web presence even when core citizen services stay up, and the phased restoration with CERT-In analysis will indicate whether the threat reached production systems.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Moneycontrol, reporting PTI",
+          "url": "https://www.moneycontrol.com/city/rajasthan-govt-websites-down-cm-office-finance-dept-portals-hit-amid-suspected-ransomware-threat-article-14111566.html"
+        },
+        {
+          "label": "The Economic Times, reporting IANS",
+          "url": "https://economictimes.indiatimes.com/news/india/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/articleshow/137054137.cms"
+        }
+      ]
+    }
+  ]
 }
