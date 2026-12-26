@@ -4,8 +4,17 @@
     <title>Signal Brief · Industry</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 01:32:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:28:54 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/industry.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Coinbase says deposit bug was exploited to take corporate cash on Christmas Day</title>
+      <link>https://signal.luzovi.com/brief/2026-12-26/10/</link>
+      <guid isPermaLink="false">brief-2026-12-26-10</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>Coinbase said attackers exploited a bug in its deposit processing on December 25 to take what it called a small amount of corporate cash, and that the bug has been patched. The exchange said there was no access to its systems or accounts and that customer funds were not affected, and it has not released technical details of the failure. Blockchain trackers flagged unusual withdrawals of about 85.6 million dollars in the same period, which Coinbase has not confirmed are connected to the bug. Why it matters for tech: Deposit crediting logic can cost a platform its own money without any account compromise, which makes reconciliation controls part of security monitoring.</description>
+      <content:encoded><![CDATA[<p>Coinbase said attackers exploited a bug in its deposit processing on December 25 to take what it called a small amount of corporate cash, and that the bug has been patched. The exchange said there was no access to its systems or accounts and that customer funds were not affected, and it has not released technical details of the failure. Blockchain trackers flagged unusual withdrawals of about 85.6 million dollars in the same period, which Coinbase has not confirmed are connected to the bug.</p><p><strong>Why it matters for tech:</strong> Deposit crediting logic can cost a platform its own money without any account compromise, which makes reconciliation controls part of security monitoring.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html">The Hacker News: Hackers exploit Coinbase deposit processing bug to steal corporate funds</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Cloudflare resolves increased HTTP 522 errors in Frankfurt</title>
       <link>https://signal.luzovi.com/brief/2026-12-25/10/</link>

@@ -4,8 +4,26 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 01:32:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:28:54 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Rabbit rebuilds the R1 as a voice remote for agents on up to 20 computers</title>
+      <link>https://signal.luzovi.com/brief/2026-12-26/01/</link>
+      <guid isPermaLink="false">brief-2026-12-26-01</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Rabbit has brought its OS3 software to the R1 handheld, turning the device into a voice interface for agents running on a user's own computers rather than a standalone assistant. An account can connect up to 20 devices, each agent working with that machine's files and apps, while the R1 can also run small apps created from prompts and sketches. Chief executive Jesse Lyu put standby battery life at 30 to 40 hours, up from about six hours at launch, and said only limited R1 inventory remains. Why it matters for tech: The redesign moves the agent onto machines the user already owns and makes the handheld a controller, a different split of hardware, cloud models and local file access.</description>
+      <content:encoded><![CDATA[<p>Rabbit has brought its OS3 software to the R1 handheld, turning the device into a voice interface for agents running on a user's own computers rather than a standalone assistant. An account can connect up to 20 devices, each agent working with that machine's files and apps, while the R1 can also run small apps created from prompts and sketches. Chief executive Jesse Lyu put standby battery life at 30 to 40 hours, up from about six hours at launch, and said only limited R1 inventory remains.</p><p><strong>Why it matters for tech:</strong> The redesign moves the agent onto machines the user already owns and makes the handheld a controller, a different split of hardware, cloud models and local file access.</p><p>Source: </p><ul><li><a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">The Verge: Rabbit R1 gets a rebirth with OS3 software overhaul</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tencent releases Hy4.1 flash open weights with 220 billion parameters</title>
+      <link>https://signal.luzovi.com/brief/2026-12-26/02/</link>
+      <guid isPermaLink="false">brief-2026-12-26-02</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Tencent released Hy4.1 flash as open weights in full-precision and INT4 versions, describing a multimodal model with 220 billion total parameters, about 12 billion active per token and a context window of about one million tokens. The model card reports a 74.9 percent task success rate on the OSWorld 2.1 computer-use test, 6.8 points above Hy4 flash, and notes that multi-app coordination and specialised professional workflows still need improvement. The weights are distributed under the Tencent Hy License rather than a standard Apache or MIT licence. Why it matters for tech: Open weights at this size still need server-class hardware to run, so the licence terms and serving cost decide who can use the model in practice.</description>
+      <content:encoded><![CDATA[<p>Tencent released Hy4.1 flash as open weights in full-precision and INT4 versions, describing a multimodal model with 220 billion total parameters, about 12 billion active per token and a context window of about one million tokens. The model card reports a 74.9 percent task success rate on the OSWorld 2.1 computer-use test, 6.8 points above Hy4 flash, and notes that multi-app coordination and specialised professional workflows still need improvement. The weights are distributed under the Tencent Hy License rather than a standard Apache or MIT licence.</p><p><strong>Why it matters for tech:</strong> Open weights at this size still need server-class hardware to run, so the licence terms and serving cost decide who can use the model in practice.</p><p>Source: </p><ul><li><a href="https://huggingface.co/tencent/Hy4.1-flash">Tencent: Hy4.1 flash model card on Hugging Face</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>OpenAI resumes internal EIM-1 use under tighter conditions after agent incident</title>
       <link>https://signal.luzovi.com/brief/2026-12-25/01/</link>

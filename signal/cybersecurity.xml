@@ -4,8 +4,35 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 01:32:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:28:54 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Google finds year-old anacron backdoor in Debian and Ubuntu packages</title>
+      <link>https://signal.luzovi.com/brief/2026-12-26/07/</link>
+      <guid isPermaLink="false">brief-2026-12-26-07</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Google security researcher Charlie Schaezlein reported a backdoor in Debian's anacron job scheduler affecting versions 2.3-46 through 2.3-53, inserted in a December 16, 2025 commit. The code runs a preselected 4 kilobyte payload matching a specific SHA-256 hash with root privileges when a matching file appears in the temporary directory, and the flaw is tracked as CVE-2026-159651 with a CVSS score of 7.0. Debian reverted the code in version 2.3-53.1, and Ubuntu addressed it in 2.3-50ubuntu1.1 for Ubuntu 26.10. Why it matters for tech: A trusted system package carried hidden code for about a year, which puts package audits and prompt updates on the same footing as patching known flaws.</description>
+      <content:encoded><![CDATA[<p>Google security researcher Charlie Schaezlein reported a backdoor in Debian's anacron job scheduler affecting versions 2.3-46 through 2.3-53, inserted in a December 16, 2025 commit. The code runs a preselected 4 kilobyte payload matching a specific SHA-256 hash with root privileges when a matching file appears in the temporary directory, and the flaw is tracked as CVE-2026-159651 with a CVSS score of 7.0. Debian reverted the code in version 2.3-53.1, and Ubuntu addressed it in 2.3-50ubuntu1.1 for Ubuntu 26.10.</p><p><strong>Why it matters for tech:</strong> A trusted system package carried hidden code for about a year, which puts package audits and prompt updates on the same footing as patching known flaws.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html">The Hacker News: Google uncovers Linux backdoor hidden in anacron package</a></li><li><a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/">BleepingComputer: Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>iOS certificate flaw let nearby attackers open AirDrop files without a tap</title>
+      <link>https://signal.luzovi.com/brief/2026-12-26/08/</link>
+      <guid isPermaLink="false">brief-2026-12-26-08</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Security firm Calif reported that a certificate flaw in Apple's build of the BoringSSL library let a nearby attacker pose as an iPhone's owner over AirDrop and deliver a file that opened automatically, even with AirDrop set to contacts only. Apple fixed the flaw, tracked as CVE-2026-114015, in iOS 27.3.1 and in updates for older devices and other platforms. The firm said no reports of attacks using the technique had surfaced in public sources, and recommended updating every device signed in to the same Apple Account. Why it matters for tech: Automatic acceptance for same-account devices turned an identity-check bug into a no-tap delivery route, so identity handling in sharing features needs the same scrutiny as network-facing code.</description>
+      <content:encoded><![CDATA[<p>Security firm Calif reported that a certificate flaw in Apple's build of the BoringSSL library let a nearby attacker pose as an iPhone's owner over AirDrop and deliver a file that opened automatically, even with AirDrop set to contacts only. Apple fixed the flaw, tracked as CVE-2026-114015, in iOS 27.3.1 and in updates for older devices and other platforms. The firm said no reports of attacks using the technique had surfaced in public sources, and recommended updating every device signed in to the same Apple Account.</p><p><strong>Why it matters for tech:</strong> Automatic acceptance for same-account devices turned an identity-check bug into a no-tap delivery route, so identity handling in sharing features needs the same scrutiny as network-facing code.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html">The Hacker News: iOS certificate flaw could let nearby attackers force iPhones to open AirDrop PDFs</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Three wolfSSL client-certificate bypasses patched with no CVEs assigned</title>
+      <link>https://signal.luzovi.com/brief/2026-12-26/09/</link>
+      <guid isPermaLink="false">brief-2026-12-26-09</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Researcher Abhinav Agarwal disclosed three ways to bypass client-certificate authentication in wolfSSL, tested with nginx configured to require and verify client certificates. Two flaws were fixed in wolfSSL 5.9.4 and the third in 5.9.6, but none of the three carries a dedicated CVE identifier in the project's release notes or advisory index. The report advises moving affected services to 5.9.6 or a build containing all three changes and rebuilding applications that link the library statically. Why it matters for tech: Teams that track fixes by CVE alone would miss authentication changes, so release-note review matters for TLS libraries used in mutual TLS.</description>
+      <content:encoded><![CDATA[<p>Researcher Abhinav Agarwal disclosed three ways to bypass client-certificate authentication in wolfSSL, tested with nginx configured to require and verify client certificates. Two flaws were fixed in wolfSSL 5.9.4 and the third in 5.9.6, but none of the three carries a dedicated CVE identifier in the project's release notes or advisory index. The report advises moving affected services to 5.9.6 or a build containing all three changes and rebuilding applications that link the library statically.</p><p><strong>Why it matters for tech:</strong> Teams that track fixes by CVE alone would miss authentication changes, so release-note review matters for TLS libraries used in mutual TLS.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html">The Hacker News: Researcher finds 3 wolfSSL client certificate bypasses</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Microsoft warns of unpatched SMB signing flaw in Windows 11 and Windows Server</title>
       <link>https://signal.luzovi.com/brief/2026-12-25/07/</link>

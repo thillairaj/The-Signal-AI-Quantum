@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 01:32:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:28:54 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Leaked Adoptium key signs altered Temurin 17 listing and download API goes offline</title>
+      <link>https://signal.luzovi.com/brief/2026-12-26/05/</link>
+      <guid isPermaLink="false">brief-2026-12-26-05</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Eclipse Adoptium confirmed a security incident after a bot account briefly pointed the marketplace download link for a Linux build of Temurin 17 at an outside host, with signatures that verify against the project's marketplace signing key. Researchers said the key and other CI secrets had been printed into public GitHub Actions logs in a form log masking does not recognise, and found no Temurin release file changed. Adoptium said it rotated all affected secrets and took its download API offline while it verifies build systems and releases, with no restoration timeline given. Why it matters for tech: A signed listing can still misdirect downloads, so checksum verification and secret handling in CI logs both matter for Java build pipelines.</description>
+      <content:encoded><![CDATA[<p>Eclipse Adoptium confirmed a security incident after a bot account briefly pointed the marketplace download link for a Linux build of Temurin 17 at an outside host, with signatures that verify against the project's marketplace signing key. Researchers said the key and other CI secrets had been printed into public GitHub Actions logs in a form log masking does not recognise, and found no Temurin release file changed. Adoptium said it rotated all affected secrets and took its download API offline while it verifies build systems and releases, with no restoration timeline given.</p><p><strong>Why it matters for tech:</strong> A signed listing can still misdirect downloads, so checksum verification and secret handling in CI logs both matter for Java build pipelines.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html">The Hacker News: Leaked Adoptium key used to sign Temurin 17 marketplace listing</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Adminer 6.3.4 fixes pre-authentication code execution while Docker image lags</title>
+      <link>https://signal.luzovi.com/brief/2026-12-26/06/</link>
+      <guid isPermaLink="false">brief-2026-12-26-06</guid>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Adminer released version 6.3.4 to close a flaw, rated 9.8 out of 10 by its maintainer, that let a visitor without an account run code on the web server through the PostgreSQL connection code on the login page. Every release through 6.3.3 is in the affected range, and the advisory includes a working proof of concept, though no attacks on real installations had been publicly reported. At the time of reporting, the official Docker image's latest tag still pointed at the affected 6.3.2 release. Why it matters for tech: Container users who pull the latest tag can stay exposed after a fix exists, so the version inside the running container is the check that counts.</description>
+      <content:encoded><![CDATA[<p>Adminer released version 6.3.4 to close a flaw, rated 9.8 out of 10 by its maintainer, that let a visitor without an account run code on the web server through the PostgreSQL connection code on the login page. Every release through 6.3.3 is in the affected range, and the advisory includes a working proof of concept, though no attacks on real installations had been publicly reported. At the time of reporting, the official Docker image's latest tag still pointed at the affected 6.3.2 release.</p><p><strong>Why it matters for tech:</strong> Container users who pull the latest tag can stay exposed after a fix exists, so the version inside the running container is the check that counts.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html">The Hacker News: Adminer fixes critical pre-auth RCE flaw</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>AWS AgentCore policy can call third-party guardrail providers before agent actions</title>
       <link>https://signal.luzovi.com/brief/2026-12-25/05/</link>
