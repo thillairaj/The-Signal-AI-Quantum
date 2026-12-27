@@ -1,48 +1,8 @@
 {
-  "updated": "2026-12-27T16:00:32+05:30",
-  "next_update": "2026-12-27T18:00:00+05:30",
+  "updated": "2026-12-28T00:01:30+05:30",
+  "next_update": "2026-12-28T02:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-26-03",
-      "published": "2026-12-26T20:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Rogers Communications",
-      "headline": "Rogers says intruder may have accessed internet and television customer details",
-      "what": "Rogers Communications said on Saturday that a third party gained unauthorised access to an internal system used by employees serving internet and television customers in Ontario, New Brunswick and Newfoundland and Labrador. The company said names, addresses, email addresses, phone numbers and account numbers may have been accessed. It said credit card numbers, other financial information, dates of birth and passwords were not involved. Rogers said it identified the incident on 20 December, secured the platform, began an investigation and engaged law enforcement. It has not said how many customers are affected.",
-      "why": "Contact details combined with account numbers can make fraudulent calls and messages appear genuine, so the unknown customer count and the six days between detection and public disclosure are the main points to watch in a major Canadian telecom incident.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-2026-12-26/"
-        },
-        {
-          "label": "The Economic Times",
-          "url": "https://economictimes.indiatimes.com/news/international/world-news/canadian-media-company-rogers-communication-hacked-heres-what-we-know-about-it/articleshow/137068685.cms"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-26-04",
-      "published": "2026-12-26T22:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Orlando Health",
-      "headline": "Orlando Health says cyberattack using an AI enabled tool is believed contained",
-      "what": "Orlando Health said on Saturday that it believes a cyberattack against its systems is contained and that it is working with consultants to verify that systems are secure before planning restoration with application vendors, including Epic. The Florida health system took select technology systems offline on the evening of 20 December and said it was defending against Artex, which it described as an AI enabled hacking tool. Emergency rooms in Florida remained open, some MyChart features had returned, and appointment scheduling, bill payment and prescription refill requests were still unavailable. The organisation has not said how access was gained or whether patient or employee data was accessed.",
-      "why": "A week of disrupted hospital systems, with staff using paper processes, shows the operational effect of attacks built with AI enabled tooling on healthcare, and the verification step before restoration will determine whether electronic health records can return safely.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Orlando Health",
-          "url": "https://www.orlandohealth.com/updates"
-        },
-        {
-          "label": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-27-01",
       "published": "2026-12-27T02:00:00+05:30",
@@ -92,6 +52,22 @@
         {
           "label": "Reuters, reporting Caixin",
           "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-27-05",
+      "published": "2026-12-27T22:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Blackboard",
+      "headline": "Blackboard says restoration of its learning system will begin later on Sunday",
+      "what": "Blackboard said in an update posted at 23:36 IST on Sunday that it has completed the initial phase of its investigation and is close to finishing the remediation steps needed before service restoration can begin. It said restoration would begin later on Sunday, United States time, and that services are expected to become available over 24 to 36 hours for most customers. Some customers will need to change their configuration before access returns, and Blackboard said it is contacting both the limited number of customers directly affected and other customers and partners who need those changes. The learning management system had been offline for about 35 hours at the time of the update, after Blackboard took it offline on Saturday over unauthorised access. The company said the shutdown let it limit the effect of that access, assess its scope, fix vulnerabilities and contact directly affected customers, and that its next update would give more detail on the incident and a more specific restoration timeline.",
+      "why": "The update gives institutions their first restoration window after a weekend without the system, but a phased return over one to two days, with configuration changes for some customers, means access will not return at the same time everywhere. The promised detail on the incident is also the first chance to learn how far the unauthorised access reached and whether customer information was involved.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Blackboard status page",
+          "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
         }
       ]
     }
