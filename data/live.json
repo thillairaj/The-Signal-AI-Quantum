@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T04:01:00+05:30",
-  "next_update": "2026-12-27T06:00:00+05:30",
+  "updated": "2026-12-27T08:01:29+05:30",
+  "next_update": "2026-12-27T10:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -92,6 +92,26 @@
         {
           "label": "Blackboard status page",
           "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-27-02",
+      "published": "2026-12-27T04:00:00+05:30",
+      "category": "Industry",
+      "company": "SK hynix",
+      "headline": "SK hynix starts mass production of eight layer HBM4E memory for AI systems",
+      "what": "SK hynix said on Sunday that it has completed development of HBM4E, its next generation high bandwidth memory for AI, and has started mass production earlier than its original schedule for early next year. The product entering production is the eight layer version, which stacks eight 32 gigabit DRAM dies for 32 gigabytes of capacity. The company said it transfers data at more than 16 gigabits per second per pin and improves power efficiency by more than 20 percent compared with HBM4, using sixth generation 10 nanometre class DRAM, a 12 nanometre base die and advanced packaging. SK hynix said the early start lets it supply production grade units to multiple global customers for qualification and system optimisation, but it did not specify when supply to major customers would begin. An Omdia analyst told Reuters the early output appears aimed at qualification samples, with larger volume depending on the timing of a later version of Nvidia Vera Rubin Ultra, likely from the second half of next year.",
+      "why": "High bandwidth memory sits beside AI processors in data centres and its supply can limit how many AI systems customers can build, so a new generation entering production ahead of schedule matters for accelerator supply. SK hynix has been the dominant supplier, including to Nvidia, while Samsung Electronics has been narrowing the gap, so early customer qualification for HBM4E will help decide which supplier holds the next round of AI memory orders.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "SK hynix via PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
         }
       ]
     }
