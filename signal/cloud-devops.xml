@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 01:28:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:31:25 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>GitHub secret scanning now blocks Anthropic OAuth tokens on push by default</title>
+      <link>https://signal.luzovi.com/brief/2026-12-27/05/</link>
+      <guid isPermaLink="false">brief-2026-12-27-05</guid>
+      <pubDate>Sun, 27 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>GitHub added secret scanning detectors for Anthropic OAuth access tokens, refresh tokens and client secrets, alongside Baseten API keys, LogicMonitor SCIM tokens and Stone Pagamentos transactional API keys. Where push protection is enabled, commits containing the three Anthropic OAuth secret types are now blocked by default, and Baseten keys found in public repositories are reported to Baseten for revocation or rotation. The detectors are free for public repositories and available to organisation-owned private and internal repositories with GitHub Secret Protection. Why it matters for tech: Coding-agent credentials are now treated like cloud keys at the point of push, which closes a common leak path for teams wiring AI tools into repositories.</description>
+      <content:encoded><![CDATA[<p>GitHub added secret scanning detectors for Anthropic OAuth access tokens, refresh tokens and client secrets, alongside Baseten API keys, LogicMonitor SCIM tokens and Stone Pagamentos transactional API keys. Where push protection is enabled, commits containing the three Anthropic OAuth secret types are now blocked by default, and Baseten keys found in public repositories are reported to Baseten for revocation or rotation. The detectors are free for public repositories and available to organisation-owned private and internal repositories with GitHub Secret Protection.</p><p><strong>Why it matters for tech:</strong> Coding-agent credentials are now treated like cloud keys at the point of push, which closes a common leak path for teams wiring AI tools into repositories.</p><p>Source: </p><ul><li><a href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/">GitHub Changelog: Secret scanning adds Anthropic and Baseten detectors</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cloudflare dashboard was unavailable for some users for 34 minutes on Saturday night</title>
+      <link>https://signal.luzovi.com/brief/2026-12-27/06/</link>
+      <guid isPermaLink="false">brief-2026-12-27-06</guid>
+      <pubDate>Sun, 27 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Cloudflare reported that some users were unable to load its dashboard from 21:54 UTC on 26 December, while data plane traffic was not impacted. A fix was implemented by 22:18 UTC and the incident was marked resolved at 22:28 UTC. The status page gives no root cause for the dashboard failure. Why it matters for tech: A control-plane outage with the data plane unaffected is a useful reminder to separate dashboard access from traffic health in incident runbooks and status checks.</description>
+      <content:encoded><![CDATA[<p>Cloudflare reported that some users were unable to load its dashboard from 21:54 UTC on 26 December, while data plane traffic was not impacted. A fix was implemented by 22:18 UTC and the incident was marked resolved at 22:28 UTC. The status page gives no root cause for the dashboard failure.</p><p><strong>Why it matters for tech:</strong> A control-plane outage with the data plane unaffected is a useful reminder to separate dashboard access from traffic health in incident runbooks and status checks.</p><p>Source: </p><ul><li><a href="https://www.cloudflarestatus.com/incidents/51k7cxbjprwx">Cloudflare Status: Dashboard unavailable for some users</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Leaked Adoptium key signs altered Temurin 17 listing and download API goes offline</title>
       <link>https://signal.luzovi.com/brief/2026-12-26/05/</link>
