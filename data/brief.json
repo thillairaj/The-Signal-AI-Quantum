@@ -10557,6 +10557,196 @@
           "why": "Government identity cards and shared government cloud systems are concrete inventories where post-quantum migration planning has to start with locating cryptography in use."
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "category": "AI",
+          "company": "Google DeepMind",
+          "headline": "Google DeepMind adds Gemini safeguards against breaking widely used cryptography",
+          "id": "brief-2026-12-28-01",
+          "source_date": "2026-12-27",
+          "sources": [
+            {
+              "label": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            }
+          ],
+          "summary": "Google DeepMind said it has started rolling out dedicated cryptanalysis safeguards on Gemini Carbon and Neon, aimed at preventing use of the models to break widely used cryptographic schemes, weaken hardness assumptions, or narrow complexity gaps in ways that affect cryptography. It said its Generative AI Prohibited Use Policy is being updated to state the ban more explicitly, following the 2 December advisory from the NSA, CISA and the Office of the National Cyber Director urging faster migration to post-quantum encryption. Defensive work remains allowed, including porting code to post-quantum cryptography, security reviews and textbook study, and Google acknowledged the guardrails can occasionally refuse legitimate requests.",
+          "why": "Model-level refusals now sit alongside migration work, so security teams using Gemini for cryptography tasks need to test where defensive requests fall."
+        },
+        {
+          "category": "AI",
+          "company": "OpenAI",
+          "headline": "OpenAI manuscripts claim full Birch and Swinnerton-Dyer formula for abelian varieties",
+          "id": "brief-2026-12-28-02",
+          "source_date": "2026-12-25",
+          "sources": [
+            {
+              "label": "OpenAI math repository: history, 25 December 2026",
+              "url": "https://github.com/openai/math/blob/main/history.md"
+            },
+            {
+              "label": "OpenAI math repository",
+              "url": "https://github.com/openai/math"
+            }
+          ],
+          "summary": "Eight manuscripts dated 25 December in OpenAI’s public math repository claim a proof that, for every abelian variety over a number field, the leading coefficient of its L-function at 1 equals the value predicted by the Birch and Swinnerton-Dyer conjecture and the order of vanishing equals the Mordell–Weil rank. The set includes four papers on synthetic arithmetic cohomology and a separate strong-form manuscript for elliptic curves over the rational numbers. OpenAI describes the collection, produced by an unnamed internal model, as raw research data rather than polished academic papers, and notes some unformalised results could have issues.",
+          "why": "A claimed proof at this scale, released as manuscripts with formalisation artifacts, gives mathematicians concrete material to check rather than a benchmark score to take on trust."
+        },
+        {
+          "category": "Quantum",
+          "company": "Waseda University",
+          "headline": "Waseda team couples an average of 155 atoms to one optical nanofibre",
+          "id": "brief-2026-12-28-03",
+          "source_date": "2026-12-26",
+          "sources": [
+            {
+              "label": "Quantum Computing Report: Waseda, RIKEN and NICT couple atoms to a nanofiber",
+              "url": "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber/"
+            },
+            {
+              "label": "Waseda University: Over 100 individually addressable atoms in a fiber-optic quantum interface",
+              "url": "https://www.waseda.jp/top/en/news/90518"
+            }
+          ],
+          "summary": "Researchers at Waseda University, RIKEN and Japan’s National Institute of Information and Communications Technology coupled an average of 155 individually addressable cesium atoms to a single 310-nanometre optical nanofibre, using 200 optical tweezer traps spaced 5 micrometres apart. Scanning a focused laser across the sites selectively excited individual atoms, whose emitted photons coupled into the fibre, and atoms stayed trapped for up to 460 milliseconds with a thinner 280-nanometre fibre without active cooling. The work was published in Science Advances on 16 December, Quantum Computing Report reported on 26 December.",
+          "why": "Individually accessible atoms sharing one fibre channel are a building block for quantum network nodes that store information in atoms and move it with photons."
+        },
+        {
+          "category": "Quantum",
+          "company": "Ruby",
+          "headline": "Ruby 4.1 extends post-quantum cryptography across its standard libraries",
+          "id": "brief-2026-12-28-04",
+          "source_date": "2026-12-25",
+          "sources": [
+            {
+              "label": "Ruby: Ruby 4.1.0 released",
+              "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"
+            }
+          ],
+          "summary": "Ruby 4.1.0, released on 25 December, extends post-quantum cryptography support across the standard libraries, including default and bundled gems, building on existing OpenSSL support for ML-KEM, ML-DSA and SLH-DSA when built against OpenSSL 3.5 or later. The openssl library adds encapsulate and decapsulate methods for key encapsulation mechanisms such as ML-KEM, RubyGems signing keys created with gem cert --build now default to ML-DSA-65 with an RSA fallback, and dRuby supports post-quantum key exchange over drbssl. Use of the algorithms remains optional, and classical algorithms still work.",
+          "why": "Package signing and language-level libraries are places where post-quantum migration becomes a default setting rather than a custom project for each application team."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "Microsoft Azure",
+          "headline": "Microsoft review says 57 Azure regions saw some impact in 13 December storage failure",
+          "id": "brief-2026-12-28-05",
+          "source_date": "2026-12-27",
+          "sources": [
+            {
+              "label": "Microsoft Azure status history: 13 December 2026 storage incident review",
+              "url": "https://azure.status.microsoft/status/history"
+            }
+          ],
+          "summary": "Microsoft’s expanded review of the 13 December Azure Storage failure says 57 public regions experienced some impact, while no more than 10 percent of storage nodes in any one region were affected. It says an internal authorised security scan triggered a latent defect in the Host Agent that manages server health, and the platform then took affected servers offline until the agent was reset, with more than 99.9 percent of affected data access restored by 04:30 UTC on 14 December and the remainder by 11:55 UTC. Microsoft said customer data durability was not at risk, the scan had been treated as an operational security assessment rather than a software deployment, and progressive rollout safeguards have since been extended to security scans.",
+          "why": "Treating security scans with the same staged rollout discipline as deployments is a concrete control for platform teams whose own tooling can trigger fleet-wide failures."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "Cloudflare",
+          "headline": "Cloudflare dashboard unavailable for some users for 73 minutes on Sunday night",
+          "id": "brief-2026-12-28-06",
+          "source_date": "2026-12-27",
+          "sources": [
+            {
+              "label": "Cloudflare Status: Dashboard unavailable for some users, 27 December",
+              "url": "https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p"
+            },
+            {
+              "label": "Cloudflare Status: Dashboard unavailable for some users, 26 December",
+              "url": "https://www.cloudflarestatus.com/incidents/51k7cxbjprwx"
+            }
+          ],
+          "summary": "Cloudflare reported that some users were unable to load its dashboard from 21:22 UTC on 27 December, while data plane traffic was not impacted. The incident was marked resolved at 22:35 UTC, 73 minutes after it started, and the status page gives no root cause. A similar dashboard incident the previous night ran from 21:54 UTC to 22:28 UTC on 26 December, also with the data plane unaffected.",
+          "why": "A repeat control-plane outage on consecutive nights, with traffic unaffected, is a prompt to keep dashboard access and data-plane health as separate signals in runbooks."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "Chinese third-party payment firms",
+          "headline": "AI-assisted attacks breach settlement accounts at more than 50 Chinese payment firms",
+          "id": "brief-2026-12-28-07",
+          "source_date": "2026-12-27",
+          "sources": [
+            {
+              "label": "Reuters, reporting Caixin: AI-powered hack hits over 50 Chinese payment firms",
+              "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
+            }
+          ],
+          "summary": "Attackers using AI breached settlement accounts at more than 50 third-party payment firms in China, Caixin reported, with Reuters reporting the account on 27 December and one company losing millions of yuan. Caixin, citing industry sources, said the latest wave took place on Thursday night, the attackers exploited weaknesses in internal management systems, changed codes and sent transfer orders to banks, and financial regulators warned institutions on Friday to strengthen their defences. The report said most links between companies and online banking systems use business management software from providers such as Kingdee and Yonyou, and Reuters could not reach officials at those companies for comment outside business hours.",
+          "why": "Settlement accounts turn a weakness in internal management software into direct movement of funds, so the shared software and process links between firms are the control point to examine."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "Rogers Communications",
+          "headline": "Rogers warns internet and TV customers after breach of internal support system",
+          "id": "brief-2026-12-28-08",
+          "source_date": "2026-12-27",
+          "sources": [
+            {
+              "label": "BleepingComputer: Rogers warns of data breach impacting internet and TV customers",
+              "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+            }
+          ],
+          "summary": "Rogers Communications said it discovered a cybersecurity incident on 20 December in an internal system used by employees to support residential and business internet and television customers in Ontario, New Brunswick and Newfoundland, and immediately secured the affected platform. The company said exposed customer information includes names, addresses, email addresses, phone numbers and Rogers account numbers, while financial information, dates of birth and passwords were not exposed. Rogers said it has notified law enforcement and potentially impacted customers, and has not disclosed how many customers were affected, how access was gained, or whether data was stolen.",
+          "why": "Account numbers with contact details are material for impersonation and phishing, even where passwords and payment data are not involved."
+        },
+        {
+          "category": "Industry",
+          "company": "SK hynix",
+          "headline": "SK hynix starts mass production of eight-layer HBM4E memory for AI systems",
+          "id": "brief-2026-12-28-09",
+          "source_date": "2026-12-27",
+          "sources": [
+            {
+              "label": "SK hynix via PR Newswire: HBM4E mass production",
+              "url": "https://www.prnewswire.com/news-releases/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e-302975041.html"
+            },
+            {
+              "label": "Reuters: SK hynix starts HBM4E chip production",
+              "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
+            }
+          ],
+          "summary": "SK hynix said it has completed development of HBM4E, its next-generation high bandwidth memory for AI, and started mass production of the eight-layer version ahead of its earlier schedule. The product stacks eight 32-gigabit DRAM dies for 32 gigabytes of capacity, and the company says it transfers data at more than 16 gigabits per second per pin with more than 20 percent better power efficiency than HBM4, using sixth-generation 10-nanometre-class DRAM, a 12-nanometre base die and advanced packaging. SK hynix said the early start lets it supply production-grade units to multiple global customers for qualification and system optimisation.",
+          "why": "High bandwidth memory supply can limit how many AI systems customers can build, so qualification units for a new generation affect accelerator supply planning."
+        },
+        {
+          "category": "Industry",
+          "company": "Blackboard",
+          "headline": "Blackboard begins restoring its learning system after weekend shutdown",
+          "id": "brief-2026-12-28-10",
+          "source_date": "2026-12-27",
+          "sources": [
+            {
+              "label": "Blackboard status page: LMS service interruption, global",
+              "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+            }
+          ],
+          "summary": "Blackboard said in an update posted at 19:00 EST on 27 December that restoration of its learning management system has begun for most customers, with stage and test environments restored before production and all services made available over 24 to 36 hours. Certain customers must change their configuration before access returns, and the company said it is communicating with them and with the limited number of customers directly affected by the incident. The system had been taken offline on 26 December after unauthorised access, and Blackboard said the shutdown let it limit the impact, assess scope, remediate vulnerabilities and contact directly affected customers.",
+          "why": "A phased restoration with configuration changes for some customers means institutions return at different times, and the incident detail still to come determines what customer information was involved."
+        },
+        {
+          "category": "Policy",
+          "company": "U.S.-China Economic and Security Review Commission",
+          "headline": "US commission urges Congress to mandate federal post-quantum migration with deadlines",
+          "id": "brief-2026-12-28-11",
+          "source_date": "2026-12-26",
+          "sources": [
+            {
+              "label": "Quantum Computing Report: USCC urges Congress to mandate federal post-quantum migration",
+              "url": "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration/"
+            },
+            {
+              "label": "U.S.-China Economic and Security Review Commission: brief on threats to encrypted data",
+              "url": "https://www.uscc.gov/press-releases/press-release-new-commission-brief-highlights-threats-us-encrypted-data"
+            }
+          ],
+          "summary": "The U.S.-China Economic and Security Review Commission, in its 2026 Annual Report to Congress, recommended that Congress require agencies to move high-value assets, high-impact systems and public key infrastructure to NIST-approved post-quantum cryptography within 24 months of enactment, with dedicated funding and progress reports every six months. The commission also called for procurement requirements that make vulnerable cryptography easier to replace, and cited an October 2026 Government Accountability Office audit finding that none of the 24 major federal agencies reviewed had fully addressed all three preparatory practices assessed. Quantum Computing Report reported the recommendation on 26 December; the commission is an advisory body to Congress, and the recommendation is not itself a mandate on agencies.",
+          "why": "Procurement conditions and six-month progress reporting are the mechanisms that would turn post-quantum migration from agency plans into tracked, funded work for vendors and integrators."
+        }
+      ]
     }
   ]
 }

@@ -4,8 +4,26 @@
     <title>Signal Brief · Quantum</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 01:31:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:35:15 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/quantum.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Waseda team couples an average of 155 atoms to one optical nanofibre</title>
+      <link>https://signal.luzovi.com/brief/2026-12-28/03/</link>
+      <guid isPermaLink="false">brief-2026-12-28-03</guid>
+      <pubDate>Mon, 28 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Researchers at Waseda University, RIKEN and Japan’s National Institute of Information and Communications Technology coupled an average of 155 individually addressable cesium atoms to a single 310-nanometre optical nanofibre, using 200 optical tweezer traps spaced 5 micrometres apart. Scanning a focused laser across the sites selectively excited individual atoms, whose emitted photons coupled into the fibre, and atoms stayed trapped for up to 460 milliseconds with a thinner 280-nanometre fibre without active cooling. The work was published in Science Advances on 16 December, Quantum Computing Report reported on 26 December. Why it matters for tech: Individually accessible atoms sharing one fibre channel are a building block for quantum network nodes that store information in atoms and move it with photons.</description>
+      <content:encoded><![CDATA[<p>Researchers at Waseda University, RIKEN and Japan’s National Institute of Information and Communications Technology coupled an average of 155 individually addressable cesium atoms to a single 310-nanometre optical nanofibre, using 200 optical tweezer traps spaced 5 micrometres apart. Scanning a focused laser across the sites selectively excited individual atoms, whose emitted photons coupled into the fibre, and atoms stayed trapped for up to 460 milliseconds with a thinner 280-nanometre fibre without active cooling. The work was published in Science Advances on 16 December, Quantum Computing Report reported on 26 December.</p><p><strong>Why it matters for tech:</strong> Individually accessible atoms sharing one fibre channel are a building block for quantum network nodes that store information in atoms and move it with photons.</p><p>Source: </p><ul><li><a href="https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber/">Quantum Computing Report: Waseda, RIKEN and NICT couple atoms to a nanofiber</a></li><li><a href="https://www.waseda.jp/top/en/news/90518">Waseda University: Over 100 individually addressable atoms in a fiber-optic quantum interface</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ruby 4.1 extends post-quantum cryptography across its standard libraries</title>
+      <link>https://signal.luzovi.com/brief/2026-12-28/04/</link>
+      <guid isPermaLink="false">brief-2026-12-28-04</guid>
+      <pubDate>Mon, 28 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Ruby 4.1.0, released on 25 December, extends post-quantum cryptography support across the standard libraries, including default and bundled gems, building on existing OpenSSL support for ML-KEM, ML-DSA and SLH-DSA when built against OpenSSL 3.5 or later. The openssl library adds encapsulate and decapsulate methods for key encapsulation mechanisms such as ML-KEM, RubyGems signing keys created with gem cert --build now default to ML-DSA-65 with an RSA fallback, and dRuby supports post-quantum key exchange over drbssl. Use of the algorithms remains optional, and classical algorithms still work. Why it matters for tech: Package signing and language-level libraries are places where post-quantum migration becomes a default setting rather than a custom project for each application team.</description>
+      <content:encoded><![CDATA[<p>Ruby 4.1.0, released on 25 December, extends post-quantum cryptography support across the standard libraries, including default and bundled gems, building on existing OpenSSL support for ML-KEM, ML-DSA and SLH-DSA when built against OpenSSL 3.5 or later. The openssl library adds encapsulate and decapsulate methods for key encapsulation mechanisms such as ML-KEM, RubyGems signing keys created with gem cert --build now default to ML-DSA-65 with an RSA fallback, and dRuby supports post-quantum key exchange over drbssl. Use of the algorithms remains optional, and classical algorithms still work.</p><p><strong>Why it matters for tech:</strong> Package signing and language-level libraries are places where post-quantum migration becomes a default setting rather than a custom project for each application team.</p><p>Source: </p><ul><li><a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/">Ruby: Ruby 4.1.0 released</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Los Alamos scientist calls today's quantum computers physics experiments, not supercomputer replacements</title>
       <link>https://signal.luzovi.com/brief/2026-12-27/03/</link>

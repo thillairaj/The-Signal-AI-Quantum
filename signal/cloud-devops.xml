@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 01:31:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:35:15 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft review says 57 Azure regions saw some impact in 13 December storage failure</title>
+      <link>https://signal.luzovi.com/brief/2026-12-28/05/</link>
+      <guid isPermaLink="false">brief-2026-12-28-05</guid>
+      <pubDate>Mon, 28 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Microsoft’s expanded review of the 13 December Azure Storage failure says 57 public regions experienced some impact, while no more than 10 percent of storage nodes in any one region were affected. It says an internal authorised security scan triggered a latent defect in the Host Agent that manages server health, and the platform then took affected servers offline until the agent was reset, with more than 99.9 percent of affected data access restored by 04:30 UTC on 14 December and the remainder by 11:55 UTC. Microsoft said customer data durability was not at risk, the scan had been treated as an operational security assessment rather than a software deployment, and progressive rollout safeguards have since been extended to security scans. Why it matters for tech: Treating security scans with the same staged rollout discipline as deployments is a concrete control for platform teams whose own tooling can trigger fleet-wide failures.</description>
+      <content:encoded><![CDATA[<p>Microsoft’s expanded review of the 13 December Azure Storage failure says 57 public regions experienced some impact, while no more than 10 percent of storage nodes in any one region were affected. It says an internal authorised security scan triggered a latent defect in the Host Agent that manages server health, and the platform then took affected servers offline until the agent was reset, with more than 99.9 percent of affected data access restored by 04:30 UTC on 14 December and the remainder by 11:55 UTC. Microsoft said customer data durability was not at risk, the scan had been treated as an operational security assessment rather than a software deployment, and progressive rollout safeguards have since been extended to security scans.</p><p><strong>Why it matters for tech:</strong> Treating security scans with the same staged rollout discipline as deployments is a concrete control for platform teams whose own tooling can trigger fleet-wide failures.</p><p>Source: </p><ul><li><a href="https://azure.status.microsoft/status/history">Microsoft Azure status history: 13 December 2026 storage incident review</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Cloudflare dashboard unavailable for some users for 73 minutes on Sunday night</title>
+      <link>https://signal.luzovi.com/brief/2026-12-28/06/</link>
+      <guid isPermaLink="false">brief-2026-12-28-06</guid>
+      <pubDate>Mon, 28 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Cloudflare reported that some users were unable to load its dashboard from 21:22 UTC on 27 December, while data plane traffic was not impacted. The incident was marked resolved at 22:35 UTC, 73 minutes after it started, and the status page gives no root cause. A similar dashboard incident the previous night ran from 21:54 UTC to 22:28 UTC on 26 December, also with the data plane unaffected. Why it matters for tech: A repeat control-plane outage on consecutive nights, with traffic unaffected, is a prompt to keep dashboard access and data-plane health as separate signals in runbooks.</description>
+      <content:encoded><![CDATA[<p>Cloudflare reported that some users were unable to load its dashboard from 21:22 UTC on 27 December, while data plane traffic was not impacted. The incident was marked resolved at 22:35 UTC, 73 minutes after it started, and the status page gives no root cause. A similar dashboard incident the previous night ran from 21:54 UTC to 22:28 UTC on 26 December, also with the data plane unaffected.</p><p><strong>Why it matters for tech:</strong> A repeat control-plane outage on consecutive nights, with traffic unaffected, is a prompt to keep dashboard access and data-plane health as separate signals in runbooks.</p><p>Source: </p><ul><li><a href="https://www.cloudflarestatus.com/incidents/v17wnpxzsg3p">Cloudflare Status: Dashboard unavailable for some users, 27 December</a></li><li><a href="https://www.cloudflarestatus.com/incidents/51k7cxbjprwx">Cloudflare Status: Dashboard unavailable for some users, 26 December</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>GitHub secret scanning now blocks Anthropic OAuth tokens on push by default</title>
       <link>https://signal.luzovi.com/brief/2026-12-27/05/</link>
