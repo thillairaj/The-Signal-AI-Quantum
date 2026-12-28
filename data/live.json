@@ -1,28 +1,8 @@
 {
-  "updated": "2026-12-29T00:02:43+05:30",
-  "next_update": "2026-12-29T02:00:00+05:30",
+  "updated": "2026-12-29T04:01:08+05:30",
+  "next_update": "2026-12-29T06:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-28-01",
-      "published": "2026-12-28T04:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Mistral AI",
-      "headline": "Mistral AI says intruder accessed some Vibe sandboxes and stole credentials",
-      "what": "Mistral AI said on Sunday that an unidentified third party gained unauthorised access to a limited number of the temporary cloud workspaces, called sandboxes, that its Vibe assistant uses to run tasks. Reuters reported the statement early on Monday in India. Mistral said the incident was contained within a few hours, that stolen system credentials were revoked, that every affected sandbox was decommissioned, and that affected customers were notified directly. It said an independent investigation was carried out with the relevant authorities and that it has taken measures to secure and strengthen its platform. Mistral did not say in the statement when the incident occurred or how many customers were affected, and Reuters said the company did not immediately respond to a request for comment.",
-      "why": "Sandboxes are meant to isolate agent tasks from other customers and from the wider platform, so access to them raises questions about what code, files, session history or stored secrets an intruder could have reached. Revoking credentials and decommissioning the affected environments limits further use of what was taken, but customers still need to know whether anything they placed in those workspaces was copied.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/"
-        },
-        {
-          "label": "Channel News Asia, reporting Reuters",
-          "url": "https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-28-04",
       "published": "2026-12-28T06:00:00+05:30",
@@ -92,6 +72,26 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-29-01",
+      "published": "2026-12-29T00:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "HaloPSA",
+      "headline": "Halo tells unpatched HaloPSA servers to stay offline after exploit is used in attacks",
+      "what": "Halo published compromise checks for self-hosted HaloPSA servers shortly after midnight IST on Tuesday and said any instance still unpatched, or reachable while unpatched after 08:00 UTC on Monday, should be taken offline until it is patched and checked. Earlier on Monday Halo said exploitation of the Halo2Shell flaw had been observed on some unpatched self-hosted instances, while its hosted instances were all patched and showed no evidence of compromise. The exploit chain, published by an independent researcher on Sunday, needs no login and can run code as SYSTEM on the Windows server. Halo took every hosted instance offline on Sunday night, patched and restored them on Monday morning, and released fixed builds for self-hosted customers, which Huntress lists as stable 2.250.115 and beta 2.264.9. Huntress said its security operations centre began seeing active exploitation on Monday morning and contained an attack on one unpatched organisation.",
+      "why": "HaloPSA is used by managed service providers to run service desks, billing and client communications, and it can hold client details and credentials for connected tools such as Microsoft 365 and remote management software. A no-login route to full server control therefore puts both the provider and its clients at risk, and patching alone does not show whether a server was already entered, which is why Halo is asking operators to check before bringing unpatched systems back.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Huntress",
+          "url": "https://www.huntress.com/blog/halo2shell-halopsa"
+        },
+        {
+          "label": "Precursor Security, tracking the Halo status page",
+          "url": "https://www.precursorsecurity.com/blog/halo2shell-critical-halopsa-rce-vulnerability"
         }
       ]
     }
