@@ -1,24 +1,8 @@
 {
-  "updated": "2026-12-28T08:03:19+05:30",
-  "next_update": "2026-12-28T10:00:00+05:30",
+  "updated": "2026-12-28T12:01:57+05:30",
+  "next_update": "2026-12-28T14:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-27-03",
-      "published": "2026-12-27T10:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Chinese third-party payment firms",
-      "headline": "AI assisted attacks breach settlement accounts at more than 50 Chinese payment firms",
-      "what": "Attackers using AI tools breached settlement accounts at more than 50 third-party payment firms in China, Caixin reported on Saturday, with Reuters reporting the account on Sunday. Caixin, citing industry sources, said the latest wave took place on Thursday night, that the attackers exploited weaknesses in internal management systems, changed codes and sent transfer orders to banks, and that one company lost millions of yuan, equal to hundreds of thousands of dollars. The report described it as the first such case in mainland China since a global surge in AI assisted attacks on financial systems began in late September, said financial regulators warned institutions on Friday to strengthen their defences, and said one industry source expected another attack over the weekend. Caixin said most links between companies and online banking systems use business management software from providers such as Kingdee and Yonyou, and Reuters said it could not reach officials at those companies for comment outside business hours.",
-      "why": "Settlement accounts are where payment firms move money through banks, so changing codes and sending transfer orders turns a weakness in internal management software into direct movement of funds. The number of firms involved points to a shared weakness in software or process rather than a single company failure, and the regulator warning a day after the latest wave shows the concern extends beyond the firms already hit.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Reuters, reporting Caixin",
-          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-27-05",
       "published": "2026-12-27T22:00:00+05:30",
@@ -52,6 +36,62 @@
         {
           "label": "Channel News Asia, reporting Reuters",
           "url": "https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-28-04",
+      "published": "2026-12-28T06:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Samsung Electronics",
+      "headline": "Hackers reached Samsung chip division systems through a vendor certificate, lawmaker says",
+      "what": "Hackers who broke into a vendor to Samsung Electronics used a security certificate stolen from that vendor to enter the chipmaker's cloud systems and its Device Solutions division, South Korean lawmaker Kim Hyung-yun said on Monday, citing the government cybersecurity agency. Reuters reported that more than 1,600 staff telephone numbers and 145 staff names were taken. The Personal Information Protection Commission has opened an investigation after Samsung reported the incident, and Samsung said it is awaiting the result. Kim said attackers are increasingly going through companies that work with large conglomerates to get around the larger companies' own safeguards, and that Samsung, described as the country's biggest spender on cybersecurity, was unable to stop an attack mounted through the vendor.",
+      "why": "A stolen vendor certificate turns a supplier weakness into trusted access inside a major chipmaker, which is harder to detect than a direct attack on the perimeter. The data taken so far is staff contact information rather than chip designs or customer records, but the investigation still has to establish how long the access lasted and whether anything else was reached.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/hackers-breached-samsung-electronics-systems-by-infiltrating-vendor-mp-says-2026-12-28/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-28-05",
+      "published": "2026-12-28T08:00:00+05:30",
+      "category": "Policy",
+      "company": "Government of China",
+      "headline": "China submits draft artificial intelligence law for first legislative review",
+      "what": "China's draft artificial intelligence law was submitted to the Standing Committee of the National People Congress on Monday for a first review, Xinhua reported, with Reuters reporting the submission. The draft has 81 articles in six chapters covering AI development, governance and international cooperation. It proposes a tiered and classified regulatory system, a state coordination mechanism for AI, and safety risk controls across the life cycle of a system. It also sets out legal liability for failing to meet safety obligations, for conduct that creates safety risks or serious consequences, and for acts that compromise the security of AI itself. Xinhua did not publish the draft text, the definitions of the tiers, or any penalty amounts, and a first review is an early legislative stage rather than adoption.",
+      "why": "A single national AI law would move China from a set of narrower rules on specific uses toward one framework that pairs support for development with enforceable safety duties. Until the text is published, companies building or selling AI in China cannot tell which systems fall into the higher tiers or what compliance and penalties will require.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Reuters, reporting Xinhua",
+          "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
+        },
+        {
+          "label": "Lianhe Zaobao, reporting Reuters and Xinhua",
+          "url": "https://www.zaobao.com.sg/en/news/china/chinas-draft-ai-law-goes-top-legislature-first-reading"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-28-06",
+      "published": "2026-12-28T10:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Indian banks",
+      "headline": "Axis and Saraswat become the latest Indian banks to disclose cyber incidents",
+      "what": "At least eight Indian banks have reported cybersecurity incidents in the fortnight since 14 December, Moneycontrol reported on Monday, with Axis Bank and Saraswat Co-operative Bank the latest to disclose on Sunday. Axis told stock exchanges that a preliminary assessment found no impact on operations and that digital banking and payment services continued without interruption, while a detailed assessment is under way and the nature of the incident and any customer data involved were not disclosed. Saraswat temporarily suspended retail and corporate mobile banking, internet banking and its website, and said no customer account had been affected. The earlier disclosures came from Bank of India, CSB Bank, Indian Bank, Punjab and Sind Bank, Bank of Maharashtra and Kotak Mahindra Bank, and ranged from automated attacks on internet banking and suspected credential theft to unauthorised transfers, including Rs 92.54 crore moved from Bank of Maharashtra corporate accounts between 14 and 17 December. The banks' disclosures have established no common source or link between the incidents.",
+      "why": "The pattern matters more than any single disclosure, because eight lenders reporting incidents in two weeks, with services suspended at several of them, points to sustained pressure on Indian digital banking rather than isolated failures. The absence of a disclosed common link also means each bank still has to show whether its own controls, or a shared service provider, let the attackers in.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Moneycontrol",
+          "url": "https://www.moneycontrol.com/news/business/banks/8-banks-in-14-days-what-s-behind-the-string-of-cyber-incidents-at-axis-bank-kotak-and-others-14112310.html"
+        },
+        {
+          "label": "Business Today",
+          "url": "https://www.businesstoday.in/amp/markets/stocks/story/axis-bank-bank-of-india-csb-bank-kvb-sbi-life-shares-stocks-in-focus-after-cybersecurity-incidents-575833-2026-12-28"
         }
       ]
     }
