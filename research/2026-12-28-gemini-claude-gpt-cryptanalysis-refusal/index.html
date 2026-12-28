@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" class="sgp sgp-article">
+<head>
+<meta charset="UTF-8">
+<script src="../../assets/signal-theme.js?v=20261126t"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Are Gemini, Claude and GPT Now Refusing to Help Break Cryptography? · The Signal</title>
+<meta name="description" content="Three labs, one boundary, migration as the real defence.">
+<link rel="canonical" href="https://signal.luzovi.com/research/2026-12-28-gemini-claude-gpt-cryptanalysis-refusal/">
+<link rel="alternate" type="application/rss+xml" title="The Signal: Articles" href="https://signal.luzovi.com/articles.xml">
+<link rel="stylesheet" href="../../assets/signal-follow.css?v=20261126g">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Signal">
+<meta property="og:title" content="Why Are Gemini, Claude and GPT Now Refusing to Help Break Cryptography?">
+<meta property="og:description" content="Three labs, one boundary, migration as the real defence.">
+<meta property="og:url" content="https://signal.luzovi.com/research/2026-12-28-gemini-claude-gpt-cryptanalysis-refusal/">
+<meta property="og:image" content="https://signal.luzovi.com/research/cards/edition-32.png">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.ap-weekly{max-width:1060px;margin:18px auto 0;padding:0 20px;font:600 13px var(--font-body)}
+.ap-weekly a{color:var(--muted);text-decoration:none}
+.ap-weekly a:hover{color:var(--ink)}
+.ap-wrap{max-width:1060px;margin:0 auto;padding:28px 20px 8px}
+.ap-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.ap-brand{font-family:var(--font-display);font-weight:800;font-size:26px;color:var(--ink);text-decoration:none}
+.ap-brand em{color:#B8860B;font-style:italic}
+.ap-back{font:600 13px var(--font-body);color:var(--muted);text-decoration:none}
+.ap-back:hover{color:var(--ink)}
+.ap-foot{max-width:1060px;margin:34px auto 0;padding:18px 20px 30px;border-top:1px solid var(--border);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ap-foot a{color:var(--muted)}
+</style>
+<link rel="stylesheet" href="../../assets/signal-shell.css?v=20261126k">
+<link rel="stylesheet" href="../../assets/signal-pages.css">
+<link rel="stylesheet" href="../../assets/signal-brand.css?v=20261125">
+<meta name="sg-stage" content="2">
+<link rel="stylesheet" href="../../assets/signal-themes.css?v=20261126t">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#3F7D20">
+
+<meta name="signal-build" content="2026-11-07.footer1">
+<link rel="stylesheet" href="../../assets/signal-footer.css?v=2026-11-07.footer1">
+</head>
+<body>
+<div class="ap-wrap">
+  <h1 class="research-title">Why Are Gemini, Claude and GPT Now Refusing to Help Break Cryptography?</h1>
+  <p class="research-sub">Three labs, one boundary, migration as the real defence.</p>
+  <p class="research-date">28 Dec 2026 · By The Signal</p>
+  <div class="research-share" id="artShare"></div>
+  <div class="research-layout">
+    <div class="research-main">
+      <div class="research-body"><p>On December 27, Google DeepMind said it had started rolling out dedicated cryptanalysis safeguards on its latest Gemini models, presently Carbon and Neon. Anthropic had put a similar prohibition into its usage policy on December 8. OpenAI followed on December 17. In nineteen days, the three leading American AI labs moved from warning that their models had found weaknesses in deployed cryptography to refusing to help anyone else look for more. That is a significant change in what a frontier model is for. It is also, on its own, not a defence.</p>
+
+<h3>What the three labs now refuse</h3>
+
+<p>The wording differs, but the boundary is the same. DeepMind says its safeguards are intended to prevent using Gemini to break widely used cryptographic schemes, weaken the hardness assumptions underneath cryptography, or reduce the gap between computational complexity classes in ways that affect cryptography. Anthropic bars developing novel or improved methods to break widely used cryptography in real-world systems, including legacy schemes, and novel techniques for solving the mathematical problems that cryptography relies on. OpenAI bars developing or improving attacks on cryptography widely used to protect real-world systems, including mathematical work that directly and materially advances such an attack, even if no system has been compromised.</p>
+
+<p>What remains allowed matters too. All three preserve explaining published work, using cryptography, and designing new schemes. DeepMind keeps porting code to post-quantum cryptography, security reviews, textbook study, and checking mathematical proofs. The line is directional: work that strengthens deployed encryption stays open, work that weakens it gets refused, including pure mathematics that might erode an assumption encryption rests on.</p>
+
+<h3>Why December forced the issue</h3>
+
+<p>On December 2, the National Security Agency, the Cybersecurity and Infrastructure Security Agency and the Office of the National Cyber Director said American AI companies had disclosed discoveries affecting some cryptography currently in use, while assessing no immediate and widespread threat. On December 5, Anthropic and OpenAI confirmed they were the source: researchers testing unreleased models had separately found weaknesses in the underlying mathematics of some internet cryptography, reported them to the US government, and withheld methods and timelines. They said the findings do not affect the National Institute of Standards and Technology post-quantum standards. Google joined seven other companies on December 3 in supporting accelerated migration to those standards.</p>
+
+<p>Two facts should discipline the reaction. First, no lab or agency has named an affected algorithm, and none has said a deployed scheme is broken. Anyone claiming a specific break is guessing. Second, the labs changed their own engineering plans, not just their policies. Anthropic and OpenAI brought migration of their own systems forward from several years out to the first half of 2027, with critical systems earlier. Policy refusals are cheap. Rebuilding your own cryptographic estate on a six-month clock is not, and it is the more credible signal of how seriously they take what they found.</p>
+
+<h3>The boundary problem</h3>
+
+<p>Cryptanalysis is dual use at the level of mathematics, not just intent. The same result that breaks a scheme is how the field learns it needs replacing. Anthropic and OpenAI acknowledged this, quoting Turing Award winner Shafi Goldwasser that slowing legitimate research will not prevent adversaries from making similar discoveries. DeepMind acknowledged its guardrails can occasionally produce unnecessary refusals. Anthropic expected its safeguards to affect less than 0.006 percent of sessions on Opus, a company estimate reported at launch, which says nothing about how many refusals hit legitimate defenders.</p>
+
+<p>That creates an asymmetry. Inside the labs, testing models against cryptography continues. Outside, independent researchers face refusals from the most capable tools, with access routed through vetted programmes such as DeepMind's Fairwind Program. There are good reasons for that gate, and a cost: open scrutiny narrows exactly when the mathematics is moving fastest.</p>
+
+<h3>Refusal buys time. Migration spends it.</h3>
+
+<p>The wrong conclusion is that three policy updates have secured the internet. A refusal in Gemini, Claude or GPT does nothing to the cryptography already deployed in browsers, phones, payment systems, firmware and long-lived archives, and nothing to stop a capable actor with its own models. The right conclusion is that the labs are buying time, and time only has value if it is spent migrating. The standards path already exists: NIST will deprecate quantum-vulnerable public-key cryptography after 2030 and disallow it after 2035 under IR 8547, and the December statements argue, in effect, that waiting for those dates is now the risky option for high-value systems.</p>
+
+<p>For operators, the order has not changed, only the urgency. Inventory public-key cryptography, including certificates, code signing and firmware validation. Move key establishment to hybrid post-quantum exchange where supported. Treat signatures and certificate chains as the longer project. Design for crypto-agility, because assumptions can move faster than procurement cycles.</p>
+
+<p>December 2026 will likely be remembered as the month frontier AI stopped being a neutral tool for cryptanalysis and became a governed one. That may be the correct call. But a governed tool is not the same as a defended system. The labs have closed a door. Whether the time that buys is used to replace the locks is now the only question that matters.</p>
+</div>
+      <p class="sgp-note">Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</p><h3 class="research-sources-h">Sources</h3><ul class="research-sources"><li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">Google DeepMind: Dedicated cryptanalysis safeguards for Gemini (Dec 27, 2026)</a></li><li><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic and OpenAI: Joint statement on recent advances in cryptography (Dec 5, 2026)</a></li><li><a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" target="_blank" rel="noopener">CISA: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (Dec 2, 2026)</a></li><li><a href="https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/" target="_blank" rel="noopener">Google: Supporting the U.S. government&#x27;s guidance on post-quantum cryptography (Dec 3, 2026)</a></li><li><a href="https://openai.com/en-GB/policies/usage-policies/" target="_blank" rel="noopener">OpenAI: Usage policies, effective Dec 17, 2026</a></li><li><a href="https://www.computerworld.com/article/4258157/anthropic-updates-usage-policy-to-ban-breaking-of-cryptography.html" target="_blank" rel="noopener">Computerworld: Anthropic updates usage policy to ban breaking of cryptography (Dec 8, 2026)</a></li><li><a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf" target="_blank" rel="noopener">NIST IR 8547: Transition to Post-Quantum Cryptography Standards (Oct 2026)</a></li></ul>
+    </div>
+    <aside class="research-rail">
+      <img src="../../research/cards/edition-32.webp" alt="Why Are Gemini, Claude and GPT Now Refusing to Help Break Cryptography? cover" style="width:100%;border-radius:12px">
+    </aside>
+  </div>
+</div>
+
+<section class="sg-fsec" id="follow-feeds" aria-labelledby="fsArticle">
+  <div class="sg-fsec-hd"><span class="sg-fsec-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.8" fill="currentColor" stroke="none"/></svg></span><h2 id="fsArticle">Follow in a news reader</h2></div>
+  <p class="sg-fsec-how">Tap to copy, then paste it into your reader app. For example: Feedly or Inoreader (web, iPhone, Android), NetNewsWire (iPhone), Feeder (Android), or any news-reader app.</p>
+  <div class="sg-frow1">
+    <button type="button" class="sg-fchip" data-url="https://signal.luzovi.com/articles.xml" aria-label="Copy the All articles feed link"><span class="sg-fdot" style="--dot:var(--sg-ink)"></span><span class="sg-fname"><span class="l">All articles</span><span class="s">All articles</span></span><span class="sg-fcp"><svg class="cy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><svg class="ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4 4 10-10"/></svg></span></button>
+  </div>
+</section>
+<footer class="ap-foot">
+  <span>The Signal · Research Notes</span>
+  
+</footer>
+<script src="../../assets/signal-share.js?v=20261216a"></script>
+<script>
+(function () {
+  var A = { id: "2026-12-28-gemini-claude-gpt-cryptanalysis-refusal", title: "Why Are Gemini, Claude and GPT Now Refusing to Help Break Cryptography?", subtitle: "Three labs, one boundary, migration as the real defence." };
+  var url = SignalShare.BASE + "/research/" + A.id + "/";
+  var caption = SignalShare.articleCaption(A.title, A.subtitle, url);
+  window.__articleCaption = caption;
+  window.__articleUrl = url;
+  var spec = { title: A.title, line: A.subtitle, link: url, caption: caption,
+    tags: "#TheSignal " + SignalShare.topicHashtag(A.title + " " + A.subtitle),
+    image: SignalShare.cardImage({ type: "Article \u00b7 Research Notes", tech: "signal", heading: A.title, body: A.subtitle, source: "Research Notes" }, A.id + ".png") };
+  window.__articleSpec = spec;
+  document.getElementById("artShare").appendChild(SignalShare.shareButton(spec));
+})();
+</script>
+<script src="../../assets/signal-listen.js?v=20261201b"></script>
+<script src="../../assets/signal-follow.js?v=20261126g"></script>
+<script src="../../assets/signal-shell.js?v=20261126k" defer></script>
+<footer class="signal-footer">
+  <div class="sf-follow"><span class="sf-label">Follow along</span><span class="sf-links"><a class="sf-link" href="https://www.linkedin.com/company/luzovi/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Luzovi</a><a class="sf-link" href="https://www.linkedin.com/in/thillairaj" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Thillai Raj</a><a class="sf-link" href="https://www.linkedin.com/showcase/qu-bits/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>QuBits · Quantum &amp; AI</a><a class="sf-link" href="https://www.linkedin.com/showcase/agentic-ai-architect/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Agentic AI Architect</a></span></div>
+  <p class="sf-copy">© 2026 The Signal</p>
+  <p class="sf-tag">Learn it. Then share it.</p>
+</footer>
+<script src="../../assets/version-check.js?v=2026-11-07.footer1"></script>
+</body>
+</html>

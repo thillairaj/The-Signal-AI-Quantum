@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": "2026-12-28-gemini-claude-gpt-cryptanalysis-refusal",
+      "title": "Why Are Gemini, Claude and GPT Now Refusing to Help Break Cryptography?",
+      "subtitle": "Three labs, one boundary, migration as the real defence.",
+      "date": "2026-12-28",
+      "kind": "Deep Dive",
+      "card": "research/cards/edition-32.webp",
+      "body": "research/articles/2026-12-28-gemini-claude-gpt-cryptanalysis-refusal.html",
+      "sources": [
+        {
+          "label": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini (Dec 27, 2026)",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        },
+        {
+          "label": "Anthropic and OpenAI: Joint statement on recent advances in cryptography (Dec 5, 2026)",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "label": "CISA: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities (Dec 2, 2026)",
+          "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"
+        },
+        {
+          "label": "Google: Supporting the U.S. government's guidance on post-quantum cryptography (Dec 3, 2026)",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/"
+        },
+        {
+          "label": "OpenAI: Usage policies, effective Dec 17, 2026",
+          "url": "https://openai.com/en-GB/policies/usage-policies/"
+        },
+        {
+          "label": "Computerworld: Anthropic updates usage policy to ban breaking of cryptography (Dec 8, 2026)",
+          "url": "https://www.computerworld.com/article/4258157/anthropic-updates-usage-policy-to-ban-breaking-of-cryptography.html"
+        },
+        {
+          "label": "NIST IR 8547: Transition to Post-Quantum Cryptography Standards (Oct 2026)",
+          "url": "https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf"
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-quantum-code-translation",
       "title": "Why Would a Quantum Computer Translate Between Two Error Codes?",
       "subtitle": "Compute in one code, store in another, pay for the crossing.",
@@ -866,5 +905,5 @@
       "title": "Where Does Value Accrue in the AI Stack?"
     }
   ],
-  "generated_at": "2026-12-25T04:16:03Z"
+  "generated_at": "2026-12-28T04:16:51Z"
 }
