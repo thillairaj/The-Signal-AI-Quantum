@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T16:01:39+05:30",
-  "next_update": "2026-12-29T18:00:00+05:30",
+  "updated": "2026-12-30T00:02:22+05:30",
+  "next_update": "2026-12-30T02:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -76,6 +76,26 @@
         {
           "label": "The Hong Kong Polytechnic University",
           "url": "https://www.polyu.edu.hk/media/media-releases/2026/1229_polyu-establishes-150km-high-speed-quantum-chip-network/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-29-05",
+      "published": "2026-12-29T18:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Google",
+      "headline": "Google says an attacker copied Gemini 4 model code from a testing environment",
+      "what": "Google disclosed on Tuesday evening IST that an attacker entered a standalone cloud testing environment hosting Gemini models on 24 and 25 December by exploiting a vulnerability involving an employee credential, and obtained copies of code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Parent company Alphabet reported the incident to the United States Securities and Exchange Commission in a Form 8-K under Item 1.05, the section for material cybersecurity incidents. Google said its security teams blocked the attacker's access, that there are no signs of model tampering, insider involvement, or unauthorised access to customer, user or training data, and that it has seen no indication the attacker reached its other models, including unreleased next generation offerings. Products and operations continue to run normally, and Google said it is working with law enforcement to investigate and identify the attacker. Google did not say how much code was taken, and neither the blog post nor the filing mentions model weights.",
+      "why": "Model code is among the most closely guarded assets at a frontier AI lab, and Alphabet judged the theft significant enough to report as a material cybersecurity incident rather than a routine security update. The limits Google states matter as much as the intrusion itself, because the copied code came from widely available models in an isolated testing environment, with no customer data or unreleased models shown to be involved. What remains open is the credential flaw that allowed entry and what exactly was copied, which will decide whether the loss is contained or useful to a rival.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "label": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
         }
       ]
     }
