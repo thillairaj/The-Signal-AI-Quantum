@@ -1,64 +1,8 @@
 {
-  "updated": "2026-12-29T08:01:35+05:30",
-  "next_update": "2026-12-29T10:00:00+05:30",
+  "updated": "2026-12-29T16:01:39+05:30",
+  "next_update": "2026-12-29T18:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-28-05",
-      "published": "2026-12-28T08:00:00+05:30",
-      "category": "Policy",
-      "company": "Government of China",
-      "headline": "China submits draft artificial intelligence law for first legislative review",
-      "what": "China's draft artificial intelligence law was submitted to the Standing Committee of the National People Congress on Monday for a first review, Xinhua reported, with Reuters reporting the submission. The draft has 81 articles in six chapters covering AI development, governance and international cooperation. It proposes a tiered and classified regulatory system, a state coordination mechanism for AI, and safety risk controls across the life cycle of a system. It also sets out legal liability for failing to meet safety obligations, for conduct that creates safety risks or serious consequences, and for acts that compromise the security of AI itself. Xinhua did not publish the draft text, the definitions of the tiers, or any penalty amounts, and a first review is an early legislative stage rather than adoption.",
-      "why": "A single national AI law would move China from a set of narrower rules on specific uses toward one framework that pairs support for development with enforceable safety duties. Until the text is published, companies building or selling AI in China cannot tell which systems fall into the higher tiers or what compliance and penalties will require.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Reuters, reporting Xinhua",
-          "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
-        },
-        {
-          "label": "Lianhe Zaobao, reporting Reuters and Xinhua",
-          "url": "https://www.zaobao.com.sg/en/news/china/chinas-draft-ai-law-goes-top-legislature-first-reading"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-28-06",
-      "published": "2026-12-28T10:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Indian banks",
-      "headline": "Axis and Saraswat become the latest Indian banks to disclose cyber incidents",
-      "what": "At least eight Indian banks have reported cybersecurity incidents in the fortnight since 14 December, Moneycontrol reported on Monday, with Axis Bank and Saraswat Co-operative Bank the latest to disclose on Sunday. Axis told stock exchanges that a preliminary assessment found no impact on operations and that digital banking and payment services continued without interruption, while a detailed assessment is under way and the nature of the incident and any customer data involved were not disclosed. Saraswat temporarily suspended retail and corporate mobile banking, internet banking and its website, and said no customer account had been affected. The earlier disclosures came from Bank of India, CSB Bank, Indian Bank, Punjab and Sind Bank, Bank of Maharashtra and Kotak Mahindra Bank, and ranged from automated attacks on internet banking and suspected credential theft to unauthorised transfers, including Rs 92.54 crore moved from Bank of Maharashtra corporate accounts between 14 and 17 December. The banks' disclosures have established no common source or link between the incidents.",
-      "why": "The pattern matters more than any single disclosure, because eight lenders reporting incidents in two weeks, with services suspended at several of them, points to sustained pressure on Indian digital banking rather than isolated failures. The absence of a disclosed common link also means each bank still has to show whether its own controls, or a shared service provider, let the attackers in.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Moneycontrol",
-          "url": "https://www.moneycontrol.com/news/business/banks/8-banks-in-14-days-what-s-behind-the-string-of-cyber-incidents-at-axis-bank-kotak-and-others-14112310.html"
-        },
-        {
-          "label": "Business Today",
-          "url": "https://www.businesstoday.in/amp/markets/stocks/story/axis-bank-bank-of-india-csb-bank-kvb-sbi-life-shares-stocks-in-focus-after-cybersecurity-incidents-575833-2026-12-28"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-28-07",
-      "published": "2026-12-28T14:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Chinese state-owned banks",
-      "headline": "China's largest state banks plan higher cybersecurity budgets for 2027, Reuters reports",
-      "what": "Industrial and Commercial Bank of China, Agricultural Bank of China and China Construction Bank plan to raise cybersecurity spending by around 10 to 15 percent in 2027, Reuters reported on Monday, citing three people with knowledge of the matter. The money is intended for computer system upgrades, tighter security controls, stricter identity checks and wider trials of encryption designed to withstand attacks by future quantum computers. One of the three lenders plans an increase of around 15 percent after a rise of less than 5 percent this year, and an unnamed leading joint-stock bank plans to raise its budget for AI related security by more than 50 percent from a low base. The banks will also redirect some spending from cloud security toward protecting links with software supplied by outside vendors. Reuters said the three banks, the central bank and the financial regulator did not immediately respond to requests for comment, and that the sources declined to be identified because they were not authorised to speak to the media.",
-      "why": "The plans show three of the world's largest lenders treating AI assisted intrusion and future quantum decryption as budget items for next year rather than distant risks. A move to post-quantum cryptography could cost one large bank more than 50 million yuan a year and eventually require upgrades or replacement of servers and cash machines, so the spending decisions taken now will shape how quickly China's banking system can change the encryption protecting financial information.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-29-01",
       "published": "2026-12-29T00:00:00+05:30",
@@ -76,6 +20,62 @@
         {
           "label": "Precursor Security, tracking the Halo status page",
           "url": "https://www.precursorsecurity.com/blog/halo2shell-critical-halopsa-rce-vulnerability"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-29-02",
+      "published": "2026-12-29T08:00:00+05:30",
+      "category": "Industry",
+      "company": "Moore Threads",
+      "headline": "Moore Threads unveils MTT S6000 AI training chip and a 100,000 GPU cluster design",
+      "what": "Moore Threads introduced the MTT S6000 graphics processing unit for AI model training at its MUSA developer conference in Beijing on Tuesday, Nikkei Asia reported. The company said the S6000 delivers roughly three times the AI computing power of its previous generation, that a server with 16 of the chips can train models with tens of billions of parameters, and that 256 chips can be combined into a computing node for models with up to 10 trillion parameters. It also announced the MTT T1000 chip for AI inference in data centres and the MTT S180 graphics card for inference on edge devices such as personal computers. Chief executive Zhang Jianzhong gave no production timeline for the new chips. In a voluntary disclosure, the company said the new products are in technical alignment and order discussions with some key customers, have not generated sales revenue, and that its 100,000 GPU cluster design still awaits commercial validation.",
+      "why": "The launch shows a Chinese GPU maker moving beyond single accelerator cards toward servers, supernodes and cluster designs aimed at training very large models. The filing sets the limit on the announcement, because no customers, prices, delivery dates or sales revenue have been disclosed, so the commercial test is whether technical talks convert into orders that can be manufactured and delivered at scale.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training"
+        },
+        {
+          "label": "Moore Threads voluntary disclosure, CNINFO",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-29-03",
+      "published": "2026-12-29T10:00:00+05:30",
+      "category": "Quantum",
+      "company": "Ojanvu Quantum Labs",
+      "headline": "Ojanvu Quantum Labs launches Planck 2, a 336 qubit room temperature quantum computer",
+      "what": "Hyderabad based Ojanvu Quantum Labs launched Planck 2 on Tuesday, Moneycontrol reported. The company describes it as a 336 qubit room temperature photonic hybrid quantum computer that does not require liquid helium, dilution refrigerators or vacuum chambers, is designed to fit standard data centre racks, and is accessible through a public cloud platform using OpenQASM and Qiskit. Planck 2 has 336 programmable qubits built from 1,008 optical qumodes, with all to all connectivity supporting full scale Clifford entanglement and bounded non-Clifford circuits, according to the company. Ojanvu said the system can handle optimisation problems with 512 fully connected variables and more than 130,000 couplings in a single run, process up to 8,192 sparse optical Ising spins in under two seconds, and solve 64 by 64 linear systems. The performance figures are the company's own and were not independently verified in the report.",
+      "why": "A room temperature system in a standard rack would lower the infrastructure barrier that keeps most quantum computers in specialised laboratories, if the stated performance holds in outside use. The bounded circuit design and optimisation focus also set the limit, so independent benchmarks against well tuned classical solvers will decide where Planck 2 is useful in practice.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Moneycontrol",
+          "url": "https://www.moneycontrol.com/news/business/startup/hyderabad-based-startup-ojanvu-quantum-labs-launches-336-qubit-quantum-computer-that-operates-without-specialised-cooling-14112930.html"
+        },
+        {
+          "label": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/science/ojanvu-unveils-planck-2-a-room-temperature-quantum-computer/story"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-29-04",
+      "published": "2026-12-29T14:00:00+05:30",
+      "category": "Quantum",
+      "company": "Hong Kong Polytechnic University",
+      "headline": "PolyU establishes a 150 km quantum chip encryption network across Hong Kong",
+      "what": "The Research Institute for Quantum Technology at The Hong Kong Polytechnic University announced on Tuesday that it has established a 150 km high speed quantum chip based encryption network spanning eastern and western Hong Kong, built with telecommunications operators China Mobile Hong Kong and Hong Kong Broadband Network. The network has five central ports connecting the university campus in Hung Hom, two data centres in Tseung Kwan O and a data centre in Tuen Mun, among other locations, and follows a 55 km metropolitan network trial completed in November last year. The university said its quantum chips operate at a clock rate of 6.7 GHz and that the network is the first chip based quantum key distribution network tested over more than 150 km in a real commercial fibre environment. It runs quantum key distribution, post-quantum cryptography and Advanced Encryption Standard encryption together over the same fibre, and has entered a deployment and testing phase in a real world environment. The research findings have been accepted for presentation at an international academic conference.",
+      "why": "Testing chip based quantum key distribution over commercial fibre with operating telecom networks moves the technology beyond a laboratory link. Running it alongside post-quantum cryptography and existing encryption lets organisations add quantum resistant protection in layers without replacing current systems at once, while the testing phase still has to show how the network performs across live security scenarios.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "The Hong Kong Polytechnic University",
+          "url": "https://www.polyu.edu.hk/media/media-releases/2026/1229_polyu-establishes-150km-high-speed-quantum-chip-network/"
         }
       ]
     }
