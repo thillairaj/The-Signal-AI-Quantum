@@ -1,48 +1,8 @@
 {
-  "updated": "2026-12-30T08:03:21+05:30",
-  "next_update": "2026-12-30T10:00:00+05:30",
+  "updated": "2026-12-30T12:00:49+05:30",
+  "next_update": "2026-12-30T14:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-29-02",
-      "published": "2026-12-29T08:00:00+05:30",
-      "category": "Industry",
-      "company": "Moore Threads",
-      "headline": "Moore Threads unveils MTT S6000 AI training chip and a 100,000 GPU cluster design",
-      "what": "Moore Threads introduced the MTT S6000 graphics processing unit for AI model training at its MUSA developer conference in Beijing on Tuesday, Nikkei Asia reported. The company said the S6000 delivers roughly three times the AI computing power of its previous generation, that a server with 16 of the chips can train models with tens of billions of parameters, and that 256 chips can be combined into a computing node for models with up to 10 trillion parameters. It also announced the MTT T1000 chip for AI inference in data centres and the MTT S180 graphics card for inference on edge devices such as personal computers. Chief executive Zhang Jianzhong gave no production timeline for the new chips. In a voluntary disclosure, the company said the new products are in technical alignment and order discussions with some key customers, have not generated sales revenue, and that its 100,000 GPU cluster design still awaits commercial validation.",
-      "why": "The launch shows a Chinese GPU maker moving beyond single accelerator cards toward servers, supernodes and cluster designs aimed at training very large models. The filing sets the limit on the announcement, because no customers, prices, delivery dates or sales revenue have been disclosed, so the commercial test is whether technical talks convert into orders that can be manufactured and delivered at scale.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Nikkei Asia",
-          "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training"
-        },
-        {
-          "label": "Moore Threads voluntary disclosure, CNINFO",
-          "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-29-03",
-      "published": "2026-12-29T10:00:00+05:30",
-      "category": "Quantum",
-      "company": "Ojanvu Quantum Labs",
-      "headline": "Ojanvu Quantum Labs launches Planck 2, a 336 qubit room temperature quantum computer",
-      "what": "Hyderabad based Ojanvu Quantum Labs launched Planck 2 on Tuesday, Moneycontrol reported. The company describes it as a 336 qubit room temperature photonic hybrid quantum computer that does not require liquid helium, dilution refrigerators or vacuum chambers, is designed to fit standard data centre racks, and is accessible through a public cloud platform using OpenQASM and Qiskit. Planck 2 has 336 programmable qubits built from 1,008 optical qumodes, with all to all connectivity supporting full scale Clifford entanglement and bounded non-Clifford circuits, according to the company. Ojanvu said the system can handle optimisation problems with 512 fully connected variables and more than 130,000 couplings in a single run, process up to 8,192 sparse optical Ising spins in under two seconds, and solve 64 by 64 linear systems. The performance figures are the company's own and were not independently verified in the report.",
-      "why": "A room temperature system in a standard rack would lower the infrastructure barrier that keeps most quantum computers in specialised laboratories, if the stated performance holds in outside use. The bounded circuit design and optimisation focus also set the limit, so independent benchmarks against well tuned classical solvers will decide where Planck 2 is useful in practice.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Moneycontrol",
-          "url": "https://www.moneycontrol.com/news/business/startup/hyderabad-based-startup-ojanvu-quantum-labs-launches-336-qubit-quantum-computer-that-operates-without-specialised-cooling-14112930.html"
-        },
-        {
-          "label": "NewsBytes",
-          "url": "https://www.newsbytesapp.com/news/science/ojanvu-unveils-planck-2-a-room-temperature-quantum-computer/story"
-        }
-      ]
-    },
     {
       "id": "live-2026-12-29-04",
       "published": "2026-12-29T14:00:00+05:30",
@@ -76,6 +36,26 @@
         {
           "label": "BleepingComputer",
           "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-30-01",
+      "published": "2026-12-30T06:00:00+05:30",
+      "category": "Industry",
+      "company": "Oracle",
+      "headline": "Oracle to borrow up to 15.7 billion dollars from Broadcom to buy OpenAI Jalapeno chips, report says",
+      "what": "Oracle has arranged to borrow up to 15.7 billion dollars from Broadcom to purchase Jalapeno, the custom data centre chip OpenAI designed with Broadcom for AI inference, The Information reported on Tuesday, citing people familiar with the matter, and Reuters reported the account on Wednesday morning IST. Under the reported arrangement Oracle could own the chips outright and lease them back to OpenAI, and the total value of Oracle chip purchases could exceed the loan amount. The report describes it as the first financing arrangement of this kind for OpenAI. Oracle had disclosed a loan agreement of up to 15.7 billion dollars in a filing earlier in December without naming the supplier, and Broadcom had separately disclosed a loan of the same size to finance a customer AI equipment purchases without naming the customer. Reuters said it could not immediately verify the report, and Oracle, Broadcom and OpenAI did not immediately respond to requests for comment outside regular business hours.",
+      "why": "The structure shows how the cost of AI computing capacity is being financed rather than paid for upfront, with the chip supplier also acting as lender and the cloud provider owning equipment that the model developer then leases. The matching loan disclosures give the reported figure a filing record, while the identities of the parties to those filings remain unconfirmed by the companies, so confirmation from Oracle, Broadcom or OpenAI is the next fact to watch.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+        },
+        {
+          "label": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
         }
       ]
     }
