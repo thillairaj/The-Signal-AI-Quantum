@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-31T00:02:11+05:30",
-  "next_update": "2026-12-31T02:00:00+05:30",
+  "updated": "2026-12-31T04:01:28+05:30",
+  "next_update": "2026-12-31T06:00:00+05:30",
   "delay_hours": 2,
   "items": [
+    {
+      "id": "live-2026-12-31-01",
+      "published": "2026-12-31T00:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Anthropic",
+      "headline": "Anthropic foiled hacking attempts around the time of the Google AI breach, source says",
+      "what": "Anthropic detected and stopped attempts to break into its systems that were similar to the intrusion Google disclosed on Tuesday, a source familiar with the matter told Reuters on Wednesday. The source said Anthropic has no indication that anything was stolen and found no impact to its source code, customer and employee data, models or model weights. Reuters could not establish whether the same actor was behind the Google intrusion, in which an attacker copied code for the Gemini 4 Hydrogen and Gemini 4 Carbon models on 24 and 25 December, and the attempts against Anthropic. Google said in its disclosure that it was aware of other attempts to steal model code from other AI companies, without naming them. OpenAI, Meta and SpaceX did not immediately respond to Reuters requests for comment, and the FBI declined to comment.",
+      "why": "The attempts extend the Google disclosure from a single company incident to a pattern of targeting frontier AI developers over the Christmas period, following the security incident Mistral reported in its testing environments two days before the Google disclosure. Whether one actor is behind these incidents, and whether other laboratories were targeted, are the next facts to watch, because model code and weights are the assets these companies spend the most to create and protect.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+        }
+      ]
+    },
     {
       "id": "live-2026-12-30-03",
       "published": "2026-12-30T22:00:00+05:30",
