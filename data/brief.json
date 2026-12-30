@@ -10747,6 +10747,196 @@
           "why": "Procurement conditions and six-month progress reporting are the mechanisms that would turn post-quantum migration from agency plans into tracked, funded work for vendors and integrators."
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "category": "AI",
+          "company": "Anthropic",
+          "headline": "Anthropic removes undisclosed device check from Claude Desktop and deletes its data",
+          "id": "brief-2026-12-30-01",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/"
+            }
+          ],
+          "summary": "Anthropic said a fraud prevention test ran in Claude Desktop from 15 to 27 December on fewer than 10 percent of Free, Pro, Max and Ultra accounts, collecting device identifiers, hardware details and system settings, and that it did not read chats, documents or typed input. The company said the test is off for all users, the collected data is being deleted, and updating the app removes the inactive code, with similar code in its iOS and Android apps also turned off. The module, known publicly as Umber Finch, was found by outside developers before Anthropic published its explanation on 29 December.",
+          "why": "Undisclosed telemetry in a widely used AI app affects trust in desktop assistants, so users need clear notice of what an app collects and a way to remove it."
+        },
+        {
+          "category": "Quantum",
+          "company": "Ojanvu Quantum Labs",
+          "headline": "Ojanvu Quantum Labs launches Planck 2, a 336 qubit room temperature quantum computer",
+          "id": "brief-2026-12-30-02",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/business/startup/hyderabad-based-startup-ojanvu-quantum-labs-launches-336-qubit-quantum-computer-that-operates-without-specialised-cooling-14112930.html"
+            },
+            {
+              "label": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/science/ojanvu-unveils-planck-2-a-room-temperature-quantum-computer/story"
+            }
+          ],
+          "summary": "Hyderabad based Ojanvu Quantum Labs launched Planck 2 on Tuesday, Moneycontrol reported, describing it as a 336 qubit room temperature photonic hybrid system that fits standard data centre racks without liquid helium, dilution refrigerators or vacuum chambers. The company said the system is accessible through a public cloud platform using OpenQASM and Qiskit, and gave performance figures for optimisation and linear systems that were not independently verified in the report.",
+          "why": "Room temperature operation in a standard rack lowers the facility barrier for quantum systems, and independent benchmarks against tuned classical solvers decide where the machine is useful."
+        },
+        {
+          "category": "Quantum",
+          "company": "Hong Kong Polytechnic University",
+          "headline": "PolyU establishes a 150 km quantum chip encryption network across Hong Kong",
+          "id": "brief-2026-12-30-03",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "The Hong Kong Polytechnic University",
+              "url": "https://www.polyu.edu.hk/media/media-releases/2026/1229_polyu-establishes-150km-high-speed-quantum-chip-network/"
+            }
+          ],
+          "summary": "The Hong Kong Polytechnic University said its Research Institute for Quantum Technology has established a 150 km quantum chip based encryption network across Hong Kong with China Mobile Hong Kong and Hong Kong Broadband Network, connecting five central ports including its Hung Hom campus and data centres in Tseung Kwan O and Tuen Mun. The university said its quantum chips run at a 6.7 GHz clock rate and that the network runs quantum key distribution, post-quantum cryptography and AES encryption together over the same commercial fibre. It has entered a deployment and testing phase in a real world environment.",
+          "why": "Testing chip based quantum key distribution on operating telecom fibre shows how quantum resistant layers can be added alongside current encryption without replacing existing systems at once."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "Linode",
+          "headline": "Linode Cloud Manager and API issue runs for about five hours on Tuesday",
+          "id": "brief-2026-12-30-04",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "Linode Status",
+              "url": "https://status.linode.com/incidents/qj2ql2rznjsk"
+            }
+          ],
+          "summary": "Linode reported a service issue affecting its Cloud Manager and API from 16:29 UTC on Tuesday, said it had identified the issue at 17:32 UTC and corrected it by 17:54 UTC, then monitored the service before marking the incident resolved at 21:24 UTC. The status page does not state a cause or say that customer workloads were affected.",
+          "why": "When a cloud control plane is unavailable, teams cannot provision, change or inspect resources through the console or API even if running workloads continue, so automation needs retry and fallback paths."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "Ansible Galaxy",
+          "headline": "Attackers breach Ansible Galaxy and query users' GitHub OAuth tokens",
+          "id": "brief-2026-12-30-05",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+            }
+          ],
+          "summary": "Attackers compromised Ansible Galaxy, the public registry for shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, The Hacker News reported on Tuesday, citing security company StepSecurity. The last upload queried Galaxy's database for users' GitHub OAuth tokens, and nothing published so far establishes that any token was taken or used. The Ansible Community team took Galaxy offline on Saturday, rotated credentials and ended every Galaxy session, and researchers advise anyone who signed in with GitHub to revoke the registry's access in their GitHub settings.",
+          "why": "Automation registries hold tokens that reach into source control and cloud accounts, so a registry breach forces credential rotation well beyond the registry itself."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "Google",
+          "headline": "Google says an attacker copied Gemini 4 model code from a testing environment",
+          "id": "brief-2026-12-30-06",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "Google",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            },
+            {
+              "label": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+            }
+          ],
+          "summary": "Google disclosed on Tuesday that an attacker entered a standalone cloud testing environment hosting Gemini models on 24 and 25 December by exploiting a vulnerability involving an employee credential, and obtained copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. Parent company Alphabet reported the incident to the US Securities and Exchange Commission as a material cybersecurity incident. Google said there are no signs of model tampering or unauthorised access to customer, user or training data, and that products and operations continue to run normally.",
+          "why": "Model code is a closely guarded asset at a frontier AI lab, and the stated limits of the intrusion decide whether the loss is contained or useful to a rival."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "Citrix",
+          "headline": "Citrix discloses Endpoint Management cloud breach and urges credential rotation",
+          "id": "brief-2026-12-30-07",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+            },
+            {
+              "label": "The Hacker News",
+              "url": "http://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+            }
+          ],
+          "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on 24 December stole sensitive data including credentials and API keys, BleepingComputer reported on Tuesday. Citrix said the attackers reached service credentials, customer databases and backup data after exploiting an Apache Axis vulnerability tracked as CVE-2026-90436, and that it has revoked the attacker's access, rebuilt the cloud environment on new servers and rotated Citrix-managed secrets. It advised all cloud customers to rotate access tokens and API keys, renew certificates, and reset Active Directory and Microsoft Entra ID credentials provisioned through the service.",
+          "why": "Device management services store secrets that reach into directories, Wi-Fi and VPN access, so one hosted breach creates rotation work across every connected customer estate."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "SonicWall",
+          "headline": "CISA confirms SonicWall authentication bypass is being exploited in attacks",
+          "id": "brief-2026-12-30-08",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+            }
+          ],
+          "summary": "The US Cybersecurity and Infrastructure Security Agency has confirmed that a patched SonicWall authentication bypass, tracked as CVE-2026-152654, is being exploited in attacks and ordered federal agencies to secure their systems by Thursday, BleepingComputer reported on Tuesday. The flaw affects the management console REST API of SonicWall SMA1000 Series appliances and can let a remote attacker without privileges take over the underlying operating system if the SSH service is also reachable. SonicWall said it is aware of suspected exploitation attempts and that exploitation affecting customer systems remains unconfirmed.",
+          "why": "Remote access appliances sit on the network edge, so an exploited login bypass on an unpatched unit can become an entry point into the internal network."
+        },
+        {
+          "category": "Industry",
+          "company": "Moore Threads",
+          "headline": "Moore Threads unveils MTT S6000 AI training chip and a 100,000 GPU cluster design",
+          "id": "brief-2026-12-30-09",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "Nikkei Asia",
+              "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training"
+            },
+            {
+              "label": "Moore Threads voluntary disclosure, CNINFO",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+            }
+          ],
+          "summary": "Moore Threads introduced the MTT S6000 graphics processing unit for AI model training at its MUSA developer conference in Beijing on Tuesday, Nikkei Asia reported, saying it delivers roughly three times the AI computing power of its previous generation and that 256 chips can be combined into a node for models with up to 10 trillion parameters. The company also announced the MTT T1000 chip for data centre inference and gave no production timeline. In a voluntary disclosure it said the new products are in technical alignment and order discussions with some key customers and have not generated sales revenue.",
+          "why": "A Chinese GPU maker is moving from single cards toward servers and cluster designs for training large models, and orders, prices and delivery dates decide the commercial result."
+        },
+        {
+          "category": "Industry",
+          "company": "Robbyant",
+          "headline": "Robbyant raises 6 billion yuan in Series A for robot foundation models",
+          "id": "brief-2026-12-30-10",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "Reuters via Channel News Asia",
+              "url": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"
+            }
+          ],
+          "summary": "Robbyant, the embodied AI company founded by Ant Group, said on Tuesday it raised 6 billion yuan, about 840 million US dollars, in a Series A financing backed by more than 20 strategic and financial investors, Reuters reported. The company said the capital is to further develop its embodied-native foundation models and accelerate their commercial deployment, and it did not disclose its valuation. Robbyant was founded in December 2024 and is focused on general-purpose intelligence for robots.",
+          "why": "Large funding for robot foundation models shows capital moving toward general robot software, and deployment in real settings is the test of the approach."
+        },
+        {
+          "category": "Policy",
+          "company": "China Ministry of Commerce",
+          "headline": "China export controls on certain legged robots take effect on 29 December",
+          "id": "brief-2026-12-30-11",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "Announcement No. 63 of 2026, English text",
+              "url": "https://www.waisf.org/page/chinas-ministry-of-commerce-and-the-general-administration-of-customs-have-announced-a-decision-to-impose-export-controls-on-certain-items-related-to-legged-robots/"
+            },
+            {
+              "label": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/technology/tech-news/starting-december-29-china-restricts-export-of-legged-robots-and-related-technologies-on-chinese-armys-request-heres-what-national-security-rules-on-robot-dogs-say/articleshow/137125858.cms"
+            }
+          ],
+          "summary": "China's Ministry of Commerce and General Administration of Customs Announcement No. 63 of 2026, issued on 30 November, took effect on 29 December and added certain legged robot items to the dual-use export control list. The announcement covers legged and wheel-legged robots meeting stated thresholds, such as a total weight of 80 kg or more including battery, integrated joints designed for controlled robots, and software and technology specially designed for legged robots. Exporters of the listed items apply for a licence from the competent commerce department under the State Council, and the announcement states its purpose as safeguarding national security and interests.",
+          "why": "Robotics hardware, joints, software and technology now sit inside China's dual-use licensing system, so exporters and buyers need classification checks against the stated thresholds."
+        }
+      ]
     }
   ]
 }

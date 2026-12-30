@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 01:35:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:30:38 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Linode Cloud Manager and API issue runs for about five hours on Tuesday</title>
+      <link>https://signal.luzovi.com/brief/2026-12-30/04/</link>
+      <guid isPermaLink="false">brief-2026-12-30-04</guid>
+      <pubDate>Wed, 30 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Linode reported a service issue affecting its Cloud Manager and API from 16:29 UTC on Tuesday, said it had identified the issue at 17:32 UTC and corrected it by 17:54 UTC, then monitored the service before marking the incident resolved at 21:24 UTC. The status page does not state a cause or say that customer workloads were affected. Why it matters for tech: When a cloud control plane is unavailable, teams cannot provision, change or inspect resources through the console or API even if running workloads continue, so automation needs retry and fallback paths.</description>
+      <content:encoded><![CDATA[<p>Linode reported a service issue affecting its Cloud Manager and API from 16:29 UTC on Tuesday, said it had identified the issue at 17:32 UTC and corrected it by 17:54 UTC, then monitored the service before marking the incident resolved at 21:24 UTC. The status page does not state a cause or say that customer workloads were affected.</p><p><strong>Why it matters for tech:</strong> When a cloud control plane is unavailable, teams cannot provision, change or inspect resources through the console or API even if running workloads continue, so automation needs retry and fallback paths.</p><p>Source: </p><ul><li><a href="https://status.linode.com/incidents/qj2ql2rznjsk">Linode Status</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Attackers breach Ansible Galaxy and query users' GitHub OAuth tokens</title>
+      <link>https://signal.luzovi.com/brief/2026-12-30/05/</link>
+      <guid isPermaLink="false">brief-2026-12-30-05</guid>
+      <pubDate>Wed, 30 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Attackers compromised Ansible Galaxy, the public registry for shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, The Hacker News reported on Tuesday, citing security company StepSecurity. The last upload queried Galaxy's database for users' GitHub OAuth tokens, and nothing published so far establishes that any token was taken or used. The Ansible Community team took Galaxy offline on Saturday, rotated credentials and ended every Galaxy session, and researchers advise anyone who signed in with GitHub to revoke the registry's access in their GitHub settings. Why it matters for tech: Automation registries hold tokens that reach into source control and cloud accounts, so a registry breach forces credential rotation well beyond the registry itself.</description>
+      <content:encoded><![CDATA[<p>Attackers compromised Ansible Galaxy, the public registry for shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, The Hacker News reported on Tuesday, citing security company StepSecurity. The last upload queried Galaxy's database for users' GitHub OAuth tokens, and nothing published so far establishes that any token was taken or used. The Ansible Community team took Galaxy offline on Saturday, rotated credentials and ended every Galaxy session, and researchers advise anyone who signed in with GitHub to revoke the registry's access in their GitHub settings.</p><p><strong>Why it matters for tech:</strong> Automation registries hold tokens that reach into source control and cloud accounts, so a registry breach forces credential rotation well beyond the registry itself.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Microsoft review says 57 Azure regions saw some impact in 13 December storage failure</title>
       <link>https://signal.luzovi.com/brief/2026-12-28/05/</link>

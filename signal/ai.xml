@@ -4,8 +4,17 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 01:35:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:30:38 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic removes undisclosed device check from Claude Desktop and deletes its data</title>
+      <link>https://signal.luzovi.com/brief/2026-12-30/01/</link>
+      <guid isPermaLink="false">brief-2026-12-30-01</guid>
+      <pubDate>Wed, 30 Dec 2026 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Anthropic said a fraud prevention test ran in Claude Desktop from 15 to 27 December on fewer than 10 percent of Free, Pro, Max and Ultra accounts, collecting device identifiers, hardware details and system settings, and that it did not read chats, documents or typed input. The company said the test is off for all users, the collected data is being deleted, and updating the app removes the inactive code, with similar code in its iOS and Android apps also turned off. The module, known publicly as Umber Finch, was found by outside developers before Anthropic published its explanation on 29 December. Why it matters for tech: Undisclosed telemetry in a widely used AI app affects trust in desktop assistants, so users need clear notice of what an app collects and a way to remove it.</description>
+      <content:encoded><![CDATA[<p>Anthropic said a fraud prevention test ran in Claude Desktop from 15 to 27 December on fewer than 10 percent of Free, Pro, Max and Ultra accounts, collecting device identifiers, hardware details and system settings, and that it did not read chats, documents or typed input. The company said the test is off for all users, the collected data is being deleted, and updating the app removes the inactive code, with similar code in its iOS and Android apps also turned off. The module, known publicly as Umber Finch, was found by outside developers before Anthropic published its explanation on 29 December.</p><p><strong>Why it matters for tech:</strong> Undisclosed telemetry in a widely used AI app affects trust in desktop assistants, so users need clear notice of what an app collects and a way to remove it.</p><p>Source: </p><ul><li><a href="https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/">MacRumors</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Google DeepMind adds Gemini safeguards against breaking widely used cryptography</title>
       <link>https://signal.luzovi.com/brief/2026-12-28/01/</link>
