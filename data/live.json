@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T04:01:28+05:30",
-  "next_update": "2026-12-31T06:00:00+05:30",
+  "updated": "2026-12-31T08:02:01+05:30",
+  "next_update": "2026-12-31T10:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -16,6 +16,26 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+        }
+      ]
+    },
+    {
+      "id": "live-2026-12-30-04",
+      "published": "2026-12-30T22:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Zoho",
+      "headline": "Zoho says customer records were copied after two employee accounts were compromised",
+      "what": "Zoho said in a security notice published on Wednesday night IST that two of its employees were tricked in a social engineering attack and their work accounts were compromised, and that one of the accounts was used to copy information from the system where Zoho keeps its customer records. The company said it has shut off that access completely, secured both accounts, and is checking for other unusual activity while its investigation continues. The copied information may include names, job titles, email addresses, phone numbers, company names and addresses, details of subscriptions, renewals, invoices, payments and contracts, and records of interactions with its sales and support teams. Zoho said the data customers store in its applications was not exposed, and neither were card numbers, bank account numbers, or login credentials such as password hashes and tokens. The company is notifying affected customers directly and informing authorities where required, but it has not said how many customers are affected or when the accounts were taken over.",
+      "why": "Contact details combined with real invoice, renewal and contract information give attackers the material to impersonate Zoho or another business contact convincingly, including in payment requests, which is why Zoho told customers to ignore messages asking for payment into a different bank account or by a different method and to verify payment requests before paying. The incident also shows the exposure that sits in customer record systems even when application data and credentials are untouched, because a single compromised employee account was enough to copy the records. The number of affected customers and the period of unauthorised access are the next facts to watch.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Zoho security notice",
+          "url": "https://blog.zoho.com/general/security-notice.html"
+        },
+        {
+          "label": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
         }
       ]
     },
@@ -48,26 +68,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-30-01",
-      "published": "2026-12-30T06:00:00+05:30",
-      "category": "Industry",
-      "company": "Oracle",
-      "headline": "Oracle to borrow up to 15.7 billion dollars from Broadcom to buy OpenAI Jalapeno chips, report says",
-      "what": "Oracle has arranged to borrow up to 15.7 billion dollars from Broadcom to purchase Jalapeno, the custom data centre chip OpenAI designed with Broadcom for AI inference, The Information reported on Tuesday, citing people familiar with the matter, and Reuters reported the account on Wednesday morning IST. Under the reported arrangement Oracle could own the chips outright and lease them back to OpenAI, and the total value of Oracle chip purchases could exceed the loan amount. The report describes it as the first financing arrangement of this kind for OpenAI. Oracle had disclosed a loan agreement of up to 15.7 billion dollars in a filing earlier in December without naming the supplier, and Broadcom had separately disclosed a loan of the same size to finance a customer AI equipment purchases without naming the customer. Reuters said it could not immediately verify the report, and Oracle, Broadcom and OpenAI did not immediately respond to requests for comment outside regular business hours.",
-      "why": "The structure shows how the cost of AI computing capacity is being financed rather than paid for upfront, with the chip supplier also acting as lender and the cloud provider owning equipment that the model developer then leases. The matching loan disclosures give the reported figure a filing record, while the identities of the parties to those filings remain unconfirmed by the companies, so confirmation from Oracle, Broadcom or OpenAI is the next fact to watch.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
-        },
-        {
-          "label": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
         }
       ]
     }
