@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 01:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:30:52 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amazon RDS Blue/Green Deployments can now change database encryption with minimal downtime</title>
+      <link>https://signal.luzovi.com/brief/2026-12-31/05/</link>
+      <guid isPermaLink="false">brief-2026-12-31-05</guid>
+      <pubDate>Thu, 31 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Amazon Web Services said Amazon RDS Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service key than the blue environment. Teams can use it to encrypt an unencrypted database or move an encrypted database to another key, keeping the green environment in sync through replication before switching over. AWS said the feature is available for Aurora MySQL and PostgreSQL compatible editions and RDS for MySQL, PostgreSQL and MariaDB in all AWS Regions. Why it matters for tech: Encryption key changes are a common compliance task, and a replicated switchover path reduces the downtime planning needed for database key rotation.</description>
+      <content:encoded><![CDATA[<p>Amazon Web Services said Amazon RDS Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service key than the blue environment. Teams can use it to encrypt an unencrypted database or move an encrypted database to another key, keeping the green environment in sync through replication before switching over. AWS said the feature is available for Aurora MySQL and PostgreSQL compatible editions and RDS for MySQL, PostgreSQL and MariaDB in all AWS Regions.</p><p><strong>Why it matters for tech:</strong> Encryption key changes are a common compliance task, and a replicated switchover path reduces the downtime planning needed for database key rotation.</p><p>Source: </p><ul><li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/">AWS What's New</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kubernetes 1.38 raises Pod write throughput to 4,800 per second in project benchmarks</title>
+      <link>https://signal.luzovi.com/brief/2026-12-31/06/</link>
+      <guid isPermaLink="false">brief-2026-12-31-06</guid>
+      <pubDate>Thu, 31 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>The Kubernetes project reported that version 1.38 cut overall per request memory allocations by 30 percent since the previous release, with update and patch allocations down about 40 percent and watch allocations down 73 percent. In its benchmark, the healthy write ceiling for Pod objects rose from 1,800 queries per second in version 1.36 to 4,800 in version 1.38, without changes to etcd, and API server CPU at 1,000 writes per second fell 54 percent. The project also ran 5,000 node scale tests carrying 4.5 GB of total Pod resources, triple the version 1.37 footprint. Why it matters for tech: Control plane write limits decide how large a cluster can grow before status updates queue, so allocation cuts help platform teams scale without new hardware.</description>
+      <content:encoded><![CDATA[<p>The Kubernetes project reported that version 1.38 cut overall per request memory allocations by 30 percent since the previous release, with update and patch allocations down about 40 percent and watch allocations down 73 percent. In its benchmark, the healthy write ceiling for Pod objects rose from 1,800 queries per second in version 1.36 to 4,800 in version 1.38, without changes to etcd, and API server CPU at 1,000 writes per second fell 54 percent. The project also ran 5,000 node scale tests carrying 4.5 GB of total Pod resources, triple the version 1.37 footprint.</p><p><strong>Why it matters for tech:</strong> Control plane write limits decide how large a cluster can grow before status updates queue, so allocation cuts help platform teams scale without new hardware.</p><p>Source: </p><ul><li><a href="https://freenode.net/article/kubernetes-1-38-lifts-api-server-write-ceiling-by-cutting-allocations">Freenode summary of Kubernetes blog</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Linode Cloud Manager and API issue runs for about five hours on Tuesday</title>
       <link>https://signal.luzovi.com/brief/2026-12-30/04/</link>

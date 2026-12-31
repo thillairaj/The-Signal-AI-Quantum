@@ -10937,6 +10937,192 @@
           "why": "Robotics hardware, joints, software and technology now sit inside China's dual-use licensing system, so exporters and buyers need classification checks against the stated thresholds."
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "category": "AI",
+          "company": "SpaceX",
+          "headline": "SpaceX engineers used Anthropic models to train Grok without permission, report says",
+          "id": "brief-2026-12-31-01",
+          "source_date": "2026-12-30",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+            },
+            {
+              "label": "The Straits Times",
+              "url": "https://www.straitstimes.com/world/united-states/spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports"
+            }
+          ],
+          "summary": "The New York Times reported on 30 December that SpaceX engineers used Anthropic models to train the Grok chatbot for more than a year, a practice known as distillation, and that access for SpaceX and Tesla staff was cut last month after Anthropic leaders complained. Reuters reported that projects involving hundreds of workers training Grok on Anthropic models were shut down, and that Anthropic and SpaceX did not immediately respond to its requests for comment. Elon Musk later said on X that he had briefly cut off access over a data ownership dispute and restored it within a few days, according to Reuters reporting carried by The Straits Times.",
+          "why": "Model distillation terms now affect access between rival labs, so teams using one provider's model to build another need clear written permission and audit trails."
+        },
+        {
+          "category": "AI",
+          "company": "Domyn",
+          "headline": "Domyn leads Italy's bid to host an EU AI gigafactory as five bids arrive",
+          "id": "brief-2026-12-31-02",
+          "source_date": "2026-12-30",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/"
+            }
+          ],
+          "summary": "Domyn has submitted Italy's bid to host one of the European Union's planned AI gigafactories, a person familiar with the matter told Reuters on 30 December. The European Commission launched a tender in July to establish seven AI gigafactories across the bloc, seeking to mobilise more than 30 billion euros of investment, including at least 20 billion euros from the private sector. A Commission spokesperson said five bids had been received from industrial consortia in Germany, Italy, Spain and Portugal.",
+          "why": "Gigafactory bids decide where large AI training capacity is built in Europe, which affects compute access, energy demand and supplier choices for years."
+        },
+        {
+          "category": "Quantum",
+          "company": "Quantum X Labs",
+          "headline": "Quantum X Labs runs its Qatacomb encryption experiment on Rigetti's 108 qubit processor",
+          "id": "brief-2026-12-31-03",
+          "source_date": "2026-12-30",
+          "sources": [
+            {
+              "label": "Morningstar (GlobeNewswire)",
+              "url": "https://www.morningstar.com/news/globe-newswire/9903301/quantum-x-labs-validates-quantum-encryption-using-rigetti-technology-amid-us-government-push-to-address-emerging-quantum-cybersecurity-threats"
+            }
+          ],
+          "summary": "Quantum X Labs said on 30 December that its Qatacomb quantum encryption technology completed an end to end encryption and decryption experiment on Rigetti Computing's 108 qubit Cepheus-1-108Q processor, accessed through Amazon Braket. The company said the test follows an earlier demonstration on IBM's 156 qubit Heron r2 processor, so the scheme has now run on commercial quantum computers from two manufacturers. The announcement also states that the experiment does not independently establish the mathematical security guarantee.",
+          "why": "Running the same encryption scheme on two vendors' hardware is a practical portability check, and the stated limit keeps the security claim separate from the hardware result."
+        },
+        {
+          "category": "Quantum",
+          "company": "UC San Diego",
+          "headline": "UC San Diego gets 6 million dollars to lead a statewide quantum computing centre",
+          "id": "brief-2026-12-31-04",
+          "source_date": "2026-12-30",
+          "sources": [
+            {
+              "label": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/"
+            }
+          ],
+          "summary": "The University of California San Diego has been awarded 6 million dollars by the state of California to establish a Quantum California Innovation Center, part of a 30 million dollar statewide investment in quantum science and technology announced on 29 December. Based at the Qualcomm Institute, the centre will give researchers across California universities access to quantum computing systems and software, with courses, online training and technical support. A separate 250,000 dollar award will fund three quantum optics laboratory stations and a new undergraduate course aiming to reach 520 students.",
+          "why": "Shared access and training decide whether quantum hardware is usable beyond a few specialist labs, so centre funding affects skills as much as research output."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "Amazon Web Services",
+          "headline": "Amazon RDS Blue/Green Deployments can now change database encryption with minimal downtime",
+          "id": "brief-2026-12-31-05",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "AWS What's New",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/"
+            }
+          ],
+          "summary": "Amazon Web Services said Amazon RDS Blue/Green Deployments now support encrypting the green environment with a different AWS Key Management Service key than the blue environment. Teams can use it to encrypt an unencrypted database or move an encrypted database to another key, keeping the green environment in sync through replication before switching over. AWS said the feature is available for Aurora MySQL and PostgreSQL compatible editions and RDS for MySQL, PostgreSQL and MariaDB in all AWS Regions.",
+          "why": "Encryption key changes are a common compliance task, and a replicated switchover path reduces the downtime planning needed for database key rotation."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "Kubernetes",
+          "headline": "Kubernetes 1.38 raises Pod write throughput to 4,800 per second in project benchmarks",
+          "id": "brief-2026-12-31-06",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "Freenode summary of Kubernetes blog",
+              "url": "https://freenode.net/article/kubernetes-1-38-lifts-api-server-write-ceiling-by-cutting-allocations"
+            }
+          ],
+          "summary": "The Kubernetes project reported that version 1.38 cut overall per request memory allocations by 30 percent since the previous release, with update and patch allocations down about 40 percent and watch allocations down 73 percent. In its benchmark, the healthy write ceiling for Pod objects rose from 1,800 queries per second in version 1.36 to 4,800 in version 1.38, without changes to etcd, and API server CPU at 1,000 writes per second fell 54 percent. The project also ran 5,000 node scale tests carrying 4.5 GB of total Pod resources, triple the version 1.37 footprint.",
+          "why": "Control plane write limits decide how large a cluster can grow before status updates queue, so allocation cuts help platform teams scale without new hardware."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "Anthropic",
+          "headline": "Anthropic foiled hacking attempts around the time of the Google AI breach, source says",
+          "id": "brief-2026-12-31-07",
+          "source_date": "2026-12-30",
+          "sources": [
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
+            }
+          ],
+          "summary": "Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, a source familiar with the matter told Reuters on 30 December, adding that Anthropic has no indication anything was stolen. The source said Anthropic found no impact to source code, customer and employee data, models or model weights. Reuters could not establish whether the same actor was responsible for the Google intrusion and the attempted break in at Anthropic.",
+          "why": "Frontier model code and weights are now direct targets, so labs need intrusion detection and disclosure paths that cover model assets, not only customer data."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "CISA",
+          "headline": "CISA adds four actively exploited flaws in GLPI, CAREL and Nu.Validator to its catalog",
+          "id": "brief-2026-12-31-08",
+          "source_date": "2026-12-29",
+          "sources": [
+            {
+              "label": "CISA",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+            },
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+            }
+          ],
+          "summary": "The US Cybersecurity and Infrastructure Security Agency added four vulnerabilities to its Known Exploited Vulnerabilities Catalog on 29 December, based on evidence of active exploitation. The entries cover Teclib GLPI, the pluginsGLPI GenericObject plugin, CAREL boss supervisors and Validator Nu.Validator, including weak credentials and code generation flaws. CISA said its binding operational directive requires federal civilian agencies to prioritise rapid remediation of catalog flaws on publicly exposed assets.",
+          "why": "Catalog listing is a patch priority signal for any team running these products, especially where the affected system is reachable from the internet."
+        },
+        {
+          "category": "Industry",
+          "company": "NRG Energy",
+          "headline": "NRG signs 15 year deal to supply about 1 gigawatt to an unnamed AI hyperscaler in Texas",
+          "id": "brief-2026-12-31-09",
+          "source_date": "2026-12-30",
+          "sources": [
+            {
+              "label": "NRG Energy",
+              "url": "https://www.nrg.com/en/about/newsroom/2026/46251"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/"
+            }
+          ],
+          "summary": "NRG Energy said on 30 December that it has signed a long term power purchase agreement with an investment grade global cloud and AI hyperscaler to serve approximately one gigawatt of new data centre load in Texas. NRG plans to develop, own and operate a co-located 1.2 gigawatt natural gas plant near Donie, Texas, with the additional 200 megawatts available to the ERCOT grid, in an approximately 3.2 billion dollar project. The company said the first unit is due online in late 2029, with full contracted capacity by early 2030, subject to business milestones and local agreements.",
+          "why": "Power contracts now gate data centre timelines, and pairing new load with new generation is becoming a condition for large AI sites."
+        },
+        {
+          "category": "Industry",
+          "company": "Oracle",
+          "headline": "Oracle to borrow up to 15.7 billion dollars from Broadcom to buy OpenAI Jalapeno chips, report says",
+          "id": "brief-2026-12-31-10",
+          "source_date": "2026-12-30",
+          "sources": [
+            {
+              "label": "Reuters via Channel News Asia",
+              "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+            }
+          ],
+          "summary": "The Information reported that Oracle has arranged to borrow up to 15.7 billion dollars from Broadcom to purchase OpenAI's custom designed Jalapeno chips, under an arrangement that could see Oracle own the chips and lease them back to OpenAI. Reuters said it could not immediately verify the report, Oracle declined to comment, and Broadcom and OpenAI did not immediately respond. Oracle had disclosed a loan agreement for up to 15.7 billion dollars in a filing earlier in December without naming the supplier, and Broadcom separately disclosed a loan of the same size without naming the customer.",
+          "why": "Supplier financed chip purchases shift who carries the debt for AI capacity, so the financing structure matters alongside the hardware itself."
+        },
+        {
+          "category": "Policy",
+          "company": "National Security Agency",
+          "headline": "US agencies name encryption algorithms to move off quickly in post quantum guidance",
+          "id": "brief-2026-12-31-11",
+          "source_date": "2026-12-30",
+          "sources": [
+            {
+              "label": "National Security Agency",
+              "url": "https://www.nsa.gov/DesktopModules/ArticleCS/Print.aspx?PortalId=75&ModuleId=12594&Article=4687735"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+            }
+          ],
+          "summary": "The US government published follow up guidance on 30 December naming cryptographic algorithms that should be migrated to post quantum cryptography on an accelerated timeline for sensitive information. The list covers DSA, deprecated Diffie-Hellman groups, elliptic curve pairing based cryptography, and prime field elliptic curves other than P-384 or P-521, including P-256 and Ed25519. The statement said DSA, the deprecated Diffie-Hellman groups and pairing based cryptography are the most vulnerable and should be mitigated immediately, and it linked the risk to mathematical discoveries by US frontier AI labs.",
+          "why": "Named algorithms give security teams a concrete migration order for certificates, VPNs and signatures instead of a general post quantum warning."
+        }
+      ]
     }
   ]
 }

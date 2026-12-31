@@ -4,8 +4,17 @@
     <title>Signal Brief · Policy</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 01:30:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:30:52 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/policy.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>US agencies name encryption algorithms to move off quickly in post quantum guidance</title>
+      <link>https://signal.luzovi.com/brief/2026-12-31/11/</link>
+      <guid isPermaLink="false">brief-2026-12-31-11</guid>
+      <pubDate>Thu, 31 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Policy</category>
+      <description>The US government published follow up guidance on 30 December naming cryptographic algorithms that should be migrated to post quantum cryptography on an accelerated timeline for sensitive information. The list covers DSA, deprecated Diffie-Hellman groups, elliptic curve pairing based cryptography, and prime field elliptic curves other than P-384 or P-521, including P-256 and Ed25519. The statement said DSA, the deprecated Diffie-Hellman groups and pairing based cryptography are the most vulnerable and should be mitigated immediately, and it linked the risk to mathematical discoveries by US frontier AI labs. Why it matters for tech: Named algorithms give security teams a concrete migration order for certificates, VPNs and signatures instead of a general post quantum warning.</description>
+      <content:encoded><![CDATA[<p>The US government published follow up guidance on 30 December naming cryptographic algorithms that should be migrated to post quantum cryptography on an accelerated timeline for sensitive information. The list covers DSA, deprecated Diffie-Hellman groups, elliptic curve pairing based cryptography, and prime field elliptic curves other than P-384 or P-521, including P-256 and Ed25519. The statement said DSA, the deprecated Diffie-Hellman groups and pairing based cryptography are the most vulnerable and should be mitigated immediately, and it linked the risk to mathematical discoveries by US frontier AI labs.</p><p><strong>Why it matters for tech:</strong> Named algorithms give security teams a concrete migration order for certificates, VPNs and signatures instead of a general post quantum warning.</p><p>Source: </p><ul><li><a href="https://www.nsa.gov/DesktopModules/ArticleCS/Print.aspx?PortalId=75&amp;ModuleId=12594&amp;Article=4687735">National Security Agency</a></li><li><a href="https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/">Reuters</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>China export controls on certain legged robots take effect on 29 December</title>
       <link>https://signal.luzovi.com/brief/2026-12-30/11/</link>
