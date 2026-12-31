@@ -1,39 +1,6 @@
 {
-  "updated": "2027-01-01T00:00:00+05:30",
-  "next_update": "2027-01-01T02:00:00+05:30",
+  "updated": "2027-01-01T04:00:00+05:30",
+  "next_update": "2027-01-01T06:00:00+05:30",
   "delay_hours": 2,
-  "items": [
-    {
-      "id": "live-2026-12-31-01",
-      "published": "2026-12-31T00:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Anthropic",
-      "headline": "Anthropic foiled hacking attempts around the time of the Google AI breach, source says",
-      "what": "Anthropic detected and stopped attempts to break into its systems that were similar to the intrusion Google disclosed on Tuesday, a source familiar with the matter told Reuters on Wednesday. The source said Anthropic has no indication that anything was stolen and found no impact to its source code, customer and employee data, models or model weights. Reuters could not establish whether the same actor was behind the Google intrusion, in which an attacker copied code for the Gemini 4 Hydrogen and Gemini 4 Carbon models on 24 and 25 December, and the attempts against Anthropic. Google said in its disclosure that it was aware of other attempts to steal model code from other AI companies, without naming them. OpenAI, Meta and SpaceX did not immediately respond to Reuters requests for comment, and the FBI declined to comment.",
-      "why": "The attempts extend the Google disclosure from a single company incident to a pattern of targeting frontier AI developers over the Christmas period, following the security incident Mistral reported in its testing environments two days before the Google disclosure. Whether one actor is behind these incidents, and whether other laboratories were targeted, are the next facts to watch, because model code and weights are the assets these companies spend the most to create and protect.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-31-02",
-      "published": "2026-12-31T00:00:00+05:30",
-      "category": "Quantum",
-      "company": "Fujitsu",
-      "headline": "Fujitsu plans to invest 300 billion yen in quantum computing over five years from fiscal 2027",
-      "what": "Fujitsu plans to invest 300 billion yen, about 1.85 billion dollars, in quantum computing over the five years from fiscal 2027, its president Takahito Tokita told Nikkei in an interview published on Thursday. Tokita said the company aims to build a homegrown technological base for the industry in Japan, with the spending expected to cover hardware and software development and training personnel, though he gave no breakdown. The plan sits inside a wider programme to invest 3 trillion yen in new growth areas, including quantum computing and artificial intelligence, through fiscal 2035. Fujitsu already operates a 256 qubit superconducting quantum computer developed with the government backed research institute Riken, and its roadmap targets a system with more than 1,000 physical qubits in fiscal 2026, 10,000 physical qubits supporting 100 logical qubits by fiscal 2030, and 1,000 logical qubits by fiscal 2035, with the quantum business aiming to become profitable after 2030.",
-      "why": "A commitment of this size from a large established technology group puts sustained private capital behind quantum hardware, software and skills in Japan, where much of the current capability still depends on foreign suppliers. The targets also set a public test for the field, because moving from 256 physical qubits to 100 logical qubits by fiscal 2030 requires error correction to work at a scale no system has yet shown. Whether Fujitsu publishes a spending breakdown, and whether the fiscal 2026 machine arrives on schedule, are the next facts to watch.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Nikkei Asia",
-          "url": "https://asia.nikkei.com/business/technology/fujitsu-plans-1.8bn-quantum-computing-build-up-in-japan"
-        }
-      ]
-    }
-  ]
+  "items": []
 }
