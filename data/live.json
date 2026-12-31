@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T20:00:45+05:30",
-  "next_update": "2026-12-31T22:00:00+05:30",
+  "updated": "2027-01-01T00:00:00+05:30",
+  "next_update": "2027-01-01T02:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -32,42 +32,6 @@
         {
           "label": "Nikkei Asia",
           "url": "https://asia.nikkei.com/business/technology/fujitsu-plans-1.8bn-quantum-computing-build-up-in-japan"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-30-04",
-      "published": "2026-12-30T22:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Zoho",
-      "headline": "Zoho says customer records were copied after two employee accounts were compromised",
-      "what": "Zoho said in a security notice published on Wednesday night IST that two of its employees were tricked in a social engineering attack and their work accounts were compromised, and that one of the accounts was used to copy information from the system where Zoho keeps its customer records. The company said it has shut off that access completely, secured both accounts, and is checking for other unusual activity while its investigation continues. The copied information may include names, job titles, email addresses, phone numbers, company names and addresses, details of subscriptions, renewals, invoices, payments and contracts, and records of interactions with its sales and support teams. Zoho said the data customers store in its applications was not exposed, and neither were card numbers, bank account numbers, or login credentials such as password hashes and tokens. The company is notifying affected customers directly and informing authorities where required, but it has not said how many customers are affected or when the accounts were taken over.",
-      "why": "Contact details combined with real invoice, renewal and contract information give attackers the material to impersonate Zoho or another business contact convincingly, including in payment requests, which is why Zoho told customers to ignore messages asking for payment into a different bank account or by a different method and to verify payment requests before paying. The incident also shows the exposure that sits in customer record systems even when application data and credentials are untouched, because a single compromised employee account was enough to copy the records. The number of affected customers and the period of unauthorised access are the next facts to watch.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "Zoho security notice",
-          "url": "https://blog.zoho.com/general/security-notice.html"
-        },
-        {
-          "label": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
-        }
-      ]
-    },
-    {
-      "id": "live-2026-12-30-03",
-      "published": "2026-12-30T22:00:00+05:30",
-      "category": "AI",
-      "company": "SpaceX",
-      "headline": "SpaceX engineers used Anthropic models to train Grok without permission, report says",
-      "what": "Engineers at SpaceX used Anthropic AI models to train the Grok chatbot through distillation, the practice of using one model answers to train another, which Anthropic terms of service prohibit, the New York Times reported on Wednesday, citing current and former employees, and Reuters reported the account on Wednesday night IST. After senior Anthropic leaders complained, SpaceX cut off employee access last month and shut down projects involving hundreds of workers who were training Grok on Anthropic systems. The report says some engineers had earlier used personal accounts and third party services after an initial cutoff in January. Anthropic and SpaceX did not immediately respond to Reuters requests for comment. SpaceX shares fell more than 3 percent in morning trading, while Anthropic shares edged lower.",
-      "why": "Distillation disputes go to how model developers protect the output of systems that cost large sums to train, and the report puts that question inside a commercial relationship in which Anthropic also rents computing capacity from SpaceX. Anthropic said in May it would use the full computing power of the Colossus 1 facility in Memphis, and its filings put possible payments to SpaceX at up to 120.5 billion dollars through 2029. Confirmation or denial from the two companies is the next fact to watch.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
         }
       ]
     }
