@@ -4,8 +4,26 @@
     <title>Signal Brief · Cybersecurity</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 01:30:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:30:22 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cybersecurity.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>ZeroTier urges customers to recreate networks after Legacy Central breach</title>
+      <link>https://signal.luzovi.com/brief/2027-01-01/07/</link>
+      <guid isPermaLink="false">brief-2027-01-01-07</guid>
+      <pubDate>Fri, 01 Jan 2027 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>ZeroTier disclosed a breach of its systems between 18 and 22 December 2026 through a suspected zero-day flaw in its Legacy Central platform, The Hacker News reported on 31 December. The company said attackers targeted its internal network, databases, limited billing data and potentially code repositories, and may have been able to reach hosted controller keys, though it has no evidence those keys were accessed. It has rotated credentials, patched the flaw and urged customers to recreate their networks, reset multi-factor authentication and audit devices and administrators. Why it matters for tech: Controller keys decide which devices join a private network, so customers who recreate networks remove trust in any key an attacker might hold.</description>
+      <content:encoded><![CDATA[<p>ZeroTier disclosed a breach of its systems between 18 and 22 December 2026 through a suspected zero-day flaw in its Legacy Central platform, The Hacker News reported on 31 December. The company said attackers targeted its internal network, databases, limited billing data and potentially code repositories, and may have been able to reach hosted controller keys, though it has no evidence those keys were accessed. It has rotated credentials, patched the flaw and urged customers to recreate their networks, reset multi-factor authentication and audit devices and administrators.</p><p><strong>Why it matters for tech:</strong> Controller keys decide which devices join a private network, so customers who recreate networks remove trust in any key an attacker might hold.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Zoho confirms breach of customer interaction records through employee accounts</title>
+      <link>https://signal.luzovi.com/brief/2027-01-01/08/</link>
+      <guid isPermaLink="false">brief-2027-01-01-08</guid>
+      <pubDate>Fri, 01 Jan 2027 01:30:00 +0000</pubDate>
+      <category>Cybersecurity</category>
+      <description>Zoho disclosed on 31 December that attackers compromised two employee work accounts through social engineering and used one to reach an internal system holding customer interaction records, BleepingComputer reported. Names, contact details, subscription, invoice and contract records may have been exposed, while Zoho said application business data, customer credentials, password hashes, payment card numbers and bank account numbers were not compromised. The company said it secured the accounts, revoked the access and would notify affected customers directly. Why it matters for tech: Exposed invoicing and subscription detail makes impersonation and payment fraud more convincing, so finance teams should verify payment requests through a separate channel.</description>
+      <content:encoded><![CDATA[<p>Zoho disclosed on 31 December that attackers compromised two employee work accounts through social engineering and used one to reach an internal system holding customer interaction records, BleepingComputer reported. Names, contact details, subscription, invoice and contract records may have been exposed, while Zoho said application business data, customer credentials, password hashes, payment card numbers and bank account numbers were not compromised. The company said it secured the accounts, revoked the access and would notify affected customers directly.</p><p><strong>Why it matters for tech:</strong> Exposed invoicing and subscription detail makes impersonation and payment fraud more convincing, so finance teams should verify payment requests through a separate channel.</p><p>Source: </p><ul><li><a href="https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/">BleepingComputer</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Anthropic foiled hacking attempts around the time of the Google AI breach, source says</title>
       <link>https://signal.luzovi.com/brief/2026-12-31/07/</link>

@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 01:30:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:30:22 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amazon EBS Adaptive Volumes bill storage on data stored, not size provisioned</title>
+      <link>https://signal.luzovi.com/brief/2027-01-01/05/</link>
+      <guid isPermaLink="false">brief-2027-01-01-05</guid>
+      <pubDate>Fri, 01 Jan 2027 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>AWS described Amazon EBS Adaptive Volumes, gp3a and io2a, on 31 December: the SSD volumes keep their provisioned size and performance but bill storage on the data actually stored. In its worked example, a 2,000 GiB gp3a volume holding 800 GiB costs about $78 a month against about $160 on gp3, and an assessment of 992 volumes cut the monthly total from $52,610 to $29,622. AWS Transform now applies the comparison automatically during migration assessments and recommends the cheaper type per volume. Why it matters for tech: Billing on used capacity changes migration maths for estates carrying large amounts of empty provisioned storage, without forcing teams to shrink volumes before moving.</description>
+      <content:encoded><![CDATA[<p>AWS described Amazon EBS Adaptive Volumes, gp3a and io2a, on 31 December: the SSD volumes keep their provisioned size and performance but bill storage on the data actually stored. In its worked example, a 2,000 GiB gp3a volume holding 800 GiB costs about $78 a month against about $160 on gp3, and an assessment of 992 volumes cut the monthly total from $52,610 to $29,622. AWS Transform now applies the comparison automatically during migration assessments and recommends the cheaper type per volume.</p><p><strong>Why it matters for tech:</strong> Billing on used capacity changes migration maths for estates carrying large amounts of empty provisioned storage, without forcing teams to shrink volumes before moving.</p><p>Source: </p><ul><li><a href="https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/">AWS Machine Learning Blog</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>GitHub fixes Actions control plane flaw after reduced availability</title>
+      <link>https://signal.luzovi.com/brief/2027-01-01/06/</link>
+      <guid isPermaLink="false">brief-2027-01-01-06</guid>
+      <pubDate>Fri, 01 Jan 2027 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>GitHub disclosed on 31 December that it had moved quickly to fix a potential security issue that could have allowed an attacker to compromise some Actions workflows, and that Actions availability dipped while the full fix was deployed. The company said the flaw was in the control plane, needed no user action, and that Actions is operating normally with patching complete. It gave no technical detail on the flaw and said a fuller report would follow at a later date. Why it matters for tech: CI/CD control planes hold build and deployment access, so a compromise there can reach production even when repository code itself is untouched.</description>
+      <content:encoded><![CDATA[<p>GitHub disclosed on 31 December that it had moved quickly to fix a potential security issue that could have allowed an attacker to compromise some Actions workflows, and that Actions availability dipped while the full fix was deployed. The company said the flaw was in the control plane, needed no user action, and that Actions is operating normally with patching complete. It gave no technical detail on the flaw and said a fuller report would follow at a later date.</p><p><strong>Why it matters for tech:</strong> CI/CD control planes hold build and deployment access, so a compromise there can reach production even when repository code itself is untouched.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Amazon RDS Blue/Green Deployments can now change database encryption with minimal downtime</title>
       <link>https://signal.luzovi.com/brief/2026-12-31/05/</link>

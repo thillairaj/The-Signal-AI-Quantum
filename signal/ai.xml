@@ -4,8 +4,26 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 01:30:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:30:22 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>SpaceX Super Intelligence opens Grok 5 beta for coding and engineering work</title>
+      <link>https://signal.luzovi.com/brief/2027-01-01/01/</link>
+      <guid isPermaLink="false">brief-2027-01-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>SpaceX Super Intelligence opened a beta of Grok 5 on 31 December, describing it as a frontier model for coding, engineering and knowledge work, with applications open to individuals and enterprise customers directed to their account teams. The company says the 1.8 trillion parameter model was trained on 100 trillion tokens on 220,000 Nvidia GPUs in 11 days, and that API pricing is half price during the beta. It says fuller safety evaluation detail will come in an upcoming model card. Why it matters for tech: A beta with published training scale and discounted API pricing gives engineering teams a concrete model to test against current coding assistants before any general release.</description>
+      <content:encoded><![CDATA[<p>SpaceX Super Intelligence opened a beta of Grok 5 on 31 December, describing it as a frontier model for coding, engineering and knowledge work, with applications open to individuals and enterprise customers directed to their account teams. The company says the 1.8 trillion parameter model was trained on 100 trillion tokens on 220,000 Nvidia GPUs in 11 days, and that API pricing is half price during the beta. It says fuller safety evaluation detail will come in an upcoming model card.</p><p><strong>Why it matters for tech:</strong> A beta with published training scale and discounted API pricing gives engineering teams a concrete model to test against current coding assistants before any general release.</p><p>Source: </p><ul><li><a href="https://spacexsi.com/news/grok-5">SpaceX Super Intelligence</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Samsung runs multiagent AIOps for Samsung Account with human approval on changes</title>
+      <link>https://signal.luzovi.com/brief/2027-01-01/02/</link>
+      <guid isPermaLink="false">brief-2027-01-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>AWS and Samsung's Account site reliability team described on 31 December a multiagent operations system built on Amazon Bedrock AgentCore for Samsung Account, a service used by about 2.1 billion people. An orchestrator routes work to six domain supervisors covering incidents, databases, security, infrastructure, costs and routine tasks, with agents analysing and planning while engineers approve production changes. The team describes the deployment as Level 2 autonomy in its model, with human approval retained for higher risk changes. Why it matters for tech: The design shows a production pattern for agent operations at consumer scale: parallel analysis by specialist agents, with a human gate before changes reach live systems.</description>
+      <content:encoded><![CDATA[<p>AWS and Samsung's Account site reliability team described on 31 December a multiagent operations system built on Amazon Bedrock AgentCore for Samsung Account, a service used by about 2.1 billion people. An orchestrator routes work to six domain supervisors covering incidents, databases, security, infrastructure, costs and routine tasks, with agents analysing and planning while engineers approve production changes. The team describes the deployment as Level 2 autonomy in its model, with human approval retained for higher risk changes.</p><p><strong>Why it matters for tech:</strong> The design shows a production pattern for agent operations at consumer scale: parallel analysis by specialist agents, with a human gate before changes reach live systems.</p><p>Source: </p><ul><li><a href="https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/">AWS Machine Learning Blog</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>SpaceX engineers used Anthropic models to train Grok without permission, report says</title>
       <link>https://signal.luzovi.com/brief/2026-12-31/01/</link>

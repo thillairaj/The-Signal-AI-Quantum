@@ -11123,6 +11123,196 @@
           "why": "Named algorithms give security teams a concrete migration order for certificates, VPNs and signatures instead of a general post quantum warning."
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "category": "AI",
+          "company": "SpaceX Super Intelligence",
+          "headline": "SpaceX Super Intelligence opens Grok 5 beta for coding and engineering work",
+          "id": "brief-2027-01-01-01",
+          "source_date": "2026-12-31",
+          "sources": [
+            {
+              "label": "SpaceX Super Intelligence",
+              "url": "https://spacexsi.com/news/grok-5"
+            }
+          ],
+          "summary": "SpaceX Super Intelligence opened a beta of Grok 5 on 31 December, describing it as a frontier model for coding, engineering and knowledge work, with applications open to individuals and enterprise customers directed to their account teams. The company says the 1.8 trillion parameter model was trained on 100 trillion tokens on 220,000 Nvidia GPUs in 11 days, and that API pricing is half price during the beta. It says fuller safety evaluation detail will come in an upcoming model card.",
+          "why": "A beta with published training scale and discounted API pricing gives engineering teams a concrete model to test against current coding assistants before any general release."
+        },
+        {
+          "category": "AI",
+          "company": "Samsung Electronics",
+          "headline": "Samsung runs multiagent AIOps for Samsung Account with human approval on changes",
+          "id": "brief-2027-01-01-02",
+          "source_date": "2026-12-31",
+          "sources": [
+            {
+              "label": "AWS Machine Learning Blog",
+              "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/"
+            }
+          ],
+          "summary": "AWS and Samsung's Account site reliability team described on 31 December a multiagent operations system built on Amazon Bedrock AgentCore for Samsung Account, a service used by about 2.1 billion people. An orchestrator routes work to six domain supervisors covering incidents, databases, security, infrastructure, costs and routine tasks, with agents analysing and planning while engineers approve production changes. The team describes the deployment as Level 2 autonomy in its model, with human approval retained for higher risk changes.",
+          "why": "The design shows a production pattern for agent operations at consumer scale: parallel analysis by specialist agents, with a human gate before changes reach live systems."
+        },
+        {
+          "category": "Quantum",
+          "company": "Canton Network",
+          "headline": "Canton and Zcash activate post-quantum signatures on live mainnets",
+          "id": "brief-2027-01-01-03",
+          "source_date": "2026-12-31",
+          "sources": [
+            {
+              "label": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet/"
+            },
+            {
+              "label": "Canton Foundation",
+              "url": "https://canton.foundation/canton-network-fast-tracks-its-first-post-quantum-upgrade-for-onchain-finance/"
+            }
+          ],
+          "summary": "Quantum Computing Report said on 31 December that Canton Network activated ML-DSA-65 post-quantum signatures on 19 December and Zcash activated its Bonsai hash-based signatures on 17 December, both on their live mainnets. The Canton Foundation says participants can opt in by moving assets to a compatible wallet and pairing it with a validator configured for ML-DSA-65, while existing elliptic-curve keys continue to operate alongside. The report notes that neither network has completed full post-quantum encryption, so signature protection and confidentiality remain separate migration steps.",
+          "why": "Live signature upgrades let custodians and validators test post-quantum authorisation in production while keeping existing keys working during the transition."
+        },
+        {
+          "category": "Quantum",
+          "company": "AhP-Tech",
+          "headline": "AhP-Tech photonic quantum entropy source receives NIST validation",
+          "id": "brief-2027-01-01-04",
+          "source_date": "2026-12-31",
+          "sources": [
+            {
+              "label": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/taiwans-ahp-tech-receives-nist-sp-800-90b-validation-for-photonic-quantum-entropy-source/"
+            },
+            {
+              "label": "NIST CSRC entropy validations",
+              "url": "https://csrc.nist.gov/projects/cryptographic-module-validation-program/entropy-validations/search?ipp=250&page=2"
+            }
+          ],
+          "summary": "Taiwan-based AhP-Tech has received NIST SP 800-90B validation for its photonic quantum entropy source, certificate E375 dated 14 December 2026, Quantum Computing Report said on 31 December. The hardware uses photon arrival-time variation and produces conditioned 256-bit outputs, with a claimed initial minimum entropy rate of about 0.91 bits per raw bit. The validation sits alongside an earlier NIST algorithm validation for the company's ML-KEM and ML-DSA implementations.",
+          "why": "Entropy quality underpins key generation, so a validated quantum source gives post-quantum deployments a checked component rather than a vendor claim alone."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "Amazon Web Services",
+          "headline": "Amazon EBS Adaptive Volumes bill storage on data stored, not size provisioned",
+          "id": "brief-2027-01-01-05",
+          "source_date": "2026-12-31",
+          "sources": [
+            {
+              "label": "AWS Machine Learning Blog",
+              "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/"
+            }
+          ],
+          "summary": "AWS described Amazon EBS Adaptive Volumes, gp3a and io2a, on 31 December: the SSD volumes keep their provisioned size and performance but bill storage on the data actually stored. In its worked example, a 2,000 GiB gp3a volume holding 800 GiB costs about $78 a month against about $160 on gp3, and an assessment of 992 volumes cut the monthly total from $52,610 to $29,622. AWS Transform now applies the comparison automatically during migration assessments and recommends the cheaper type per volume.",
+          "why": "Billing on used capacity changes migration maths for estates carrying large amounts of empty provisioned storage, without forcing teams to shrink volumes before moving."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "GitHub",
+          "headline": "GitHub fixes Actions control plane flaw after reduced availability",
+          "id": "brief-2027-01-01-06",
+          "source_date": "2026-12-31",
+          "sources": [
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+            }
+          ],
+          "summary": "GitHub disclosed on 31 December that it had moved quickly to fix a potential security issue that could have allowed an attacker to compromise some Actions workflows, and that Actions availability dipped while the full fix was deployed. The company said the flaw was in the control plane, needed no user action, and that Actions is operating normally with patching complete. It gave no technical detail on the flaw and said a fuller report would follow at a later date.",
+          "why": "CI/CD control planes hold build and deployment access, so a compromise there can reach production even when repository code itself is untouched."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "ZeroTier",
+          "headline": "ZeroTier urges customers to recreate networks after Legacy Central breach",
+          "id": "brief-2027-01-01-07",
+          "source_date": "2026-12-31",
+          "sources": [
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+            }
+          ],
+          "summary": "ZeroTier disclosed a breach of its systems between 18 and 22 December 2026 through a suspected zero-day flaw in its Legacy Central platform, The Hacker News reported on 31 December. The company said attackers targeted its internal network, databases, limited billing data and potentially code repositories, and may have been able to reach hosted controller keys, though it has no evidence those keys were accessed. It has rotated credentials, patched the flaw and urged customers to recreate their networks, reset multi-factor authentication and audit devices and administrators.",
+          "why": "Controller keys decide which devices join a private network, so customers who recreate networks remove trust in any key an attacker might hold."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "Zoho",
+          "headline": "Zoho confirms breach of customer interaction records through employee accounts",
+          "id": "brief-2027-01-01-08",
+          "source_date": "2026-12-31",
+          "sources": [
+            {
+              "label": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+            }
+          ],
+          "summary": "Zoho disclosed on 31 December that attackers compromised two employee work accounts through social engineering and used one to reach an internal system holding customer interaction records, BleepingComputer reported. Names, contact details, subscription, invoice and contract records may have been exposed, while Zoho said application business data, customer credentials, password hashes, payment card numbers and bank account numbers were not compromised. The company said it secured the accounts, revoked the access and would notify affected customers directly.",
+          "why": "Exposed invoicing and subscription detail makes impersonation and payment fraud more convincing, so finance teams should verify payment requests through a separate channel."
+        },
+        {
+          "category": "Industry",
+          "company": "EigenQ",
+          "headline": "EigenQ begins Nasdaq trading as EIGQ after SPAC merger",
+          "id": "brief-2027-01-01-09",
+          "source_date": "2026-12-31",
+          "sources": [
+            {
+              "label": "EigenQ (PR Newswire)",
+              "url": "https://www.prnewswire.com/news-releases/eigenq-completes-business-combination-with-silicon-valley-acquisition-corp-announces-nasdaq-trading-commencement-302975456.html"
+            },
+            {
+              "label": "Quantum Computing Report",
+              "url": "https://quantumcomputingreport.com/eigenq-enters-nasdaq-as-eigq-backed-by-22-2m-secured-debt-facing-pre-revenue-commercialization-hurdles/"
+            }
+          ],
+          "summary": "EigenQ completed its merger with Silicon Valley Acquisition Corp. on 28 December and its shares began trading on Nasdaq under EIGQ on 29 December, the company announced, with Quantum Computing Report analysing the listing on 31 December. The report said the deal closed alongside $22.225 million of senior secured notes at a 10 percent original issue discount, and described the firm as pre-revenue with 31 reseller engagements and seven proof-of-concept or lab installs. EigenQ says its initial commercial focus is hardware-rooted quantum-safe cybersecurity, with broader quantum programmes not material near-term revenue sources in its own description.",
+          "why": "The listing gives a post-quantum security vendor public capital access, while the secured debt sets a repayment test ahead of recurring revenue."
+        },
+        {
+          "category": "Industry",
+          "company": "Air Space Intelligence",
+          "headline": "FAA signs warrant and priority access deal with Air Space Intelligence",
+          "id": "brief-2027-01-01-10",
+          "source_date": "2026-12-31",
+          "sources": [
+            {
+              "label": "Federal Aviation Administration",
+              "url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
+            }
+          ],
+          "summary": "The US Federal Aviation Administration said on 31 December it had signed an agreement with Air Space Intelligence giving the government priority access to the company's air traffic technology and a cashless warrant, with no upfront taxpayer cost and no obligation to exercise it. Reuters reported the agreement would allow the government to acquire up to a 10 percent stake, citing the Wall Street Journal. The deal builds on a 12-year FAA contract awarded in June 2026 for the FMDS and SMART flight management systems, and the FAA said SMART has helped reroute more than 1,000 flights.",
+          "why": "A warrant alongside a long service contract ties a public agency's return to a vendor's growth, a structure other infrastructure technology deals can be measured against."
+        },
+        {
+          "category": "Policy",
+          "company": "U.S. Congress",
+          "headline": "US advanced chip export law takes effect on 1 January without a presidential signature",
+          "id": "brief-2027-01-01-11",
+          "source_date": "2026-12-31",
+          "sources": [
+            {
+              "label": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+            },
+            {
+              "label": "GovInfo enrolled bill text",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf"
+            }
+          ],
+          "summary": "The Export Controls Modernization Act of 2026 takes effect on 1 January 2027 after President Donald Trump said on 27 December that he would not sign it but would allow it to move forward, The Verge reported. The Senate passed the bill by unanimous consent on 20 December and the House passed it 331 to 0 on 21 December. The enrolled text requires a license for exports of covered and restricted integrated circuits to entities in countries of concern, bars general licenses for that requirement, and requires notice to Congress at least 15 days before certain licenses are approved.",
+          "why": "Chip export rules now sit in statute rather than executive action alone, so compliance teams track license conditions, congressional notice and remote access rules from the enacted text."
+        }
+      ]
     }
   ]
 }

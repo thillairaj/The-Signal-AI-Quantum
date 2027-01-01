@@ -4,8 +4,26 @@
     <title>Signal Brief · Quantum</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 01:30:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:30:22 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/quantum.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Canton and Zcash activate post-quantum signatures on live mainnets</title>
+      <link>https://signal.luzovi.com/brief/2027-01-01/03/</link>
+      <guid isPermaLink="false">brief-2027-01-01-03</guid>
+      <pubDate>Fri, 01 Jan 2027 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Quantum Computing Report said on 31 December that Canton Network activated ML-DSA-65 post-quantum signatures on 19 December and Zcash activated its Bonsai hash-based signatures on 17 December, both on their live mainnets. The Canton Foundation says participants can opt in by moving assets to a compatible wallet and pairing it with a validator configured for ML-DSA-65, while existing elliptic-curve keys continue to operate alongside. The report notes that neither network has completed full post-quantum encryption, so signature protection and confidentiality remain separate migration steps. Why it matters for tech: Live signature upgrades let custodians and validators test post-quantum authorisation in production while keeping existing keys working during the transition.</description>
+      <content:encoded><![CDATA[<p>Quantum Computing Report said on 31 December that Canton Network activated ML-DSA-65 post-quantum signatures on 19 December and Zcash activated its Bonsai hash-based signatures on 17 December, both on their live mainnets. The Canton Foundation says participants can opt in by moving assets to a compatible wallet and pairing it with a validator configured for ML-DSA-65, while existing elliptic-curve keys continue to operate alongside. The report notes that neither network has completed full post-quantum encryption, so signature protection and confidentiality remain separate migration steps.</p><p><strong>Why it matters for tech:</strong> Live signature upgrades let custodians and validators test post-quantum authorisation in production while keeping existing keys working during the transition.</p><p>Source: </p><ul><li><a href="https://quantumcomputingreport.com/canton-network-and-zcash-activate-post-quantum-digital-signatures-on-mainnet/">Quantum Computing Report</a></li><li><a href="https://canton.foundation/canton-network-fast-tracks-its-first-post-quantum-upgrade-for-onchain-finance/">Canton Foundation</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>AhP-Tech photonic quantum entropy source receives NIST validation</title>
+      <link>https://signal.luzovi.com/brief/2027-01-01/04/</link>
+      <guid isPermaLink="false">brief-2027-01-01-04</guid>
+      <pubDate>Fri, 01 Jan 2027 01:30:00 +0000</pubDate>
+      <category>Quantum</category>
+      <description>Taiwan-based AhP-Tech has received NIST SP 800-90B validation for its photonic quantum entropy source, certificate E375 dated 14 December 2026, Quantum Computing Report said on 31 December. The hardware uses photon arrival-time variation and produces conditioned 256-bit outputs, with a claimed initial minimum entropy rate of about 0.91 bits per raw bit. The validation sits alongside an earlier NIST algorithm validation for the company's ML-KEM and ML-DSA implementations. Why it matters for tech: Entropy quality underpins key generation, so a validated quantum source gives post-quantum deployments a checked component rather than a vendor claim alone.</description>
+      <content:encoded><![CDATA[<p>Taiwan-based AhP-Tech has received NIST SP 800-90B validation for its photonic quantum entropy source, certificate E375 dated 14 December 2026, Quantum Computing Report said on 31 December. The hardware uses photon arrival-time variation and produces conditioned 256-bit outputs, with a claimed initial minimum entropy rate of about 0.91 bits per raw bit. The validation sits alongside an earlier NIST algorithm validation for the company's ML-KEM and ML-DSA implementations.</p><p><strong>Why it matters for tech:</strong> Entropy quality underpins key generation, so a validated quantum source gives post-quantum deployments a checked component rather than a vendor claim alone.</p><p>Source: </p><ul><li><a href="https://quantumcomputingreport.com/taiwans-ahp-tech-receives-nist-sp-800-90b-validation-for-photonic-quantum-entropy-source/">Quantum Computing Report</a></li><li><a href="https://csrc.nist.gov/projects/cryptographic-module-validation-program/entropy-validations/search?ipp=250&amp;page=2">NIST CSRC entropy validations</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Quantum X Labs runs its Qatacomb encryption experiment on Rigetti's 108 qubit processor</title>
       <link>https://signal.luzovi.com/brief/2026-12-31/03/</link>
