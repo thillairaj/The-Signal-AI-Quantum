@@ -1,28 +1,8 @@
 {
-  "updated": "2027-01-01T14:00:00+05:30",
-  "next_update": "2027-01-01T16:00:00+05:30",
+  "updated": "2027-01-01T20:00:00+05:30",
+  "next_update": "2027-01-01T22:00:00+05:30",
   "delay_hours": 2,
   "items": [
-    {
-      "id": "live-2026-12-31-03",
-      "published": "2026-12-31T14:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "France Titres (ANTS)",
-      "headline": "France takes national identity document portal offline after data breach",
-      "what": "France suspended its France Titres website for identity cards, passports and driving licences on Thursday, 31 December, after the interior ministry confirmed a data breach in which personal data from its online services appeared to have been compromised. The ministry said the site was pulled offline and services were temporarily halted as a precaution. A hacker claim reported by the FrenchBreaches site, of 120.4 million rows of driving licence data and 70,000 scans of identity cards and passports, has not been verified by authorities.",
-      "why": "France Titres handles identity documents for the whole country, so a confirmed compromise of its personal data raises identity theft risks for applicants and forces a national service offline until checks are complete.",
-      "financial": false,
-      "sources": [
-        {
-          "label": "The Straits Times (AFP)",
-          "url": "https://www.straitstimes.com/world/europe/france-id-card-website-offline-after-data-breach-says-ministry"
-        },
-        {
-          "label": "Malay Mail (AFP)",
-          "url": "https://www.malaymail.com/news/world/2027/01/01/frances-passport-and-id-portal-goes-dark-after-hackers-breach-system-steal-personal-data/249140"
-        }
-      ]
-    },
     {
       "id": "live-2027-01-01-01",
       "published": "2027-01-01T06:00:00+05:30",
@@ -96,6 +76,26 @@
         {
           "label": "Business Standard",
           "url": "https://www.business-standard.com/companies/news/ai-nuclear-power-aircraft-gautam-adani-s-5-big-bets-for-india-in-2027-127010100485_1.html"
+        }
+      ]
+    },
+    {
+      "id": "live-2027-01-01-05",
+      "published": "2027-01-01T12:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Relay",
+      "headline": "Relay pauses swaps and bridges on all chains after suspected exploit",
+      "what": "Relay, a service that moves crypto assets between blockchains, paused swaps and bridges across all supported chains on Friday, 1 January, after a suspected exploit on Ethereum style networks. On chain investigator ZachXBT estimated the loss at about 10.9 million dollars across two addresses. Relay has not confirmed that figure or the cause. The company said no user funds are at risk and that users do not need to take any action, including revoking approvals. In an update at 6:41 PM IST on Friday, Relay said service was still paused on all supported chains while it worked on a fix, and that it expected to start restoring service within one to two hours, possibly chain by chain. Binance Wallet, which used Relay as a bridge route, said it had suspended that route.",
+      "why": "A full pause across every supported chain stops transfers for users and for wallet services that route through Relay, and the unconfirmed loss figure leaves open whose funds were taken and whether solver or liquidity providers bear the cost. Cross chain bridges remain a concentrated target because they hold or direct assets across many networks at once.",
+      "financial": true,
+      "sources": [
+        {
+          "label": "Relay status page",
+          "url": "https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6"
+        },
+        {
+          "label": "TFTC",
+          "url": "https://www.tftc.io/relay-protocol-halt-suspected-10-million-exploit-2027"
         }
       ]
     }
