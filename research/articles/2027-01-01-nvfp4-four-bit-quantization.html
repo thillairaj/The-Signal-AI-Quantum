@@ -1,0 +1,17 @@
+<p><em>Signal Research Notes is an original-research series on The Signal, published three times a week. Each edition asks one question, works through it from primary sources, and keeps confirmed facts separate from analysis. Sources are linked at the end.</em></p>
+
+<p>A 4-bit number can take 16 values. Yet NVIDIA reports DeepSeek-R1-0528, quantized from FP8 to NVFP4, lost 1 percent or less across seven evaluations. The trick is not the values. It is the ruler.</p>
+
+<h3>Sixteen values, one shared ruler</h3>
+
+<p>NVFP4 stores each value as an E2M1 float: 1 sign bit, 2 exponent bits, 1 mantissa bit. The magnitudes are 0, 0.5, 1, 1.5, 2, 3, 4 and 6. Alone, that grid cannot span real weight ranges. Block scaling fixes it: a small group shares one multiplier, so each code is a position on a local ruler set where that group's data lives.</p>
+
+<p>The weakness is outliers: one large value stretches the ruler, and small values collapse onto coarse steps or zero. The open MXFP4 format groups 32 values under a power-of-two scale, so its ruler often fits badly before rounding even begins.</p>
+
+<h3>NVFP4 spends its bits on the ruler</h3>
+
+<p>NVFP4 makes two changes. Groups shrink to 16 values, so an outlier damages half as many neighbours. And the shared scale is itself an FP8 number with fractional precision, so the ruler can sit at 0.037 rather than snapping to the nearest power of two. A second FP32 scale per tensor restores the overall range. The cost is about 4.5 bits per value once scales are counted, which NVIDIA puts at roughly 3.5 times smaller than FP16 and 1.8 times smaller than FP8.</p>
+
+<p>This is hardware co-design, not just a file format: Blackwell Tensor Cores handle grouping, dynamic scaling and 4-bit matrix maths natively, and NVIDIA's TensorRT-LLM matrix lists NVFP4 on Blackwell, not Hopper. Loading elsewhere is not running at FP4 speed.</p>
+
+<p>Caution: that accuracy figure is the vendor's, on one model, against FP8. Validate on your own workload. Regardless, the lesson stands: quantization is no longer about bits per weight, but where bits are spent and how local the ruler is.</p>

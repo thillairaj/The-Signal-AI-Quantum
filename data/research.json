@@ -1,6 +1,29 @@
 {
   "articles": [
     {
+      "id": "2027-01-01-nvfp4-four-bit-quantization",
+      "title": "How Can Four Bits Hold a Frontier Model Without Losing It?",
+      "subtitle": "NVFP4 spends its extra bits on the scale, not the value.",
+      "date": "2027-01-01",
+      "kind": "Brief",
+      "card": "research/cards/edition-34.webp",
+      "body": "research/articles/2027-01-01-nvfp4-four-bit-quantization.html",
+      "sources": [
+        {
+          "label": "NVIDIA Technical Blog: Introducing NVFP4 for Efficient and Accurate Low-Precision Inference",
+          "url": "https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference"
+        },
+        {
+          "label": "NVIDIA TensorRT-LLM: Quantization, model and hardware support matrices",
+          "url": "https://nvidia.github.io/TensorRT-LLM/1.0.0/features/quantization.html"
+        },
+        {
+          "label": "Open Compute Project: OCP Microscaling Formats (MX) Specification v1.0 (Sep 2023)",
+          "url": "https://www.opencompute.org/documents/ocp-microscaling-formats-mx-v1-0-spec-final-pdf"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-rigetti-cdac-108-qubit-acceptance",
       "title": "What Does India's Largest Operational Quantum Computer Actually Prove?",
       "subtitle": "Acceptance in Bengaluru is a delivery milestone, not a performance result.",
@@ -936,5 +959,5 @@
       "title": "Where Does Value Accrue in the AI Stack?"
     }
   ],
-  "generated_at": "2026-12-30T04:15:46Z"
+  "generated_at": "2027-01-01T04:15:43Z"
 }

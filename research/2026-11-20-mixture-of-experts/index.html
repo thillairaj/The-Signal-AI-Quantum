@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="sgp sgp-article">
+<html lang="en" class="sgp sgp-article sg-std sg-std-single sgp sgp-article">
 <head>
 <meta charset="UTF-8">
 <script src="../../assets/signal-theme.js?v=20261126t"></script>
@@ -8,7 +8,7 @@
 <meta name="description" content="The routing trick behind the biggest open models">
 <link rel="canonical" href="https://signal.luzovi.com/research/2026-11-20-mixture-of-experts/">
 <link rel="alternate" type="application/rss+xml" title="The Signal: Articles" href="https://signal.luzovi.com/articles.xml">
-<link rel="stylesheet" href="../../assets/signal-follow.css?v=20261212a">
+<link rel="stylesheet" href="../../assets/signal-follow.css?v=20261126g">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="The Signal">
 <meta property="og:title" content="How Does a Mixture of Experts Model Use Only a Fraction of Itself?">
@@ -29,11 +29,14 @@
 .ap-foot{max-width:1060px;margin:34px auto 0;padding:18px 20px 30px;border-top:1px solid var(--border);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .ap-foot a{color:var(--muted)}
 </style>
-<link rel="stylesheet" href="../../assets/signal-shell.css?v=20261126k">
+<link rel="stylesheet" href="../../assets/signal-shell.css?v=20261228b">
+<link rel="stylesheet" href="../../assets/signal-pages.css?v=20261228b">
+<link rel="stylesheet" href="../../assets/signal-brand.css?v=20261228b">
+<link rel="stylesheet" href="../../assets/signal-themes.css?v=20261228b">
+<link rel="stylesheet" href="../../assets/signal-page-standard.css?v=20261228b">
+<link rel="stylesheet" href="../../assets/signal-shell.css?v=20261228b">
 <link rel="stylesheet" href="../../assets/signal-pages.css">
-<link rel="stylesheet" href="../../assets/signal-brand.css?v=20261125">
 <meta name="sg-stage" content="2">
-<link rel="stylesheet" href="../../assets/signal-themes.css?v=20261126t">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../../favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
@@ -104,8 +107,8 @@
 })();
 </script>
 <script src="../../assets/signal-listen.js?v=20261201b"></script>
-<script src="../../assets/signal-follow.js?v=20261212a"></script>
-<script src="../../assets/signal-shell.js?v=20261126k" defer></script>
+<script src="../../assets/signal-follow.js?v=20261126g"></script>
+<script src="../../assets/signal-shell.js?v=20261228b" defer></script>
 <footer class="signal-footer">
   <div class="sf-follow"><span class="sf-label">Follow along</span><span class="sf-links"><a class="sf-link" href="https://www.linkedin.com/company/luzovi/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Luzovi</a><a class="sf-link" href="https://www.linkedin.com/in/thillairaj" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Thillai Raj</a><a class="sf-link" href="https://www.linkedin.com/showcase/qu-bits/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>QuBits · Quantum &amp; AI</a><a class="sf-link" href="https://www.linkedin.com/showcase/agentic-ai-architect/" target="_blank" rel="noopener"><span class="sf-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg></span>Agentic AI Architect</a></span></div>
   <p class="sf-copy">© 2026 The Signal</p>
