@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T20:00:00+05:30",
-  "next_update": "2027-01-01T22:00:00+05:30",
+  "updated": "2027-01-02T00:00:00+05:30",
+  "next_update": "2027-01-02T02:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -85,7 +85,7 @@
       "category": "Cybersecurity",
       "company": "Relay",
       "headline": "Relay pauses swaps and bridges on all chains after suspected exploit",
-      "what": "Relay, a service that moves crypto assets between blockchains, paused swaps and bridges across all supported chains on Friday, 1 January, after a suspected exploit on Ethereum style networks. On chain investigator ZachXBT estimated the loss at about 10.9 million dollars across two addresses. Relay has not confirmed that figure or the cause. The company said no user funds are at risk and that users do not need to take any action, including revoking approvals. In an update at 6:41 PM IST on Friday, Relay said service was still paused on all supported chains while it worked on a fix, and that it expected to start restoring service within one to two hours, possibly chain by chain. Binance Wallet, which used Relay as a bridge route, said it had suspended that route.",
+      "what": "Relay, a service that moves crypto assets between blockchains, paused swaps and bridges across all supported chains on Friday, 1 January, after a suspected exploit on Ethereum style networks. On chain investigator ZachXBT estimated the loss at about 10.9 million dollars across two addresses. Relay has not confirmed that figure or the cause. The company said no user funds are at risk and that users do not need to revoke approvals. Relay began restoring service in stages at 8:58 PM IST on Friday and told users not to send funds to existing Relay deposit addresses, saying new addresses would be needed once deposits returned. By 10:49 PM IST it had moved the incident to monitoring, with service restored on some chains and others still being brought back. Binance Wallet, which used Relay as a bridge route, said it had suspended that route.",
       "why": "A full pause across every supported chain stops transfers for users and for wallet services that route through Relay, and the unconfirmed loss figure leaves open whose funds were taken and whether solver or liquidity providers bear the cost. Cross chain bridges remain a concentrated target because they hold or direct assets across many networks at once.",
       "financial": true,
       "sources": [
