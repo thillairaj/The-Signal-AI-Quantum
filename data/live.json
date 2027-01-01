@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T08:00:00+05:30",
-  "next_update": "2027-01-01T10:00:00+05:30",
+  "updated": "2027-01-01T12:00:00+05:30",
+  "next_update": "2027-01-01T14:00:00+05:30",
   "delay_hours": 2,
   "items": [
     {
@@ -40,6 +40,42 @@
         {
           "label": "Yonhap",
           "url": "https://en.yna.co.kr/view/AEN20270101001451320"
+        }
+      ]
+    },
+    {
+      "id": "live-2027-01-01-02",
+      "published": "2027-01-01T08:00:00+05:30",
+      "category": "Cybersecurity",
+      "company": "Anthropic",
+      "headline": "Anthropic apologises for two Claude privacy incidents and promises vendor audit",
+      "what": "Anthropic chief technology officer Rahul Patil apologised on New Year's Eve in the United States, Friday morning in India, for mistakes in the company's user privacy and anti-fraud systems and for slow communication after two privacy incidents were disclosed in the past week. One incident was an undisclosed device checking experiment in Claude Desktop that ran from 15 to 27 December on fewer than 10 percent of Free, Pro, Max and Ultra accounts. The other involved user information, including chat, project and artefact titles, page addresses and in limited cases mobile location data, being shared with Sift, a third party fraud detection vendor, which has agreed to delete it. Patil said Anthropic will publish privacy principles, audit all vendor relationships and its own data collection, remove data it does not need, and increase staffing and infrastructure investment in this area.",
+      "why": "Claude users entrust the service with sensitive work, so undisclosed device checks and wider than needed sharing with a vendor go to the core of trust in a frontier AI provider, and the promised audit will show whether the problem was limited to these two cases.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+        },
+        {
+          "label": "CNBC TV18",
+          "url": "https://www.cnbctv18.com/technology/anthropic-promises-privacy-overhaul-vendor-audits-after-two-incidents-in-a-week-20063895.htm"
+        }
+      ]
+    },
+    {
+      "id": "live-2027-01-01-03",
+      "published": "2027-01-01T10:00:00+05:30",
+      "category": "Policy",
+      "company": "New York State",
+      "headline": "New York RAISE Act takes effect for frontier AI developers",
+      "what": "New York's Responsible AI Safety and Education Act, known as the RAISE Act, took effect on Friday, 1 January. It applies to developers of frontier models, defined as models trained using more than 10 to the power 26 computing operations, that are developed, deployed or operated in whole or in part in New York. All covered developers must publish transparency reports for new or substantially modified frontier models and report critical safety incidents to an office within the state Department of Financial Services. Large frontier developers, those with annual revenue above 500 million dollars, must also publish and follow a frontier AI safety framework and file disclosures with the state. The state attorney general can seek civil penalties of up to 1 million dollars for a first violation and up to 3 million dollars for later violations.",
+      "why": "New York joins California in putting frontier model safety duties into enforceable law rather than voluntary pledges, so the largest AI developers now face state level reporting and framework obligations in two major United States jurisdictions.",
+      "financial": false,
+      "sources": [
+        {
+          "label": "Davis Polk client update",
+          "url": "https://www.davispolk.com/print/pdf/node/116668"
         }
       ]
     }
