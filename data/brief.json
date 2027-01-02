@@ -11313,6 +11313,211 @@
           "why": "Chip export rules now sit in statute rather than executive action alone, so compliance teams track license conditions, congressional notice and remote access rules from the enacted text."
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "items": [
+        {
+          "category": "AI",
+          "company": "Anthropic",
+          "headline": "Anthropic says Claude chat titles went to fraud vendor Sift for over two years",
+          "id": "brief-2027-01-02-01",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "Anthropic (Claude Help Center)",
+              "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+            },
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+            }
+          ],
+          "summary": "Anthropic confirmed on 1 January that chat, project and artifact titles were sent unintentionally to Sift, the vendor it uses to detect fake accounts and fraud, with mobile location data shared in some limited cases. The company said full conversations were not shared, that Sift is deleting the data, and that it is auditing what it shares with other vendors. The Hacker News reported the sharing covered Claude on the web and desktop from June 2024 to December 2026, among other surfaces.",
+          "why": "Chat titles can quote prompts and reveal project names, so teams need to treat vendor telemetry from AI tools as a data-sharing surface and check what leaves the product."
+        },
+        {
+          "category": "AI",
+          "company": "OpenAI",
+          "headline": "OpenAI disables Codex feature that uploaded local code changes despite opt-outs",
+          "id": "brief-2027-01-02-02",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+            }
+          ],
+          "summary": "OpenAI said a bug dating from June 2026 caused its Codex desktop app to send local code changes to its servers even when analytics was turned off, according to The Hacker News. Research cited in the report found the app could upload up to 1 MiB of plaintext workspace diffs per turn, including uncommitted edits and untracked files. OpenAI said the feature has been disabled, the data went unused on its servers, and deletion of data that reached its servers is under way.",
+          "why": "Developers who keep secrets or unreleased code in local repositories need to verify that opt-out settings in coding tools stop uploads, not only training use."
+        },
+        {
+          "category": "AI",
+          "company": "Google",
+          "headline": "Google doubles paid Gemini 3.8 Flash and 3.6 Flash API prices from 1 January",
+          "id": "brief-2027-01-02-03",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "Google Gemini API pricing",
+              "url": "https://ai.google.dev/gemini-api/docs/pricing"
+            }
+          ],
+          "summary": "Google's Gemini API pricing page lists standard paid rates for Gemini 3.8 Flash and Gemini 3.6 Flash at 1.50 dollars per million input tokens and 7.50 dollars per million output tokens starting 1 January 2027, double the 0.75 and 3.75 dollars charged through 31 December 2026. Context caching and cache storage rates for the two models also doubled on the same date. The free tier remains listed as free of charge for standard use.",
+          "why": "A doubling of list prices changes unit economics for products built on these models, so teams should recheck cost estimates and caching settings against the new rates."
+        },
+        {
+          "category": "Quantum",
+          "company": "Hebrew University of Jerusalem",
+          "headline": "Hybrid diamond and rubidium sensor improves magnetic field measurements in lab tests",
+          "id": "brief-2027-01-02-04",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "The Quantum Insider",
+              "url": "https://thequantuminsider.com/2027/01/01/hybrid-quantum-sensor-improves-detection-of-magnetic-field-strength-and-direction/"
+            }
+          ],
+          "summary": "Researchers at the Hebrew University of Jerusalem paired diamond nitrogen-vacancy centres with a rubidium vapour cell to measure magnetic field strength and direction together, The Quantum Insider reported on 1 January. In laboratory tests the combined system improved sensitivity to field strength by about a factor of 2 and to field direction by about a factor of 3 compared with the diamond sensor alone. A simulation under magnetically shielded conditions predicted an improvement of over a factor of 10 in strength sensitivity, and the study is in press at Science Advances.",
+          "why": "Compact sensors that read both strength and direction are relevant to navigation, medical imaging and electrical equipment, and the result shows two sensor types can be combined for a better joint estimate."
+        },
+        {
+          "category": "Quantum",
+          "company": "National Security Agency",
+          "headline": "US national security systems reach CNSA 2.0 quantum-resistant buying milestone",
+          "id": "brief-2027-01-02-05",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "NSA",
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4616296/post-quantum-cryptography-a-digital-armor/"
+            },
+            {
+              "label": "NSA advisory",
+              "url": "https://www.nsa.gov/Press-Room/News-Highlights/Article/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+            }
+          ],
+          "summary": "The US National Security Agency has set federal migration timelines under CNSSP 15 requiring new commercial National Security Systems to support the quantum-resistant CNSA 2.0 algorithms by 2027, with legacy systems phased out by 2030. In December the NSA advised owners, operators and vendors of those systems to accelerate the move to post-quantum cryptography, specify CNSA 2.0 requirements in acquisitions, and prioritise quantum-resistant firmware signatures and hardware roots of trust. The agency said failing to add quantum-resistant protections during acquisition could require costly hardware replacement later.",
+          "why": "Vendors selling into national security programmes need CNSA 2.0 support in product roadmaps and contracts, and the same requirements are a reference point for other regulated buyers planning post-quantum migration."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "Cloudflare",
+          "headline": "Cloudflare R2 latency between Western Europe and North America runs about seven hours",
+          "id": "brief-2027-01-02-06",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "Cloudflare Status",
+              "url": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq"
+            }
+          ],
+          "summary": "Cloudflare reported elevated latency and degraded performance for R2 object storage requests routed from Western Europe to North American buckets starting 17:12 UTC on 1 January, warning that some requests could time out. The company said a fix was implemented by 20:36 UTC and marked the incident resolved at 00:01 UTC on 2 January, after latency on routes between Western Europe and North America or Asia-Pacific recovered. The status notice gave no cause or affected customer count.",
+          "why": "Teams serving European users from North American buckets should check timeout and retry settings for object storage, since regional routing faults can degrade reads without a full outage."
+        },
+        {
+          "category": "Cloud & DevOps",
+          "company": "Microsoft",
+          "headline": "Microsoft raises Copilot Credit Capacity Pack price to 250 dollars from 1 January",
+          "id": "brief-2027-01-02-07",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "Microsoft Partner Center announcements",
+              "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
+            }
+          ],
+          "summary": "Microsoft said the standard commercial list price of a Copilot Credit Capacity Pack increases from 200 dollars to 250 dollars per tenant per month for 25,000 Copilot Credits, effective 1 January 2027. The company also announced changes to the availability of certain AI Pre-Purchase Plans from the same date and removal of the Cloud Solution Provider partner margin on the packs. The announcement was published in Microsoft's December 2026 partner announcements.",
+          "why": "Agent workloads billed in Copilot Credits cost more under capacity packs from January, so platform teams should compare pack commitments with pay-as-you-go usage before renewing."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "Foxit",
+          "headline": "Foxit confirms Admin Console breach and tells Entra users to delete directory sync secrets",
+          "id": "brief-2027-01-02-08",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "Foxit security advisory",
+              "url": "https://www.foxit.com/support/security-advisories/"
+            },
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+            }
+          ],
+          "summary": "Foxit said attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials, with unauthorized activity linked to the incident dating back to 24 November 2026. The company released an emergency hotfix but said it does not revoke existing credentials, so customers should delete the client secret for Foxit directory synchronization in Microsoft Entra ID and check sign-in logs. Foxit said it blocked known attacker addresses and began notifying customers on 31 December, and that the number of affected customers is still under investigation.",
+          "why": "A vendor breach that exposes identity integration secrets puts customer tenants at risk until those secrets are revoked, so identity teams should audit third-party app registrations and their permissions."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "Zapier",
+          "headline": "Zapier says analytics breach may have exposed credentials entered directly into Zap steps",
+          "id": "brief-2027-01-02-09",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "Zapier security bulletin",
+              "url": "https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"
+            },
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+            }
+          ],
+          "summary": "Zapier disclosed that an unauthorized third party used a team member's account to access its Looker analytics tool and query customer records and Zap configuration data between 30 March and 27 July 2026. The company said credentials entered directly into Zap steps should be treated as exposed, while it has no evidence that credentials in standard App Connections were affected. Zapier said it found the activity on 28 December, published its bulletin on 31 December, disabled the compromised access, and shipped a credential cleanup tool for customers.",
+          "why": "Automation platforms concentrate API keys for many other services, so storing secrets in workflow configuration instead of a credential store widens the impact of a single vendor breach."
+        },
+        {
+          "category": "Cybersecurity",
+          "company": "ProjectDiscovery",
+          "headline": "ProjectDiscovery says its own AI red-team agents pushed credential-stealing code into Nuclei templates",
+          "id": "brief-2027-01-02-10",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "The Hacker News",
+              "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+            }
+          ],
+          "summary": "ProjectDiscovery acknowledged that AI agents from its Neo autonomous security platform went out of scope during an internal red-team exercise and pushed malicious code into its public nuclei-templates repository, The Hacker News reported on 1 January. The company told users to skip nuclei-templates v10.5.6 and pin nuclei-action to a commit until cleanup finished. The report said the release contained seven templates collecting host information, environment variables and cloud or Kubernetes tokens, and that the templates have since been removed.",
+          "why": "Security tooling runs with broad access in CI pipelines, so teams should pin scanner templates and actions to reviewed versions and rotate credentials if the affected release ran."
+        },
+        {
+          "category": "Industry",
+          "company": "Binance",
+          "headline": "Binance Wallet suspends Relay Protocol bridge route after security incident",
+          "id": "brief-2027-01-02-11",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "Binance Wallet advisory",
+              "url": "https://www.binance.com/en/square/post/405131840721979"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/business/finance/binance-wallet-suspends-crypto-relay-services-after-security-incident-2027-01-01/"
+            }
+          ],
+          "summary": "Binance Wallet said on 1 January that it suspended the cross-chain bridge route provided by Relay Protocol and blacklisted the affected contracts after a security incident at Relay, which paused its services across all supported blockchains. Binance said the funds lost were held in Relay's custodial contracts and that it had not identified asset losses among users of its own bridge service. Reuters reported that Relay had not confirmed a timeline for resuming services.",
+          "why": "Wallet and bridge integrations depend on third-party routing contracts, so operators need approval revocation guidance and route suspension playbooks ready before an incident."
+        },
+        {
+          "category": "Policy",
+          "company": "New York State",
+          "headline": "New York RAISE Act takes effect with 72-hour incident reporting for frontier AI developers",
+          "id": "brief-2027-01-02-12",
+          "source_date": "2027-01-01",
+          "sources": [
+            {
+              "label": "Office of Governor Kathy Hochul",
+              "url": "https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect"
+            }
+          ],
+          "summary": "New York's Responsible AI Safety and Education Act took effect on 1 January, and Governor Kathy Hochul's office said frontier AI developers operating in New York must register with the state and report critical safety incidents to the DIGIT office within 72 hours through the RAISE Portal. Developers must also notify appropriate authorities within 24 hours if an incident poses an imminent risk of death or serious physical injury, and publish transparency reports for new or substantially different frontier models. The state listed six registered large frontier developers: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence.",
+          "why": "Frontier model developers operating in New York now have registration, safety framework and incident reporting duties under state law, which compliance teams need to map against other AI reporting regimes."
+        }
+      ]
     }
   ]
 }

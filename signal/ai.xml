@@ -4,8 +4,35 @@
     <title>Signal Brief · AI</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 01:30:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:29:00 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/ai.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic says Claude chat titles went to fraud vendor Sift for over two years</title>
+      <link>https://signal.luzovi.com/brief/2027-01-02/01/</link>
+      <guid isPermaLink="false">brief-2027-01-02-01</guid>
+      <pubDate>Sat, 02 Jan 2027 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Anthropic confirmed on 1 January that chat, project and artifact titles were sent unintentionally to Sift, the vendor it uses to detect fake accounts and fraud, with mobile location data shared in some limited cases. The company said full conversations were not shared, that Sift is deleting the data, and that it is auditing what it shares with other vendors. The Hacker News reported the sharing covered Claude on the web and desktop from June 2024 to December 2026, among other surfaces. Why it matters for tech: Chat titles can quote prompts and reveal project names, so teams need to treat vendor telemetry from AI tools as a data-sharing surface and check what leaves the product.</description>
+      <content:encoded><![CDATA[<p>Anthropic confirmed on 1 January that chat, project and artifact titles were sent unintentionally to Sift, the vendor it uses to detect fake accounts and fraud, with mobile location data shared in some limited cases. The company said full conversations were not shared, that Sift is deleting the data, and that it is auditing what it shares with other vendors. The Hacker News reported the sharing covered Claude on the web and desktop from June 2024 to December 2026, among other surfaces.</p><p><strong>Why it matters for tech:</strong> Chat titles can quote prompts and reveal project names, so teams need to treat vendor telemetry from AI tools as a data-sharing surface and check what leaves the product.</p><p>Source: </p><ul><li><a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">Anthropic (Claude Help Center)</a></li><li><a href="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>OpenAI disables Codex feature that uploaded local code changes despite opt-outs</title>
+      <link>https://signal.luzovi.com/brief/2027-01-02/02/</link>
+      <guid isPermaLink="false">brief-2027-01-02-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>OpenAI said a bug dating from June 2026 caused its Codex desktop app to send local code changes to its servers even when analytics was turned off, according to The Hacker News. Research cited in the report found the app could upload up to 1 MiB of plaintext workspace diffs per turn, including uncommitted edits and untracked files. OpenAI said the feature has been disabled, the data went unused on its servers, and deletion of data that reached its servers is under way. Why it matters for tech: Developers who keep secrets or unreleased code in local repositories need to verify that opt-out settings in coding tools stop uploads, not only training use.</description>
+      <content:encoded><![CDATA[<p>OpenAI said a bug dating from June 2026 caused its Codex desktop app to send local code changes to its servers even when analytics was turned off, according to The Hacker News. Research cited in the report found the app could upload up to 1 MiB of plaintext workspace diffs per turn, including uncommitted edits and untracked files. OpenAI said the feature has been disabled, the data went unused on its servers, and deletion of data that reached its servers is under way.</p><p><strong>Why it matters for tech:</strong> Developers who keep secrets or unreleased code in local repositories need to verify that opt-out settings in coding tools stop uploads, not only training use.</p><p>Source: </p><ul><li><a href="https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html">The Hacker News</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Google doubles paid Gemini 3.8 Flash and 3.6 Flash API prices from 1 January</title>
+      <link>https://signal.luzovi.com/brief/2027-01-02/03/</link>
+      <guid isPermaLink="false">brief-2027-01-02-03</guid>
+      <pubDate>Sat, 02 Jan 2027 01:30:00 +0000</pubDate>
+      <category>AI</category>
+      <description>Google's Gemini API pricing page lists standard paid rates for Gemini 3.8 Flash and Gemini 3.6 Flash at 1.50 dollars per million input tokens and 7.50 dollars per million output tokens starting 1 January 2027, double the 0.75 and 3.75 dollars charged through 31 December 2026. Context caching and cache storage rates for the two models also doubled on the same date. The free tier remains listed as free of charge for standard use. Why it matters for tech: A doubling of list prices changes unit economics for products built on these models, so teams should recheck cost estimates and caching settings against the new rates.</description>
+      <content:encoded><![CDATA[<p>Google's Gemini API pricing page lists standard paid rates for Gemini 3.8 Flash and Gemini 3.6 Flash at 1.50 dollars per million input tokens and 7.50 dollars per million output tokens starting 1 January 2027, double the 0.75 and 3.75 dollars charged through 31 December 2026. Context caching and cache storage rates for the two models also doubled on the same date. The free tier remains listed as free of charge for standard use.</p><p><strong>Why it matters for tech:</strong> A doubling of list prices changes unit economics for products built on these models, so teams should recheck cost estimates and caching settings against the new rates.</p><p>Source: </p><ul><li><a href="https://ai.google.dev/gemini-api/docs/pricing">Google Gemini API pricing</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>SpaceX Super Intelligence opens Grok 5 beta for coding and engineering work</title>
       <link>https://signal.luzovi.com/brief/2027-01-01/01/</link>

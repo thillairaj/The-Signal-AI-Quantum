@@ -4,8 +4,26 @@
     <title>Signal Brief · Cloud &amp; DevOps</title>
     <link>https://signal.luzovi.com/brief/</link>
     <description>Signal Brief: the day in technology, in The Signal's own words. Every item is written from linked official sources and fact checked before publication.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 01:30:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:29:00 +0000</lastBuildDate>
     <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://signal.luzovi.com/signal/cloud-devops.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cloudflare R2 latency between Western Europe and North America runs about seven hours</title>
+      <link>https://signal.luzovi.com/brief/2027-01-02/06/</link>
+      <guid isPermaLink="false">brief-2027-01-02-06</guid>
+      <pubDate>Sat, 02 Jan 2027 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Cloudflare reported elevated latency and degraded performance for R2 object storage requests routed from Western Europe to North American buckets starting 17:12 UTC on 1 January, warning that some requests could time out. The company said a fix was implemented by 20:36 UTC and marked the incident resolved at 00:01 UTC on 2 January, after latency on routes between Western Europe and North America or Asia-Pacific recovered. The status notice gave no cause or affected customer count. Why it matters for tech: Teams serving European users from North American buckets should check timeout and retry settings for object storage, since regional routing faults can degrade reads without a full outage.</description>
+      <content:encoded><![CDATA[<p>Cloudflare reported elevated latency and degraded performance for R2 object storage requests routed from Western Europe to North American buckets starting 17:12 UTC on 1 January, warning that some requests could time out. The company said a fix was implemented by 20:36 UTC and marked the incident resolved at 00:01 UTC on 2 January, after latency on routes between Western Europe and North America or Asia-Pacific recovered. The status notice gave no cause or affected customer count.</p><p><strong>Why it matters for tech:</strong> Teams serving European users from North American buckets should check timeout and retry settings for object storage, since regional routing faults can degrade reads without a full outage.</p><p>Source: </p><ul><li><a href="https://www.cloudflarestatus.com/incidents/j3evxpmhjttq">Cloudflare Status</a></li></ul>]]></content:encoded>
+    </item>
+    <item>
+      <title>Microsoft raises Copilot Credit Capacity Pack price to 250 dollars from 1 January</title>
+      <link>https://signal.luzovi.com/brief/2027-01-02/07/</link>
+      <guid isPermaLink="false">brief-2027-01-02-07</guid>
+      <pubDate>Sat, 02 Jan 2027 01:30:00 +0000</pubDate>
+      <category>Cloud &amp; DevOps</category>
+      <description>Microsoft said the standard commercial list price of a Copilot Credit Capacity Pack increases from 200 dollars to 250 dollars per tenant per month for 25,000 Copilot Credits, effective 1 January 2027. The company also announced changes to the availability of certain AI Pre-Purchase Plans from the same date and removal of the Cloud Solution Provider partner margin on the packs. The announcement was published in Microsoft's December 2026 partner announcements. Why it matters for tech: Agent workloads billed in Copilot Credits cost more under capacity packs from January, so platform teams should compare pack commitments with pay-as-you-go usage before renewing.</description>
+      <content:encoded><![CDATA[<p>Microsoft said the standard commercial list price of a Copilot Credit Capacity Pack increases from 200 dollars to 250 dollars per tenant per month for 25,000 Copilot Credits, effective 1 January 2027. The company also announced changes to the availability of certain AI Pre-Purchase Plans from the same date and removal of the Cloud Solution Provider partner margin on the packs. The announcement was published in Microsoft's December 2026 partner announcements.</p><p><strong>Why it matters for tech:</strong> Agent workloads billed in Copilot Credits cost more under capacity packs from January, so platform teams should compare pack commitments with pay-as-you-go usage before renewing.</p><p>Source: </p><ul><li><a href="https://learn.microsoft.com/en-us/partner-center/announcements/2026-december">Microsoft Partner Center announcements</a></li></ul>]]></content:encoded>
+    </item>
     <item>
       <title>Amazon EBS Adaptive Volumes bill storage on data stored, not size provisioned</title>
       <link>https://signal.luzovi.com/brief/2027-01-01/05/</link>
