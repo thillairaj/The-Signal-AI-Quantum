@@ -1,47 +1,6 @@
 {
-  "updated": "2027-01-02T12:00:00+05:30",
-  "next_update": "2027-01-02T14:00:00+05:30",
+  "updated": "2027-01-02T16:00:00+05:30",
+  "next_update": "2027-01-02T18:00:00+05:30",
   "delay_hours": 2,
-  "items": [
-    {
-      "id": "live-2027-01-01-04",
-      "published": "2027-01-01T12:00:00+05:30",
-      "category": "Industry",
-      "company": "Adani Group",
-      "headline": "Adani Group commits 100 billion dollars to green powered AI data centres",
-      "what": "Adani Group chairman Gautam Adani said on Friday, 1 January, in a New Year message that the group has committed 100 billion dollars to build 5 gigawatts of green powered sovereign AI data centres by 2035, with 3 gigawatts targeted by 2030. He said the group also plans to move beyond data centre infrastructure into compute as a service and model as a service platforms, supported by its partnership with Google for a project in Visakhapatnam and an AI hardware alliance with Jabil. The AI commitment is one of five long term investment areas he named, alongside nuclear power, renewable energy and battery storage, aluminium and aircraft manufacturing.",
-      "why": "A commitment of this size would make Adani one of the largest builders of AI computing capacity in India, and the 2030 target gives a near term test of whether power, land and hardware supply can keep pace with the plan.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/companies/adani-bets-25-lakh-cr-on-nuclear-power-100-bn-on-ai-data-centres-in-five-sector-push/article71879652.ece"
-        },
-        {
-          "label": "Business Standard",
-          "url": "https://www.business-standard.com/companies/news/ai-nuclear-power-aircraft-gautam-adani-s-5-big-bets-for-india-in-2027-127010100485_1.html"
-        }
-      ]
-    },
-    {
-      "id": "live-2027-01-01-05",
-      "published": "2027-01-01T12:00:00+05:30",
-      "category": "Cybersecurity",
-      "company": "Relay",
-      "headline": "Relay pauses swaps and bridges on all chains after suspected exploit",
-      "what": "Relay, a service that moves crypto assets between blockchains, paused swaps and bridges across all supported chains on Friday, 1 January, after a suspected exploit on Ethereum style networks. On chain investigator ZachXBT estimated the loss at about 10.9 million dollars across two addresses. Relay has not confirmed that figure or the cause. The company said no user funds are at risk and that users do not need to revoke approvals. Relay began restoring service in stages at 8:58 PM IST on Friday and told users not to send funds to existing Relay deposit addresses, saying new addresses would be needed once deposits returned. By 10:49 PM IST it had moved the incident to monitoring, with service restored on some chains and others still being brought back. Binance Wallet, which used Relay as a bridge route, said it had suspended that route.",
-      "why": "A full pause across every supported chain stops transfers for users and for wallet services that route through Relay, and the unconfirmed loss figure leaves open whose funds were taken and whether solver or liquidity providers bear the cost. Cross chain bridges remain a concentrated target because they hold or direct assets across many networks at once.",
-      "financial": true,
-      "sources": [
-        {
-          "label": "Relay status page",
-          "url": "https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6"
-        },
-        {
-          "label": "TFTC",
-          "url": "https://www.tftc.io/relay-protocol-halt-suspected-10-million-exploit-2027"
-        }
-      ]
-    }
-  ]
+  "items": []
 }
